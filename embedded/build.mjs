@@ -10,7 +10,7 @@ const embeddedCSS = `
 html,body{background:transparent!important;min-height:0;overflow:hidden}
 body{display:block}main{max-width:none;padding:14px 4px 0;gap:10px;display:flex}
 header,.tabs,.note,.words p{display:none!important}
-.phone{order:0;width:min(100%,286px);box-shadow:0 0 0 .5px #777!important}
+.phone{order:0;width:min(100%,286px,calc((100dvh - 122px)*.46875));box-shadow:0 0 0 .5px #777!important}
 .words{order:1;min-height:44px}.words h2{font-size:17px;line-height:1.35;font-weight:600;letter-spacing:normal}
 .dots{order:2}.dots button{width:44px;height:44px}
 .reduce-motion *{animation:none!important;transition:none!important}
@@ -31,6 +31,6 @@ for (const file of ['icons', 'screens', 'tutorial']) {
 }
 // Remove non-rendering external attributes too. This package needs zero network access when cached.
 html = html.replace('src="assets/app-logo.png"', 'alt=""').replace('href="THIRD-PARTY-NOTICES.txt"', '');
-const bundle = { protocol: 1, revision: 'w1a-2026-12-24.1', html };
+const bundle = { protocol: 1, revision: process.env.TUTORIAL_REVISION || 'w1a-2026-12-24.2', html };
 await writeFile('embedded/tutorial.json', JSON.stringify(bundle));
 console.log(`Packaged ${Buffer.byteLength(JSON.stringify(bundle))} bytes`);
