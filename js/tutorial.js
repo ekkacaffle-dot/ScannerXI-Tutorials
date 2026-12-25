@@ -3,26 +3,40 @@
 const $ = s => document.querySelector(s);
 const root = document.documentElement, phone = $('#phone'), screenEl = $('#screen'), ui = $('#ui');
 const hand = $('#hand'), contact = $('#contact'), rings = $('#rings'), touch = $('#touch');
-const calm = matchMedia('(prefers-reduced-motion: reduce)');
+const embedded = root.hasAttribute('data-embedded');
+const motionQuery = matchMedia('(prefers-reduced-motion: reduce)');
+let nativeMotion = false, active = !embedded, configured = false, stopped = false;
+const calm = { get matches() { return nativeMotion || motionQuery.matches; } };
+const CHANNEL = 'scannerxi-widget-tutorial-v1';
+const send = (type, extra = {}) => { if (embedded) parent.postMessage({ channel: CHANNEL, type, ...extra }, '*'); };
+const frames = new Map();
+const pausedWaiters = new Set();
+function schedule(fn) {
+  const id = requestAnimationFrame(now => { frames.delete(id); fn(now); });
+  frames.set(id, fn);
+}
+function wake() { const pending = [...pausedWaiters]; pausedWaiters.clear(); pending.forEach(fn => fn()); }
+
 ui.innerHTML = HTML;
 
 /* ---------- pausable clock: every wait and movement runs on it ---------- */
 const STOP = Symbol('stop');
 let run = 0, held = false, tab = 0, step = 0;
-const isPaused = () => held || document.hidden;
+const isPaused = () => held || document.hidden || !active || stopped;
 function tween(ms, draw = () => {}) {
   const id = run;
   return new Promise((ok, no) => {
     let t = 0, last = performance.now();
     const f = now => {
-      if (id !== run) return no(STOP);
+      if (id !== run || stopped) return no(STOP);
+      if (isPaused()) { pausedWaiters.add(() => { last = performance.now(); schedule(f); }); return; }
       if (!isPaused()) t += Math.min(now - last, 60);
       last = now;
       const p = ms ? Math.min(1, t / ms) : 1;
       draw(p);
-      p < 1 ? requestAnimationFrame(f) : ok();
+      p < 1 ? schedule(f) : ok();
     };
-    requestAnimationFrame(f);
+    schedule(f);
   });
 }
 const wait = ms => tween(ms);
@@ -49,6 +63,7 @@ async function go(target, fx, fy, ms) {
   });
 }
 function ring(big = 1.7) {
+  if (calm.matches) return;
   const r = document.createElement('i'); r.className = 'ring'; r.style.left = pos.x + 'px'; r.style.top = pos.y + 'px';
   rings.append(r);
   r.animate([{ transform: 'scale(.3)', opacity: 1 }, { transform: `scale(${big})`, opacity: 0 }], { duration: 720, easing: 'ease-out' }).finished.then(() => r.remove(), () => r.remove());
@@ -134,8 +149,8 @@ const TUTORIALS = [
       await tap('#add'); off('gallery', 'detail', 'sheet-up'); await wait(350); on('added'); await wait(850);
     }],
     ['Tap Done', 'Your ScannerXI widget is ready.', 'jig added', async () => {
-      await tap('#done'); off('jig'); await wait(300); on('finish');
-      await go('#homeWidget', .5, 1.04); await wait(3000);
+      await tap('#done'); off('jig'); await wait(300); on('finish'); send('completed', { surface: tab });
+      await wait(3000);
     }]
   ],
   [
@@ -157,8 +172,8 @@ const TUTORIALS = [
     }],
     ['Tap Done, then your Lock Screen', 'Your Scan shortcut is ready.', 'lkgal lkpick lkedit lkadded', async () => {
       await tap('#lkDone'); off('lkedit', 'lkpick'); await wait(850);
-      await tap('#lockCard', .5, .6); off('lkgal'); await wait(600); on('finish');
-      await go('#lkAdded', .66, 1.12); await wait(3000);
+      await tap('#lockCard', .5, .6); off('lkgal'); await wait(600); on('finish'); send('completed', { surface: tab });
+      await wait(3000);
     }]
   ],
   [
@@ -179,8 +194,8 @@ const TUTORIALS = [
       await tap('#ccScan'); off('ccgal', 'focus'); await wait(400); on('ccadded'); await wait(850);
     }],
     ['Tap an empty area to finish', 'Your ScannerXI control is ready.', 'ccon ccedit ccadded', async () => {
-      await tap([215, 745]); off('ccedit'); await wait(450); on('finish');
-      await go('#ccAdded', .7, 1.1); await wait(3000);
+      await tap([215, 745]); off('ccedit'); await wait(450); on('finish'); send('completed', { surface: tab });
+      await wait(3000);
     }]
   ]
 ];
@@ -204,14 +219,17 @@ const caption = $('#caption'), h2 = $('#caption h2'), sub = $('#caption p'), dot
 function label(dir) {
   const [title, text] = TUTORIALS[tab][step];
   h2.textContent = title; sub.textContent = text;
+  send('step', { surface: tab, step });
   if (dir && !calm.matches) caption.animate([{ transform: `translateX(${dir * 46}px)`, opacity: 0 }, { transform: 'none', opacity: 1 }], { duration: 380, easing: 'ease-out' });
-  if (dots.children.length !== TUTORIALS[tab].length || !dots.children.length) dots.innerHTML = TUTORIALS[tab].map((_, i) => `<button type="button" aria-label="Step ${i + 1}"></button>`).join('');
+  if (dots.children.length !== TUTORIALS[tab].length || !dots.children.length) dots.innerHTML = TUTORIALS[tab].map((_, i) => `<button type="button" aria-label="Step ${i + 1}: ${TUTORIALS[tab][i][0]}"></button>`).join('');
   [...dots.children].forEach((d, i) => d.setAttribute('aria-current', i === step));
   tabs.forEach((t, i) => { t.setAttribute('aria-selected', i === tab); t.tabIndex = i === tab ? 0 : -1; });
 }
 async function play(nextTab, nextStep, dir) {
   const id = ++run;
+  wake();
   setHeld(false);
+  phone.style.opacity = '1';
   rings.replaceChildren();
   slideTo(dir, () => { tab = nextTab; step = nextStep; setState(TUTORIALS[tab][step][2]); });
   label(dir);
@@ -219,7 +237,14 @@ async function play(nextTab, nextStep, dir) {
     await wait(dir ? 520 : 700);
     for (;;) {
       await TUTORIALS[tab][step][3]();
-      if (step === TUTORIALS[tab].length - 1) return play(tab, 0, 1);   // replay
+      if (step === TUTORIALS[tab].length - 1) {
+        // The completed action already held for exactly three seconds.
+        await tween(calm.matches ? 0 : 600, p => phone.style.opacity = String(1 - ease(p)));
+        if (id !== run) throw STOP;
+        setState(TUTORIALS[tab][0][2]);
+        await tween(calm.matches ? 0 : 600, p => phone.style.opacity = String(ease(p)));
+        return play(tab, 0, 0);
+      }
       step++; label(1);
       await wait(520);
     }
@@ -233,12 +258,18 @@ function setHeld(v) {
 }
 function syncAnimations() {
   const p = isPaused();
+  if (p) {
+    frames.forEach((fn, id) => { cancelAnimationFrame(id); pausedWaiters.add(() => schedule(fn)); });
+    frames.clear();
+  } else wake();
+  root.classList.toggle('reduce-motion', calm.matches);
   phone.getAnimations({ subtree: true }).forEach(a => {
     if (a.effect.target?.closest('.paused')) return;
     if (p && a.playState === 'running') a.pause(); else if (!p && a.playState === 'paused') a.play();
   });
 }
 document.addEventListener('visibilitychange', syncAnimations);
+motionQuery.addEventListener('change', syncAnimations);
 
 const move = d => { const n = TUTORIALS[tab].length; play(tab, (step + d + n) % n, d); };
 let start = null;
@@ -269,7 +300,31 @@ $('#theme').onclick = () => theme(root.dataset.theme === 'dark' ? 'light' : 'dar
 
 /* ---------- fit the 430-point screen into the phone ---------- */
 const fit = () => phone.style.setProperty('--k', (phone.clientWidth - 16) / 430);
-new ResizeObserver(fit).observe(phone); fit();
+const resize = new ResizeObserver(fit); resize.observe(phone); fit();
 put(pos.x, pos.y);
-play(0, 0, 0);
+function configure(event) {
+  const data = event.data;
+  if (event.source !== parent || !data || data.channel !== CHANNEL || data.type !== 'configure') return;
+  if (!Number.isInteger(data.surface) || data.surface < 0 || data.surface > 2) return;
+  if (data.theme !== 'light' && data.theme !== 'dark') return;
+  nativeMotion = data.reduceMotion === true;
+  active = data.active === true;
+  theme(data.theme);
+  if (!configured || tab !== data.surface) { configured = true; play(data.surface, 0, 0); }
+  syncAnimations();
+}
+if (embedded) {
+  addEventListener('message', configure);
+  // A frame has no capability to command the app. It only reports readiness/step/completion.
+  send('ready');
+} else { configured = true; play(0, 0, 0); }
+addEventListener('pagehide', () => {
+  stopped = true; run++; wake();
+  frames.forEach((_, id) => cancelAnimationFrame(id)); frames.clear();
+  resize.disconnect(); sliding?.();
+  phone.getAnimations({ subtree: true }).forEach(animation => animation.cancel());
+  document.removeEventListener('visibilitychange', syncAnimations);
+  motionQuery.removeEventListener('change', syncAnimations);
+  removeEventListener('message', configure);
+}, { once: true });
 }
