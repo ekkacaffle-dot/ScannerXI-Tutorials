@@ -4,6 +4,7 @@ import { readFile, writeFile } from 'node:fs/promises';
 
 let html = await readFile('index.html', 'utf8');
 html = html.replace('<html lang="en"', '<html data-embedded lang="en"');
+html = html.replace('class="bezel"', 'class="bezel" aria-hidden="true"');
 html = html.replace(/<link[^>]*>/g, '');
 const css = await readFile('css/styles.css', 'utf8');
 const embeddedCSS = `
@@ -31,6 +32,6 @@ for (const file of ['icons', 'screens', 'tutorial']) {
 }
 // Remove non-rendering external attributes too. This package needs zero network access when cached.
 html = html.replace('src="assets/app-logo.png"', 'alt=""').replace('href="THIRD-PARTY-NOTICES.txt"', '');
-const bundle = { protocol: 1, revision: process.env.TUTORIAL_REVISION || 'w1a-2026-12-24.2', html };
+const bundle = { protocol: 1, revision: process.env.TUTORIAL_REVISION || 'w1a-2026-12-24.3', html };
 await writeFile('embedded/tutorial.json', JSON.stringify(bundle));
 console.log(`Packaged ${Buffer.byteLength(JSON.stringify(bundle))} bytes`);
