@@ -32,6 +32,6 @@ for (const file of ['icons', 'screens', 'tutorial']) {
 }
 // Remove non-rendering external attributes too. This package needs zero network access when cached.
 html = html.replace('src="assets/app-logo.png"', 'alt=""').replace('href="THIRD-PARTY-NOTICES.txt"', '');
-const bundle = { protocol: 1, revision: process.env.TUTORIAL_REVISION || 'w1a-2026-12-24.3', html };
+const bundle = { protocol: 1, revision: process.env.TUTORIAL_REVISION || 'w1a-2026-12-24.4', html };
 await writeFile('embedded/tutorial.json', JSON.stringify(bundle));
 console.log(`Packaged ${Buffer.byteLength(JSON.stringify(bundle))} bytes`);

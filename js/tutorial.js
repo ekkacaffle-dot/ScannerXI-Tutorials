@@ -222,7 +222,7 @@ function label(dir) {
   send('step', { surface: tab, step });
   if (dir && !calm.matches) caption.animate([{ transform: `translateX(${dir * 46}px)`, opacity: 0 }, { transform: 'none', opacity: 1 }], { duration: 380, easing: 'ease-out' });
   if (dots.children.length !== TUTORIALS[tab].length || !dots.children.length) dots.innerHTML = TUTORIALS[tab].map((_, i) => `<button type="button" aria-label="Step ${i + 1}: ${TUTORIALS[tab][i][0]}"></button>`).join('');
-  [...dots.children].forEach((d, i) => d.setAttribute('aria-current', i === step));
+  [...dots.children].forEach((d, i) => { d.setAttribute('aria-current', i === step); d.setAttribute('aria-label', `Step ${i + 1}: ${TUTORIALS[tab][i][0]}`); });
   tabs.forEach((t, i) => { t.setAttribute('aria-selected', i === tab); t.tabIndex = i === tab ? 0 : -1; });
 }
 async function play(nextTab, nextStep, dir) {
