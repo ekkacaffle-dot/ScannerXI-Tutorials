@@ -1,0 +1,33 @@
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;background:#f5f5f7}
+body{margin:0;color:#141518;background:radial-gradient(120% 70% at 50% 36%,#fff,#f5f5f7 72%) no-repeat #f5f5f7;font:16px/1.35 -apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Arial,sans-serif;text-align:center}
+main{--rows:98px;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:max(8px,env(safe-area-inset-top)) 12px max(8px,env(safe-area-inset-bottom))}
+main.many{--rows:146px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+/* Caption between Replay and Pause */
+.bar{display:grid;grid-template-columns:44px 1fr 44px;align-items:center;width:min(480px,100%);height:44px;margin-bottom:8px}
+.bar button{width:44px;height:44px;padding:0;border:0;border-radius:50%;background:none;color:#6a6d73;cursor:pointer;display:grid;place-items:center;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.bar button:hover{background:rgba(20,21,24,.05);color:#141518}.bar svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#caption{position:relative;height:44px}
+#caption p{position:absolute;inset:0;margin:0;font-size:clamp(16px,4.6vw,23px);line-height:44px;font-weight:700;letter-spacing:-.022em;white-space:nowrap;opacity:0}
+/* iPhone 15 Pro Max: a 430 x 932 pt display in a 463.2 x 965.5 pt body. --u is one point. */
+.phone{--u:min(calc((100svh - var(--rows))/965.5),calc((100vw - 32px)/467),1.12px);position:relative;flex:none;width:calc(463.2*var(--u));height:calc(965.5*var(--u));border-radius:calc(71.5*var(--u));cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent;
+background:linear-gradient(105deg,#d9dadb 0%,#8f9295 5%,#5c5e61 20%,#a3a5a8 50%,#5f6164 80%,#94979a 95%,#dcdddf 100%);box-shadow:0 0 0 .5px #6b6e73,0 calc(26*var(--u)) calc(64*var(--u)) rgba(20,21,24,.2),0 calc(4*var(--u)) calc(14*var(--u)) rgba(20,21,24,.1)}
+.side{position:absolute;width:calc(4*var(--u));border-radius:calc(2*var(--u));background:linear-gradient(#5b5e63,#b5b9be 12%,#7b7f84 88%,#4c4f53)}
+.l1{left:calc(-2.6*var(--u));top:18.1%;height:3.6%}.l2{left:calc(-2.6*var(--u));top:24.4%;height:6.7%}.l3{left:calc(-2.6*var(--u));top:32.7%;height:6.7%}.r1{right:calc(-2.6*var(--u));top:28%;height:10.6%}
+.bezel{position:absolute;inset:calc(4*var(--u));border-radius:calc(67.5*var(--u));background:#000;box-shadow:inset 0 0 0 calc(1.2*var(--u)) #2c2e31}
+.screen{position:absolute;left:calc(16.6*var(--u));top:calc(16.75*var(--u));width:calc(430*var(--u));height:calc(932*var(--u));border-radius:calc(55*var(--u));overflow:hidden;background:#f5f5f7;isolation:isolate}
+.screen video{position:absolute;inset:-.5px;width:calc(100% + 1px);height:calc(100% + 1px);object-fit:cover;opacity:0;pointer-events:none}
+.screen video.on{opacity:1;z-index:1}.screen video.in{z-index:2;transition:opacity .45s ease-in-out}
+.island{position:absolute;z-index:3;left:calc(152*var(--u));top:calc(11*var(--u));width:calc(126*var(--u));height:calc(37*var(--u));border-radius:99px;background:#000}
+.island::after{content:"";position:absolute;right:calc(12*var(--u));top:50%;width:calc(12*var(--u));height:calc(12*var(--u));margin-top:calc(-6*var(--u));border-radius:50%;background:radial-gradient(circle at 40% 35%,#1d2740,#0a0c12 60%)}
+.draft{margin:10px 0 0;font-size:12px;line-height:18px;font-weight:600;color:#6a6d73}
+.note{margin:14px 0 6px;max-width:36em;font-size:12px;color:#6a6d73}.note a{color:inherit}
+/* iPhone held sideways: keep a readable size and scroll */
+@media(max-height:450px){.phone{--u:.6px}}
+/* Segmented control, as on iPhone */
+.seg{position:relative;display:grid;grid-template-columns:repeat(3,1fr);width:min(340px,100%);height:36px;margin-bottom:8px;padding:2px;border-radius:10px;background:rgba(118,118,128,.14)}
+.seg::before{content:"";position:absolute;top:2px;bottom:2px;left:2px;width:calc((100% - 4px)/3);border-radius:8px;background:#fff;box-shadow:0 3px 8px rgba(0,0,0,.1),0 1px 1px rgba(0,0,0,.05);transform:translateX(calc(100%*var(--i,0)));transition:transform .28s cubic-bezier(.3,.8,.3,1)}
+.seg button{position:relative;border:0;padding:0;background:none;color:#141518;font:500 14px/32px inherit;font-family:inherit;border-radius:8px;cursor:pointer;touch-action:manipulation}.seg button::after{content:"";position:absolute;inset:-6px 0}.seg button[aria-selected=true]{font-weight:600}
+button:focus-visible,.phone:focus-visible{outline:2px solid #007aff;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){.seg::before,.screen video.in{transition:none!important}}
