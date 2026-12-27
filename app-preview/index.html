@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>ScannerXI app preview</title>
-<meta name="description" content="A 30-second look at ScannerXI: capture, crop, save and read a document.">
+<title>ScannerXI app previews</title>
+<meta name="description" content="Three 30-second looks at ScannerXI: scan a document, read its text, and turn a PDF into a Word document.">
 <link rel="icon" href="../assets/app-logo.png">
 <style>
 *{box-sizing:border-box}
@@ -11,12 +11,18 @@ html{-webkit-text-size-adjust:100%}
 body{margin:0;min-height:100vh;min-height:100svh;background:#f5f5f7;color:#141518;font:16px/1.35 -apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Arial,sans-serif;text-align:center}
 main{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:max(14px,env(safe-area-inset-top)) 16px max(14px,env(safe-area-inset-bottom))}
 h1{margin:0;font-size:20px;font-weight:760;letter-spacing:-.02em;color:#000}h1 span{color:#2ed3b7}
-#caption{position:relative;height:30px;margin:5px 0 12px;width:100%}
+/* Segmented control, as on iPhone */
+.seg{position:relative;display:grid;grid-template-columns:repeat(3,1fr);width:min(320px,88vw);height:36px;margin:12px 0 0;padding:2px;border-radius:10px;background:rgba(118,118,128,.14)}
+.seg::before{content:"";position:absolute;top:2px;bottom:2px;left:2px;width:calc((100% - 4px)/3);border-radius:8px;background:#fff;box-shadow:0 3px 8px rgba(0,0,0,.1),0 1px 1px rgba(0,0,0,.05);transform:translateX(calc(var(--i,0)*100%));transition:transform .28s cubic-bezier(.3,.8,.3,1)}
+.seg button{position:relative;border:0;padding:0;background:none;color:#141518;font:500 14px/32px inherit;font-family:inherit;border-radius:8px;cursor:pointer;touch-action:manipulation}
+.seg button::after{content:"";position:absolute;inset:-6px 0}.seg button[aria-selected=true]{font-weight:600}
+@media(prefers-reduced-motion:reduce){.seg::before,iframe{transition:none!important}}
+#caption{position:relative;height:30px;margin:10px 0 10px;width:100%}
 #caption p{position:absolute;inset:0;margin:0;font-size:20px;line-height:30px;font-weight:600;letter-spacing:-.015em;opacity:0}
-.phone{--h:clamp(440px,calc(100svh - 236px),880px);--w:min(calc(var(--h)*.4674),86vw);--s:calc(var(--w)/454);position:relative;flex:none;width:var(--w);aspect-ratio:454/956;background:#1b1c1f;border-radius:calc(var(--w)*.148);box-shadow:0 0 0 1px #3a3b40 inset,0 18px 50px rgba(20,21,24,.16)}
+.phone{--h:clamp(430px,calc(100svh - 296px),880px);--w:min(calc(var(--h)*.4674),86vw);--s:calc(var(--w)/454);position:relative;flex:none;width:var(--w);aspect-ratio:454/956;background:#1b1c1f;border-radius:calc(var(--w)*.148);box-shadow:0 0 0 1px #3a3b40 inset,0 18px 50px rgba(20,21,24,.16)}
 .screen{position:absolute;left:2.643%;top:1.255%;width:94.714%;height:97.49%;border-radius:calc(var(--w)*.122);overflow:hidden;background:#f5f5f7;isolation:isolate}
 iframe{position:absolute;left:0;top:0;width:430px;height:932px;border:0;transform-origin:0 0;pointer-events:none;opacity:0;transition:opacity .25s}
-iframe.ready{opacity:1}
+iframe.on{opacity:1}
 .island{position:absolute;left:50%;top:1.2%;width:29.3%;height:3.97%;transform:translateX(-50%);border-radius:99px;background:#000}
 .track{width:min(300px,80vw);height:3px;border-radius:3px;background:#dcdde1;margin:14px 0 4px;overflow:hidden}.fill{height:100%;background:#141518;transform-origin:0 50%;transform:scaleX(0)}
 .dots{display:flex;justify-content:center}.dots button{width:32px;height:28px;padding:0;border:0;background:none;position:relative;cursor:pointer}
@@ -27,26 +33,46 @@ button:focus-visible{outline:2px solid #007aff;outline-offset:2px}
 </style></head>
 <body><main>
 <h1>Scanner<span>XI</span></h1>
+<div class="seg" role="tablist" aria-label="Preview">
+<button role="tab" id="tab-scan" aria-controls="phone">Scan</button><button role="tab" id="tab-ocr" aria-controls="phone">OCR</button><button role="tab" id="tab-converter" aria-controls="phone">Converter</button>
+</div>
 <div id="caption" aria-live="off"></div>
-<div class="phone" role="img" aria-label="ScannerXI on iPhone: a two-page sample document is captured, cropped, saved to Files and opened."><div class="screen"><iframe src="screens.html" title="ScannerXI screens" tabindex="-1" aria-hidden="true"></iframe></div><div class="island"></div></div>
+<div class="phone" id="phone" role="tabpanel"><div class="screen"><iframe src="screens.html" title="Scan Document screens" tabindex="-1" aria-hidden="true"></iframe><iframe data-src="ocr.html" title="Text recognition screens" tabindex="-1" aria-hidden="true"></iframe><iframe data-src="word.html" title="PDF to Word screens" tabindex="-1" aria-hidden="true"></iframe></div><div class="island"></div></div>
 <div class="track"><div class="fill" id="fill"></div></div>
 <div class="dots" id="dots"></div>
 <div class="controls"><button id="play">Pause</button><button id="replay">Replay</button></div>
-<p class="note">ScannerXI 1.3 screens with a sample document and a simulated camera view. Scan shown with the Original filter.</p>
+<p class="note" id="note"></p>
 </main><script>
 (()=>{
-const S=[[0,'Scan smarter with ScannerXI'],[3,'Capture your documents'],[8,'Precise document scanning'],[13,'Clear, sharp results'],[18,'Save and organize'],[23,'Your documents, ready to go'],[27,'ScannerXI']],D=30;
-const $=id=>document.getElementById(id),f=document.querySelector('iframe'),box=document.querySelector('.screen');
-let t=0,last=0,ready=false,playing=!matchMedia('(prefers-reduced-motion: reduce)').matches;
-const caps=S.map(([,c],i)=>{const p=document.createElement('p');p.textContent=i===6?'':c;$('caption').append(p);return p});
-S.forEach(([a,c])=>{const b=document.createElement('button');b.setAttribute('aria-label',c);b.onclick=()=>{t=a+.01;draw()};$('dots').append(b)});
-const fit=()=>{f.style.transform=`translate(-.5px,-.5px) scale(${(box.clientWidth+1.5)/430},${(box.clientHeight+1.5)/932})`};new ResizeObserver(fit).observe(box);fit();
+const P=[
+{id:'scan',about:'A two-page sample document is captured, cropped, saved to Files and opened.',
+ caps:[[0,'Scan smarter with ScannerXI'],[3,'Capture your documents'],[8,'Precise document scanning'],[13,'Clear, sharp results'],[18,'Save and organize'],[23,'Your documents, ready to go'],[27,'']],
+ note:'ScannerXI 1.3 screens with a sample document and a simulated camera view. Scan shown with the Original filter.'},
+{id:'ocr',about:'A page of the sample document is captured, its text is recognized, checked against the page and copied.',
+ caps:[[0,'Turn paper into text'],[2.8,'Capture a page'],[6.8,'Recognized on your device'],[9.8,'Text and tables together'],[16.3,'See what was recognized'],[21.7,'Copy, share or save'],[27,'']],
+ note:'ScannerXI 1.3 screens with a sample document and a simulated camera view. The sample text was read by a stand-in for Apple’s on-device recognition. Timings are shortened.'},
+{id:'converter',about:'The sample PDF is chosen in Tools, its tables are reviewed, and it is saved as a Word document.',
+ caps:[[0,'From PDF to Word'],[3.7,'Choose a PDF'],[8.3,'Converted on your device'],[12.3,'Review tables first'],[16.8,'Saved to ScannerXI Files'],[20.2,'Headings, lists and tables'],[27,'']],
+ note:'ScannerXI 1.3 screens. The Word pages are the converter’s own output for the sample PDF, shown in a document viewer. Timings are shortened.'}],D=30;
+const $=id=>document.getElementById(id),F=[...document.querySelectorAll('iframe')],box=document.querySelector('.screen'),tabs=[...document.querySelectorAll('[role=tab]')],seg=document.querySelector('.seg');
+let cur=0,t=0,last=0,caps=[],playing=!matchMedia('(prefers-reduced-motion: reduce)').matches;const ready=[false,false,false];
+const load=i=>{const f=F[i];if(f.dataset.src){f.src=f.dataset.src;delete f.dataset.src}};
 const c01=x=>Math.max(0,Math.min(1,x));
-function draw(){f.contentWindow.postMessage({t},'*');let n=0;S.forEach(([a],i)=>{const z=S[i+1]?.[0]??D;if(t>=a&&t<z)n=i;caps[i].style.opacity=t>=a&&t<z?Math.min(c01((t-a)/.3),c01((z-t)/.25)):0});
+function choose(i,focus){
+cur=i;t=0;load(i);seg.style.setProperty('--i',i);tabs.forEach((b,j)=>{b.setAttribute('aria-selected',i===j);b.tabIndex=i===j?0:-1});if(focus)tabs[i].focus();
+F.forEach((f,j)=>f.classList.toggle('on',i===j&&ready[j]));$('phone').setAttribute('aria-labelledby',tabs[i].id);$('note').textContent=P[i].note;
+$('caption').replaceChildren(...P[i].caps.map(([,c])=>{const p=document.createElement('p');p.textContent=c;return p}));caps=[...$('caption').children];
+$('dots').replaceChildren(...P[i].caps.map(([a,c])=>{const b=document.createElement('button');b.setAttribute('aria-label',c||'ScannerXI');b.onclick=()=>{t=a+.01;draw()};return b}));draw()}
+function draw(){if(ready[cur])F[cur].contentWindow.postMessage({t},'*');const S=P[cur].caps;let n=0;S.forEach(([a],i)=>{const z=S[i+1]?.[0]??D;if(t>=a&&t<z)n=i;caps[i].style.opacity=t>=a&&t<z?Math.min(c01((t-a)/.3),c01((z-t)/.25)):0});
 [...$('dots').children].forEach((b,i)=>b.setAttribute('aria-current',i===n));$('fill').style.transform=`scaleX(${t/D})`;$('play').textContent=playing?'Pause':'Play'}
+const fit=()=>F.forEach(f=>{f.style.transform=`translate(-.5px,-.5px) scale(${(box.clientWidth+1.5)/430},${(box.clientHeight+1.5)/932})`});new ResizeObserver(fit).observe(box);fit();
+tabs.forEach((b,i)=>{b.onclick=()=>{if(i!==cur){choose(i);try{history.replaceState(null,'','#'+P[i].id)}catch{}}};b.onkeydown=e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d){e.preventDefault();choose((cur+d+3)%3,true)}}});
 $('play').onclick=()=>{playing=!playing;draw()};$('replay').onclick=()=>{t=0;playing=true;draw()};
-addEventListener('message',e=>{if(e.source===f.contentWindow&&e.data?.scannerxi==='ready'){ready=true;f.classList.add('ready');draw()}});
-f.addEventListener('load',()=>setTimeout(()=>{if(!ready){ready=true;f.classList.add('ready');draw()}},4000));
-requestAnimationFrame(function tick(n){const d=Math.min(n-last,100)/1000;last=n;if(playing&&ready&&!document.hidden){t=(t+d)%D;draw()}requestAnimationFrame(tick)});
+const show=i=>{if(ready[i])return;ready[i]=true;if(i===cur){F[i].classList.add('on');draw()}F.forEach((f,j)=>load(j))};
+addEventListener('message',e=>{const i=F.findIndex(f=>f.contentWindow===e.source);if(i>=0&&e.data?.scannerxi==='ready')show(i)});
+F.forEach((f,i)=>f.addEventListener('load',()=>{if(f.getAttribute('src'))setTimeout(()=>show(i),4000)}));
+const from=()=>Math.max(0,P.findIndex(p=>p.id===location.hash.slice(1)));addEventListener('hashchange',()=>{if(from()!==cur)choose(from())});
+choose(from());
+requestAnimationFrame(function tick(n){const d=Math.min(n-last,100)/1000;last=n;if(playing&&ready[cur]&&!document.hidden){t=(t+d)%D;draw()}requestAnimationFrame(tick)});
 })();
 </script></body></html>

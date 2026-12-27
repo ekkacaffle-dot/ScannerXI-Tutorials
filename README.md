@@ -14,7 +14,9 @@ Add `?theme=light` or `?theme=dark` to force an appearance.
 | `js/screens.js` | iPhone screen contents |
 | `js/tutorial.js` | Steps, hand movement, playback and gestures |
 | `assets/app-logo.png` | ScannerXI logo |
-| `app-preview/index.html` | 30-second app preview: captions, playback controls |
-| `app-preview/screens.html` | ScannerXI 1.3 (5) screens captured from the app, on one timeline |
+| `app-preview/index.html` | App previews: Scan, OCR, Converter control, captions and playback (`#scan`, `#ocr`, `#converter`) |
+| `app-preview/screens.html` | Scan Document: ScannerXI 1.3 (5) screens captured from the app, on one timeline |
+| `app-preview/ocr.html`, `word.html` | Text recognition and PDF to Word, made the same way |
+| `app-preview/flow.js`, `flow.css` | Timeline and styles shared by those two |
 | `app-preview/img/` | Sample document, simulated camera view and thumbnails |
 | `THIRD-PARTY-NOTICES.txt` | Lucide license notices |
