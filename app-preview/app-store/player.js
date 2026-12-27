@@ -29,6 +29,8 @@
   function draw() {
     const t = V[a].currentTime, S = P[cur].caps;
     S.forEach(([b], i) => { const z = S[i + 1]?.[0] ?? 99; caps[i].style.opacity = t >= b && t < z ? Math.min(b ? c01((t - b) / .3) : 1, c01((z - t) / .25)) : 0; });
+    const T = P[cur].temp?.filter(([b]) => t >= b).pop()?.[1] ?? '';
+    if ($('#temp').textContent !== T) $('#temp').textContent = T;
     const l = playing ? 'Pause' : 'Play';
     if ($('#play').getAttribute('aria-label') !== l) { $('#play').setAttribute('aria-label', l); $('#play svg').innerHTML = playing ? PAUSE : PLAY; }
   }
