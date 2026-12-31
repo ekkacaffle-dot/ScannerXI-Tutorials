@@ -1,53 +1,40 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en">
 <head>
 <meta charset="utf-8">
-<title>ScannerXI · Widget guide</title>
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Animated guide to adding ScannerXI widgets to the iPhone Home Screen, Lock Screen and Control Center.">
+<title>ScannerXI Video Tutorials</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Short video tutorials for every ScannerXI tool: scan, convert, edit and share documents on iPhone.">
+<meta name="color-scheme" content="light dark">
 <link rel="icon" type="image/png" href="assets/app-logo.png">
-<link rel="stylesheet" href="css/styles.css">
+<script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+<link rel="stylesheet" href="css/library.css">
 </head>
 <body>
-<main>
-  <header>
-    <div class="brand">
-      <img src="assets/app-logo.png" alt="" width="40" height="40">
-      <div><small>Widgets &amp; Shortcuts</small><h1>ScannerXI</h1></div>
-    </div>
-    <button id="theme" type="button" aria-label="Switch to light appearance"></button>
-  </header>
-
-  <div class="tabs" role="tablist" aria-label="Where to add ScannerXI">
-    <button type="button" role="tab" id="tab0" aria-controls="phone">Home Screen</button>
-    <button type="button" role="tab" id="tab1" aria-controls="phone">Lock Screen</button>
-    <button type="button" role="tab" id="tab2" aria-controls="phone">Control Center</button>
-  </div>
-
-  <div class="phone" id="phone" role="button" tabindex="0" aria-label="Pause tutorial">
-    <i class="side l1"></i><i class="side l2"></i><i class="side l3"></i><i class="side r1"></i>
-    <div class="bezel"><div class="screen" id="screen"><div class="ui" id="ui"></div></div></div>
-    <div class="touch" id="touch" aria-hidden="true">
-      <div id="rings"></div>
-      <div class="hand" id="hand">
-        <i class="contact" id="contact"></i>
-        <svg viewBox="0 0 70 84" width="84" height="101">
-          <defs><linearGradient id="skin" x1="0" x2="1"><stop offset="0" stop-color="#fff"/><stop offset=".62" stop-color="#fff"/><stop offset="1" stop-color="#dfe3e6"/></linearGradient></defs>
-          <path fill="url(#skin)" stroke="#0a0a0a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" d="M21 47V10a5.6 5.6 0 0 1 11.2 0V31c.4-5 10-5 10.6.4V35c.5-4.7 9.4-4.3 9.8.7V39c.6-3.9 8.2-3.5 8.2 2.2V54C60.8 69 53 78.5 40 78.5 29 78.5 23.5 73.5 18.5 65.5L8.2 49.3C4.7 43.5 11.3 39 15.5 43.6Z"/>
-          <path fill="none" stroke="#0a0a0a" stroke-width="2.2" stroke-linecap="round" d="M32.2 31V44M42.8 34V45M52.6 38V46.5"/>
-        </svg>
-        <i id="tip"></i>
-      </div>
-    </div>
-    <div class="paused" aria-hidden="true"><i></i><i></i></div>
-  </div>
-
-  <div class="words" aria-live="polite"><div id="caption"><h2></h2><p></p></div></div>
-  <div class="dots" id="dots"></div>
-  <p class="note">Tutorial icons and system appearance may vary by iOS version. <a href="THIRD-PARTY-NOTICES.txt">Licenses</a></p>
-</main>
-<script src="js/icons.js"></script>
-<script src="js/screens.js"></script>
-<script src="js/tutorial.js"></script>
+<a class="skip" href="#detail">Skip to the video</a>
+<div class="app" id="app">
+  <aside class="list" aria-label="Tutorials">
+    <header class="brand">
+      <img src="assets/app-logo.png" alt="" width="38" height="38">
+      <h1>ScannerXI<small>Video Tutorials</small></h1>
+      <button type="button" class="round" id="theme"></button>
+    </header>
+    <label class="search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+      <input id="search" type="search" placeholder="Search tutorials…" aria-label="Search tutorials" autocomplete="off" spellcheck="false" enterkeyhint="search">
+    </label>
+    <p class="count" id="count" role="status"></p>
+    <nav id="nav" aria-label="Tutorials by category"></nav>
+  </aside>
+  <main class="detail" id="detail" tabindex="-1">
+    <a class="back" id="back" href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>All tutorials</a>
+    <h2 id="title"></h2>
+    <div class="stage" id="stage"></div>
+    <div class="words" id="words"></div>
+  </main>
+</div>
+<noscript><p style="padding:24px">The tutorials need JavaScript. The videos are in the folder “videos”.</p></noscript>
+<script src="js/tutorials.js"></script>
+<script src="js/library.js"></script>
 </body>
 </html>
