@@ -73,7 +73,8 @@ window.TUTORIALS = [
       "text": "Tap Share to send the document or save it in another app.",
       "end": 34.07
      }
-    ]
+    ],
+    "hasAudio": true
    },
    {
     "id": "import-photo",
@@ -131,7 +132,8 @@ window.TUTORIALS = [
       "text": "Your photo is now a PDF in ScannerXI Files.",
       "end": 29.9
      }
-    ]
+    ],
+    "hasAudio": true
    },
    {
     "id": "scannerxi-files",
@@ -177,7 +179,8 @@ window.TUTORIALS = [
       "text": "Close the menu, then tap Share to send the document.",
       "end": 30.13
      }
-    ]
+    ],
+    "hasAudio": true
    }
   ]
  },
@@ -208,7 +211,7 @@ window.TUTORIALS = [
      {
       "start": 7.2,
       "title": "Read the text",
-      "text": "The words are now real text.",
+      "text": "Check the recognized text against the original.",
       "end": 10.23
      },
      {
@@ -229,7 +232,8 @@ window.TUTORIALS = [
       "text": "Save the text, or make a PDF you can search.",
       "end": 27.37
      }
-    ]
+    ],
+    "hasAudio": true
    },
    {
     "id": "business-card",
@@ -285,10 +289,11 @@ window.TUTORIALS = [
      {
       "start": 22.43,
       "title": "Follow the steps",
-      "text": "Every step is explained, and the answer is checked at the end.",
+      "text": "Review each solution step and check the final answer.",
       "end": 30.13
      }
-    ]
+    ],
+    "hasAudio": true
    },
    {
     "id": "qr-barcode",
@@ -353,7 +358,8 @@ window.TUTORIALS = [
       "text": "Tap a page to see it in full size.",
       "end": 33.9
      }
-    ]
+    ],
+    "hasAudio": true
    },
    {
     "id": "pdf-to-excel",
@@ -384,7 +390,7 @@ window.TUTORIALS = [
      {
       "start": 12.0,
       "title": "Check the table",
-      "text": "ScannerXI finds the table and shows every row and column.",
+      "text": "Check the detected rows, columns and values.",
       "end": 15.8
      },
      {
@@ -402,7 +408,7 @@ window.TUTORIALS = [
      {
       "start": 21.33,
       "title": "Check the spreadsheet",
-      "text": "Each value has its own cell, ready to edit or calculate.",
+      "text": "Check the editable cells against the original.",
       "end": 29.92
      },
      {
@@ -411,7 +417,8 @@ window.TUTORIALS = [
       "text": "Tap Share to send the document or save it in another app.",
       "end": 36.47
      }
-    ]
+    ],
+    "hasAudio": true
    },
    {
     "id": "pdf-to-word",
@@ -448,7 +455,7 @@ window.TUTORIALS = [
      {
       "start": 14.4,
       "title": "Review the tables",
-      "text": "Every table it found is listed. Tap one to correct it.",
+      "text": "Review the detected tables and correct them if needed.",
       "end": 18.57
      },
      {
@@ -466,7 +473,7 @@ window.TUTORIALS = [
      {
       "start": 24.2,
       "title": "Check the document",
-      "text": "Headings, text and tables are kept, and the text can be edited.",
+      "text": "Check the editable text and tables against the original.",
       "end": 29.38
      },
      {
@@ -475,7 +482,8 @@ window.TUTORIALS = [
       "text": "Tap Share to send the document or save it in another app.",
       "end": 35.53
      }
-    ]
+    ],
+    "hasAudio": true
    },
    {
     "id": "image-to-pdf",
@@ -539,7 +547,8 @@ window.TUTORIALS = [
       "text": "Tap Share to send the document or save it in another app.",
       "end": 30.33
      }
-    ]
+    ],
+    "hasAudio": true
    }
   ]
  },
@@ -609,7 +618,8 @@ window.TUTORIALS = [
       "text": "Tap Share to send the document or save it in another app.",
       "end": 29.93
      }
-    ]
+    ],
+    "hasAudio": true
    },
    {
     "id": "split-pdf",
@@ -667,7 +677,8 @@ window.TUTORIALS = [
       "text": "Tap Share to send the document or save it in another app.",
       "end": 29.17
      }
-    ]
+    ],
+    "hasAudio": false
    },
    {
     "id": "compress-pdf",
@@ -731,7 +742,8 @@ window.TUTORIALS = [
       "text": "Tap Share to send the document or save it in another app.",
       "end": 30.03
      }
-    ]
+    ],
+    "hasAudio": true
    },
    {
     "id": "add-watermark",
@@ -795,7 +807,8 @@ window.TUTORIALS = [
       "text": "Tap Share to send the document or save it in another app.",
       "end": 30.53
      }
-    ]
+    ],
+    "hasAudio": true
    },
    {
     "id": "organize-pages",
@@ -859,7 +872,8 @@ window.TUTORIALS = [
       "text": "Tap Share to send the document or save it in another app.",
       "end": 29.9
      }
-    ]
+    ],
+    "hasAudio": true
    },
    {
     "id": "sign-pdf",
@@ -929,7 +943,8 @@ window.TUTORIALS = [
       "text": "The signed copy is saved. The original is unchanged.",
       "end": 30.9
      }
-    ]
+    ],
+    "hasAudio": true
    }
   ]
  },
@@ -981,7 +996,8 @@ window.TUTORIALS = [
       "text": "Tap a shortcut to go straight to that part of ScannerXI.",
       "end": 34.4
      }
-    ]
+    ],
+    "hasAudio": true
    },
    {
     "id": "lock-screen-widgets",
@@ -1027,7 +1043,8 @@ window.TUTORIALS = [
       "text": "Tap a shortcut on the Lock Screen to open it in ScannerXI.",
       "end": 37.33
      }
-    ]
+    ],
+    "hasAudio": true
    },
    {
     "id": "siri-shortcuts",
@@ -1079,7 +1096,8 @@ window.TUTORIALS = [
       "text": "Say “Open files in ScannerXI” or “Scan a document with ScannerXI.”",
       "end": 29.83
      }
-    ]
+    ],
+    "hasAudio": true
    },
    {
     "id": "action-button",
@@ -1125,7 +1143,8 @@ window.TUTORIALS = [
       "text": "Hold the Action Button on the side of your iPhone.",
       "end": 29.9
      }
-    ]
+    ],
+    "hasAudio": true
    }
   ]
  },
@@ -1177,7 +1196,8 @@ window.TUTORIALS = [
       "text": "Tap Appearance, then System, Light or Dark.",
       "end": 34.2
      }
-    ]
+    ],
+    "hasAudio": true
    }
   ]
  }

@@ -6,7 +6,7 @@ Live: https://ekkacaffle-dot.github.io/ScannerXI-Tutorials/
 Static HTML, CSS and JavaScript with no build step, packages or tracking. Open `index.html` to preview.
 Add `?theme=light` or `?theme=dark` to force an appearance.
 
-20 of 23 videos are finished. Not finished yet: Scan Document, Business Card, QR & Barcode. The page marks them.
+20 of 23 videos are finished. 19 completed videos include English narration; Split PDF is still silent. Not finished yet: Scan Document, Business Card, QR & Barcode. The page marks them.
 
 | File | Purpose |
 |---|---|
@@ -16,3 +16,8 @@ Add `?theme=light` or `?theme=dark` to force an appearance.
 | `widget-guide.html`, `css/styles.css`, `js/tutorial.js`, `js/screens.js`, `js/icons.js` | Animated widget guide |
 | `assets/app-logo.png` | ScannerXI logo |
 | `THIRD-PARTY-NOTICES.txt` | Lucide license notices |
+
+## Tutorial quality
+See [the tutorial quality review](TUTORIAL-QUALITY-REVIEW.md) for the current audit, remaining filming, and the original narration proposal. Run the dependency-free player behavior tests with `node --test tests/library.test.cjs`. Real browser and iPhone playback tests are still required before publishing the review branch.
+
+See [English narration review](NARRATION-REVIEW.md) for the current voiceover status, measured media validation and remaining listening checks.

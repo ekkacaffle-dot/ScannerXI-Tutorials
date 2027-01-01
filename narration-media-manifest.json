@@ -1,0 +1,1273 @@
+[
+  {
+    "id": "action-button",
+    "duration": 34.1,
+    "audio_duration": 34.1,
+    "width": 1080,
+    "height": 2340,
+    "picture_sha256": "0,v,SHA256=f7912980fb8dffd4d4364694aeed6e553ac65a2a667a8e79ac2729f374d80bfa",
+    "source_git_sha": "1768ff86ca937c90455f86283c0240f2b1d22e9f",
+    "audio_peak_dbfs": -4.91,
+    "audio_rms_dbfs": -20.76,
+    "cue_levels": [
+      {
+        "start": 0.1,
+        "end": 2.62,
+        "rms_dbfs": -20.08,
+        "peak_dbfs": -4.94
+      },
+      {
+        "start": 2.82,
+        "end": 10.94,
+        "rms_dbfs": -22.57,
+        "peak_dbfs": -5.0
+      },
+      {
+        "start": 11.14,
+        "end": 16.98,
+        "rms_dbfs": -22.71,
+        "peak_dbfs": -6.07
+      },
+      {
+        "start": 17.18,
+        "end": 20.62,
+        "rms_dbfs": -20.83,
+        "peak_dbfs": -4.98
+      },
+      {
+        "start": 20.82,
+        "end": 24.7,
+        "rms_dbfs": -17.53,
+        "peak_dbfs": -4.91
+      },
+      {
+        "start": 24.9,
+        "end": 29.8,
+        "rms_dbfs": -21.2,
+        "peak_dbfs": -5.02
+      },
+      {
+        "start": 30.55,
+        "end": 33.5,
+        "rms_dbfs": -17.62,
+        "peak_dbfs": -5.0
+      }
+    ],
+    "quiet_cues": [],
+    "output_bytes": 6347564,
+    "audio_codec": "aac",
+    "narrated_git_sha": "33677e708c2ba6fff1ed0c7cef6058ef02e0d2dc",
+    "decode_passed": true
+  },
+  {
+    "id": "add-watermark",
+    "duration": 34.733333,
+    "audio_duration": 34.733,
+    "width": 1080,
+    "height": 2340,
+    "picture_sha256": "0,v,SHA256=d37c3ed9a47afec737e54c2df6dc80503e0db3f73f60b668df5f386c3c0b6bf8",
+    "source_git_sha": "43501176869ad2caa9246c90b9fd21aae686332a",
+    "audio_peak_dbfs": -4.22,
+    "audio_rms_dbfs": -21.35,
+    "cue_levels": [
+      {
+        "start": 0.1,
+        "end": 2.38,
+        "rms_dbfs": -22.79,
+        "peak_dbfs": -8.94
+      },
+      {
+        "start": 2.58,
+        "end": 5.52,
+        "rms_dbfs": -19.72,
+        "peak_dbfs": -7.31
+      },
+      {
+        "start": 5.72,
+        "end": 10.65,
+        "rms_dbfs": -23.53,
+        "peak_dbfs": -9.6
+      },
+      {
+        "start": 10.85,
+        "end": 14.05,
+        "rms_dbfs": -21.39,
+        "peak_dbfs": -4.65
+      },
+      {
+        "start": 14.25,
+        "end": 17.86,
+        "rms_dbfs": -22.08,
+        "peak_dbfs": -4.8
+      },
+      {
+        "start": 18.06,
+        "end": 20.95,
+        "rms_dbfs": -20.79,
+        "peak_dbfs": -6.7
+      },
+      {
+        "start": 21.15,
+        "end": 23.9,
+        "rms_dbfs": -20.73,
+        "peak_dbfs": -4.92
+      },
+      {
+        "start": 24.1,
+        "end": 26.13,
+        "rms_dbfs": -18.66,
+        "peak_dbfs": -4.22
+      },
+      {
+        "start": 26.33,
+        "end": 30.43,
+        "rms_dbfs": -21.18,
+        "peak_dbfs": -6.89
+      },
+      {
+        "start": 31.18,
+        "end": 34.13,
+        "rms_dbfs": -18.95,
+        "peak_dbfs": -5.67
+      }
+    ],
+    "quiet_cues": [],
+    "output_bytes": 2514711,
+    "audio_codec": "aac",
+    "narrated_git_sha": "939d802eab8bf8d47a65d26e73f872bf93ad401d",
+    "decode_passed": true
+  },
+  {
+    "id": "compress-pdf",
+    "duration": 34.233333,
+    "audio_duration": 34.233,
+    "width": 1080,
+    "height": 2340,
+    "picture_sha256": "0,v,SHA256=b7fb98af3c1d94f4d654365568f5a8a5a968959cadd497ba27c15ff6c8c1df96",
+    "source_git_sha": "2983e2d5d2e7909f91660f59c9bca21e18ddaffa",
+    "audio_peak_dbfs": -2.35,
+    "audio_rms_dbfs": -18.3,
+    "cue_levels": [
+      {
+        "start": 0.1,
+        "end": 2.35,
+        "rms_dbfs": -18.95,
+        "peak_dbfs": -2.45
+      },
+      {
+        "start": 2.55,
+        "end": 5.48,
+        "rms_dbfs": -18.61,
+        "peak_dbfs": -3.82
+      },
+      {
+        "start": 5.68,
+        "end": 8.78,
+        "rms_dbfs": -18.95,
+        "peak_dbfs": -2.35
+      },
+      {
+        "start": 8.98,
+        "end": 12.52,
+        "rms_dbfs": -17.63,
+        "peak_dbfs": -2.5
+      },
+      {
+        "start": 12.72,
+        "end": 15.95,
+        "rms_dbfs": -18.93,
+        "peak_dbfs": -2.55
+      },
+      {
+        "start": 16.15,
+        "end": 19.38,
+        "rms_dbfs": -16.75,
+        "peak_dbfs": -2.5
+      },
+      {
+        "start": 19.58,
+        "end": 22.7,
+        "rms_dbfs": -15.31,
+        "peak_dbfs": -2.5
+      },
+      {
+        "start": 22.9,
+        "end": 25.33,
+        "rms_dbfs": -21.54,
+        "peak_dbfs": -2.89
+      },
+      {
+        "start": 25.53,
+        "end": 29.93,
+        "rms_dbfs": -18.6,
+        "peak_dbfs": -2.48
+      },
+      {
+        "start": 30.68,
+        "end": 33.63,
+        "rms_dbfs": -17.12,
+        "peak_dbfs": -2.52
+      }
+    ],
+    "quiet_cues": [],
+    "output_bytes": 2421625,
+    "audio_codec": "aac",
+    "narrated_git_sha": "c6524f4919b5c8395f839475cb41f19df9de8fb7",
+    "decode_passed": true
+  },
+  {
+    "id": "home-screen-widgets",
+    "duration": 38.6,
+    "audio_duration": 38.6,
+    "width": 1080,
+    "height": 2340,
+    "picture_sha256": "0,v,SHA256=00899d458e07260db61ab41e9afd010b3a43d9f7b70ea557f97ac75a3e122473",
+    "source_git_sha": "96db734d36ae6b0b69b43c15f6e64631cf2589ee",
+    "audio_peak_dbfs": -1.93,
+    "audio_rms_dbfs": -18.08,
+    "cue_levels": [
+      {
+        "start": 0.1,
+        "end": 2.18,
+        "rms_dbfs": -17.7,
+        "peak_dbfs": -1.93
+      },
+      {
+        "start": 2.38,
+        "end": 9.58,
+        "rms_dbfs": -17.01,
+        "peak_dbfs": -2.46
+      },
+      {
+        "start": 9.78,
+        "end": 14.75,
+        "rms_dbfs": -16.73,
+        "peak_dbfs": -2.48
+      },
+      {
+        "start": 14.95,
+        "end": 23.42,
+        "rms_dbfs": -18.19,
+        "peak_dbfs": -2.48
+      },
+      {
+        "start": 23.62,
+        "end": 28.82,
+        "rms_dbfs": -21.71,
+        "peak_dbfs": -3.67
+      },
+      {
+        "start": 29.02,
+        "end": 34.3,
+        "rms_dbfs": -16.78,
+        "peak_dbfs": -2.38
+      },
+      {
+        "start": 35.05,
+        "end": 38,
+        "rms_dbfs": -18.77,
+        "peak_dbfs": -4.01
+      }
+    ],
+    "quiet_cues": [],
+    "output_bytes": 7747187,
+    "audio_codec": "aac",
+    "narrated_git_sha": "996bc47a455f9850cb0bc058c7bc37c2b05ce53c",
+    "decode_passed": true
+  },
+  {
+    "id": "image-to-pdf",
+    "duration": 34.533333,
+    "audio_duration": 34.533,
+    "width": 1080,
+    "height": 2340,
+    "picture_sha256": "0,v,SHA256=a589b1ac6b441abe98c7609aeb1f25e65ddb0f7856e4a0af1a508e3ebe447628",
+    "source_git_sha": "996d544d839072784d0bf81c033e9ec76b2b8ed5",
+    "audio_peak_dbfs": -2.42,
+    "audio_rms_dbfs": -18.15,
+    "cue_levels": [
+      {
+        "start": 0.1,
+        "end": 2.38,
+        "rms_dbfs": -17.15,
+        "peak_dbfs": -2.5
+      },
+      {
+        "start": 2.58,
+        "end": 5.48,
+        "rms_dbfs": -19.15,
+        "peak_dbfs": -3.09
+      },
+      {
+        "start": 5.68,
+        "end": 11.58,
+        "rms_dbfs": -20.54,
+        "peak_dbfs": -2.48
+      },
+      {
+        "start": 11.78,
+        "end": 14.48,
+        "rms_dbfs": -17.32,
+        "peak_dbfs": -2.49
+      },
+      {
+        "start": 14.68,
+        "end": 17.35,
+        "rms_dbfs": -18.5,
+        "peak_dbfs": -2.45
+      },
+      {
+        "start": 17.55,
+        "end": 20.85,
+        "rms_dbfs": -16.73,
+        "peak_dbfs": -2.42
+      },
+      {
+        "start": 21.05,
+        "end": 24.23,
+        "rms_dbfs": -16.28,
+        "peak_dbfs": -2.42
+      },
+      {
+        "start": 24.43,
+        "end": 26.2,
+        "rms_dbfs": -20.3,
+        "peak_dbfs": -2.52
+      },
+      {
+        "start": 26.4,
+        "end": 30.23,
+        "rms_dbfs": -17.92,
+        "peak_dbfs": -2.44
+      },
+      {
+        "start": 30.98,
+        "end": 33.93,
+        "rms_dbfs": -15.34,
+        "peak_dbfs": -2.48
+      }
+    ],
+    "quiet_cues": [],
+    "output_bytes": 2722746,
+    "audio_codec": "aac",
+    "narrated_git_sha": "e40b01ee4d3b567956df73e5d2f704d2f7fcac80",
+    "decode_passed": true
+  },
+  {
+    "id": "import-file",
+    "duration": 38.266667,
+    "audio_duration": 38.266,
+    "width": 1080,
+    "height": 2340,
+    "picture_sha256": "0,v,SHA256=674b759ec850045ae52ee87cfbc751c91cf485a3bdc7ff5c04d2b5d8024ba66d",
+    "source_git_sha": "a5600fd1ae89c6c991d04160af7d3f7813b7983e",
+    "audio_peak_dbfs": -2.31,
+    "audio_rms_dbfs": -19.26,
+    "cue_levels": [
+      {
+        "start": 0.1,
+        "end": 2.38,
+        "rms_dbfs": -17.31,
+        "peak_dbfs": -2.49
+      },
+      {
+        "start": 2.58,
+        "end": 5.52,
+        "rms_dbfs": -19.56,
+        "peak_dbfs": -2.96
+      },
+      {
+        "start": 5.72,
+        "end": 8.55,
+        "rms_dbfs": -20.57,
+        "peak_dbfs": -2.5
+      },
+      {
+        "start": 8.75,
+        "end": 13.93,
+        "rms_dbfs": -20.89,
+        "peak_dbfs": -3.72
+      },
+      {
+        "start": 14.13,
+        "end": 17.53,
+        "rms_dbfs": -17.67,
+        "peak_dbfs": -2.44
+      },
+      {
+        "start": 17.73,
+        "end": 21.32,
+        "rms_dbfs": -18.71,
+        "peak_dbfs": -4.22
+      },
+      {
+        "start": 21.52,
+        "end": 25.47,
+        "rms_dbfs": -22.13,
+        "peak_dbfs": -2.31
+      },
+      {
+        "start": 25.67,
+        "end": 29.07,
+        "rms_dbfs": -19.43,
+        "peak_dbfs": -2.35
+      },
+      {
+        "start": 29.27,
+        "end": 33.97,
+        "rms_dbfs": -18.24,
+        "peak_dbfs": -2.49
+      },
+      {
+        "start": 34.72,
+        "end": 37.67,
+        "rms_dbfs": -16.11,
+        "peak_dbfs": -2.43
+      }
+    ],
+    "quiet_cues": [],
+    "output_bytes": 2829676,
+    "audio_codec": "aac",
+    "narrated_git_sha": "5e65e33c3155f44c720e3e48a37c56dfd076086e",
+    "decode_passed": true
+  },
+  {
+    "id": "import-photo",
+    "duration": 34.1,
+    "audio_duration": 34.1,
+    "width": 1080,
+    "height": 2340,
+    "picture_sha256": "0,v,SHA256=236de4d1339822363cd05ff4cbdd53f6970d8bef68543154811be4e25dbedeb9",
+    "source_git_sha": "7c199cf00627f4e8498f510dbcc368c4f2a9e4e6",
+    "audio_peak_dbfs": -2.36,
+    "audio_rms_dbfs": -19.19,
+    "cue_levels": [
+      {
+        "start": 0.1,
+        "end": 2.38,
+        "rms_dbfs": -17.99,
+        "peak_dbfs": -2.5
+      },
+      {
+        "start": 2.58,
+        "end": 5.28,
+        "rms_dbfs": -20.15,
+        "peak_dbfs": -4.88
+      },
+      {
+        "start": 5.48,
+        "end": 9.08,
+        "rms_dbfs": -21.12,
+        "peak_dbfs": -5.72
+      },
+      {
+        "start": 9.28,
+        "end": 18.05,
+        "rms_dbfs": -23.13,
+        "peak_dbfs": -2.48
+      },
+      {
+        "start": 18.25,
+        "end": 20.65,
+        "rms_dbfs": -18.82,
+        "peak_dbfs": -2.48
+      },
+      {
+        "start": 20.85,
+        "end": 23.92,
+        "rms_dbfs": -15.04,
+        "peak_dbfs": -2.49
+      },
+      {
+        "start": 24.12,
+        "end": 27.2,
+        "rms_dbfs": -19.83,
+        "peak_dbfs": -2.48
+      },
+      {
+        "start": 27.4,
+        "end": 29.8,
+        "rms_dbfs": -16.46,
+        "peak_dbfs": -3.85
+      },
+      {
+        "start": 30.55,
+        "end": 33.5,
+        "rms_dbfs": -16.63,
+        "peak_dbfs": -2.36
+      }
+    ],
+    "quiet_cues": [],
+    "output_bytes": 3069959,
+    "audio_codec": "aac",
+    "narrated_git_sha": "8860719a643321db4b396ef9cf3735c20da09f61",
+    "decode_passed": true
+  },
+  {
+    "id": "lock-screen-widgets",
+    "duration": 41.533008,
+    "audio_duration": 41.533,
+    "width": 1080,
+    "height": 2340,
+    "picture_sha256": "0,v,SHA256=b60ba09d9e68b1321e4ca60ffdf17da02ad2ab38027441ec9884ac1d64171409",
+    "source_git_sha": "b1567ce651645e6444840bacb4399590b2fa5bd6",
+    "audio_peak_dbfs": -2.36,
+    "audio_rms_dbfs": -19.1,
+    "cue_levels": [
+      {
+        "start": 0.1,
+        "end": 2.35,
+        "rms_dbfs": -17.6,
+        "peak_dbfs": -3.46
+      },
+      {
+        "start": 2.55,
+        "end": 8.55,
+        "rms_dbfs": -19.63,
+        "peak_dbfs": -2.36
+      },
+      {
+        "start": 8.75,
+        "end": 15.62,
+        "rms_dbfs": -20.24,
+        "peak_dbfs": -2.47
+      },
+      {
+        "start": 15.82,
+        "end": 24.75,
+        "rms_dbfs": -19.12,
+        "peak_dbfs": -2.47
+      },
+      {
+        "start": 24.95,
+        "end": 34.95,
+        "rms_dbfs": -17.7,
+        "peak_dbfs": -2.49
+      },
+      {
+        "start": 35.15,
+        "end": 37.23,
+        "rms_dbfs": -16.96,
+        "peak_dbfs": -2.46
+      },
+      {
+        "start": 37.98,
+        "end": 40.93,
+        "rms_dbfs": -24.91,
+        "peak_dbfs": -9.96
+      }
+    ],
+    "quiet_cues": [],
+    "output_bytes": 10660816,
+    "audio_codec": "aac",
+    "narrated_git_sha": "9b4f2909f0cd48fb9712a8df8bd0786fe06bf7e7",
+    "decode_passed": true
+  },
+  {
+    "id": "math-scan",
+    "duration": 34.333333,
+    "audio_duration": 34.333,
+    "width": 1080,
+    "height": 2340,
+    "picture_sha256": "0,v,SHA256=6f6f1bf09d7ab315363d2cb830e0a03b4cbc95bc8ced133f0a9c03649117c5aa",
+    "source_git_sha": "b506803e1af0200b77d20ed899aff391dff38cce",
+    "audio_peak_dbfs": -2.35,
+    "audio_rms_dbfs": -18.87,
+    "cue_levels": [
+      {
+        "start": 0.1,
+        "end": 2.38,
+        "rms_dbfs": -20.61,
+        "peak_dbfs": -2.52
+      },
+      {
+        "start": 2.58,
+        "end": 5.52,
+        "rms_dbfs": -19.56,
+        "peak_dbfs": -2.57
+      },
+      {
+        "start": 5.72,
+        "end": 10.98,
+        "rms_dbfs": -18.16,
+        "peak_dbfs": -3.75
+      },
+      {
+        "start": 11.18,
+        "end": 15.12,
+        "rms_dbfs": -18.69,
+        "peak_dbfs": -2.47
+      },
+      {
+        "start": 15.32,
+        "end": 18.5,
+        "rms_dbfs": -18.28,
+        "peak_dbfs": -2.46
+      },
+      {
+        "start": 18.7,
+        "end": 22.33,
+        "rms_dbfs": -19.42,
+        "peak_dbfs": -2.44
+      },
+      {
+        "start": 22.53,
+        "end": 30.03,
+        "rms_dbfs": -20.02,
+        "peak_dbfs": -3.05
+      },
+      {
+        "start": 30.78,
+        "end": 33.73,
+        "rms_dbfs": -14.86,
+        "peak_dbfs": -2.35
+      }
+    ],
+    "quiet_cues": [],
+    "output_bytes": 2291048,
+    "audio_codec": "aac",
+    "narrated_git_sha": "b7d223b4153917318cb4520686e391a419e618f3",
+    "decode_passed": true
+  },
+  {
+    "id": "merge-pdf",
+    "duration": 34.133333,
+    "audio_duration": 34.133,
+    "width": 1080,
+    "height": 2340,
+    "picture_sha256": "0,v,SHA256=cfb1dc7bf1fae1f9d71530692f9b77380b9a359f883a1caaaf14f1ed935a048c",
+    "source_git_sha": "a1c1dabaa9230180bfebd1baa5c25764a6322727",
+    "audio_peak_dbfs": -2.19,
+    "audio_rms_dbfs": -20.3,
+    "cue_levels": [
+      {
+        "start": 0.1,
+        "end": 2.38,
+        "rms_dbfs": -19.04,
+        "peak_dbfs": -3.19
+      },
+      {
+        "start": 2.58,
+        "end": 5.48,
+        "rms_dbfs": -18.64,
+        "peak_dbfs": -4.17
+      },
+      {
+        "start": 5.68,
+        "end": 9.88,
+        "rms_dbfs": -19.25,
+        "peak_dbfs": -2.58
+      },
+      {
+        "start": 10.08,
+        "end": 12.22,
+        "rms_dbfs": -19.69,
+        "peak_dbfs": -4.78
+      },
+      {
+        "start": 12.42,
+        "end": 15.72,
+        "rms_dbfs": -17.51,
+        "peak_dbfs": -2.52
+      },
+      {
+        "start": 15.92,
+        "end": 19.12,
+        "rms_dbfs": -22.54,
+        "peak_dbfs": -5.4
+      },
+      {
+        "start": 19.32,
+        "end": 22.03,
+        "rms_dbfs": -21.25,
+        "peak_dbfs": -2.47
+      },
+      {
+        "start": 22.23,
+        "end": 24.93,
+        "rms_dbfs": -20.78,
+        "peak_dbfs": -3.74
+      },
+      {
+        "start": 25.13,
+        "end": 29.83,
+        "rms_dbfs": -21.62,
+        "peak_dbfs": -2.51
+      },
+      {
+        "start": 30.58,
+        "end": 33.53,
+        "rms_dbfs": -20.7,
+        "peak_dbfs": -2.19
+      }
+    ],
+    "quiet_cues": [],
+    "output_bytes": 2435286,
+    "audio_codec": "aac",
+    "narrated_git_sha": "0930376278dab9fadd829145b533027303b15fd0",
+    "decode_passed": true
+  },
+  {
+    "id": "organize-pages",
+    "duration": 34.1,
+    "audio_duration": 34.1,
+    "width": 1080,
+    "height": 2340,
+    "picture_sha256": "0,v,SHA256=2e7d160a8c3ef123695509bdb583d7865770f5803695eb003f56569f9f45f0b7",
+    "source_git_sha": "1a6043335411afccb9efb676f25b7decb41e0945",
+    "audio_peak_dbfs": -2.35,
+    "audio_rms_dbfs": -18.08,
+    "cue_levels": [
+      {
+        "start": 0.1,
+        "end": 2.38,
+        "rms_dbfs": -19.28,
+        "peak_dbfs": -2.49
+      },
+      {
+        "start": 2.58,
+        "end": 5.48,
+        "rms_dbfs": -17.92,
+        "peak_dbfs": -2.5
+      },
+      {
+        "start": 5.68,
+        "end": 8.78,
+        "rms_dbfs": -20.86,
+        "peak_dbfs": -2.63
+      },
+      {
+        "start": 8.98,
+        "end": 12.45,
+        "rms_dbfs": -17.67,
+        "peak_dbfs": -3.02
+      },
+      {
+        "start": 12.65,
+        "end": 15.98,
+        "rms_dbfs": -17.25,
+        "peak_dbfs": -2.51
+      },
+      {
+        "start": 16.18,
+        "end": 19.62,
+        "rms_dbfs": -17.93,
+        "peak_dbfs": -2.63
+      },
+      {
+        "start": 19.82,
+        "end": 22.53,
+        "rms_dbfs": -15.89,
+        "peak_dbfs": -2.35
+      },
+      {
+        "start": 22.73,
+        "end": 25.17,
+        "rms_dbfs": -20.38,
+        "peak_dbfs": -3.12
+      },
+      {
+        "start": 25.37,
+        "end": 29.8,
+        "rms_dbfs": -18.62,
+        "peak_dbfs": -2.4
+      },
+      {
+        "start": 30.55,
+        "end": 33.5,
+        "rms_dbfs": -14.68,
+        "peak_dbfs": -2.47
+      }
+    ],
+    "quiet_cues": [],
+    "output_bytes": 2243715,
+    "audio_codec": "aac",
+    "narrated_git_sha": "fbf24e924c29253f8e40b9078f083d84173af8c6",
+    "decode_passed": true
+  },
+  {
+    "id": "pdf-to-excel",
+    "duration": 40.666667,
+    "audio_duration": 40.666,
+    "width": 1080,
+    "height": 2340,
+    "picture_sha256": "0,v,SHA256=aab8568ca8593c65104a0c19c10de16459aa2082d2c3881f6b4778bb491f3654",
+    "source_git_sha": "86fc031e7622d28400dc214062d08e75533a185e",
+    "audio_peak_dbfs": -2.23,
+    "audio_rms_dbfs": -19.72,
+    "cue_levels": [
+      {
+        "start": 0.1,
+        "end": 2.42,
+        "rms_dbfs": -18.35,
+        "peak_dbfs": -2.87
+      },
+      {
+        "start": 2.62,
+        "end": 5.55,
+        "rms_dbfs": -18.66,
+        "peak_dbfs": -2.59
+      },
+      {
+        "start": 5.75,
+        "end": 11.9,
+        "rms_dbfs": -18.3,
+        "peak_dbfs": -2.23
+      },
+      {
+        "start": 12.1,
+        "end": 15.7,
+        "rms_dbfs": -20.55,
+        "peak_dbfs": -5.62
+      },
+      {
+        "start": 15.9,
+        "end": 17.58,
+        "rms_dbfs": -22.12,
+        "peak_dbfs": -7.47
+      },
+      {
+        "start": 17.78,
+        "end": 21.23,
+        "rms_dbfs": -20.53,
+        "peak_dbfs": -6.14
+      },
+      {
+        "start": 21.43,
+        "end": 29.82,
+        "rms_dbfs": -19.98,
+        "peak_dbfs": -5.28
+      },
+      {
+        "start": 30.02,
+        "end": 36.37,
+        "rms_dbfs": -20.15,
+        "peak_dbfs": -3.35
+      },
+      {
+        "start": 37.12,
+        "end": 40.07,
+        "rms_dbfs": -17.59,
+        "peak_dbfs": -2.95
+      }
+    ],
+    "quiet_cues": [],
+    "output_bytes": 2975563,
+    "audio_codec": "aac",
+    "narrated_git_sha": "64e570af84e50ce0f52052802dc3c83c8cd85c9c",
+    "decode_passed": true
+  },
+  {
+    "id": "pdf-to-image",
+    "duration": 38.1,
+    "audio_duration": 38.1,
+    "width": 1080,
+    "height": 2340,
+    "picture_sha256": "0,v,SHA256=f1b6354e91a9746566ce34031667828d992e293e5feb72995aba80ff0ae64533",
+    "source_git_sha": "735e05801cba1881d80bb82ee5f8713a6b4a08d1",
+    "audio_peak_dbfs": -2.5,
+    "audio_rms_dbfs": -19.5,
+    "cue_levels": [
+      {
+        "start": 0.1,
+        "end": 2.38,
+        "rms_dbfs": -19.31,
+        "peak_dbfs": -2.5
+      },
+      {
+        "start": 2.58,
+        "end": 5.48,
+        "rms_dbfs": -18.41,
+        "peak_dbfs": -5.14
+      },
+      {
+        "start": 5.68,
+        "end": 10.65,
+        "rms_dbfs": -21.12,
+        "peak_dbfs": -2.56
+      },
+      {
+        "start": 10.85,
+        "end": 16.22,
+        "rms_dbfs": -19.11,
+        "peak_dbfs": -5.39
+      },
+      {
+        "start": 16.42,
+        "end": 24.08,
+        "rms_dbfs": -20.48,
+        "peak_dbfs": -2.84
+      },
+      {
+        "start": 24.28,
+        "end": 29.43,
+        "rms_dbfs": -17.75,
+        "peak_dbfs": -2.64
+      },
+      {
+        "start": 29.63,
+        "end": 33.8,
+        "rms_dbfs": -19.51,
+        "peak_dbfs": -4.11
+      },
+      {
+        "start": 34.55,
+        "end": 37.5,
+        "rms_dbfs": -17.52,
+        "peak_dbfs": -3.08
+      }
+    ],
+    "quiet_cues": [],
+    "output_bytes": 3351111,
+    "audio_codec": "aac",
+    "narrated_git_sha": "0bbe5c9d6600a3d5615e17836b4610e5cee63ecb",
+    "decode_passed": true
+  },
+  {
+    "id": "pdf-to-word",
+    "duration": 39.733333,
+    "audio_duration": 39.733,
+    "width": 1080,
+    "height": 2340,
+    "picture_sha256": "0,v,SHA256=f067540d795c00f9982ecbc53688ff73d83425b99a7127e92ca8a3289937d2b3",
+    "source_git_sha": "fbac6f1e88da226d911ea8db39b193987cfe10cc",
+    "audio_peak_dbfs": -1.78,
+    "audio_rms_dbfs": -21.0,
+    "cue_levels": [],
+    "quiet_cues": [],
+    "output_bytes": 2946150,
+    "audio_codec": "aac",
+    "narrated_git_sha": "a7f3764b72d12d764be43951d2855bdfd76782aa",
+    "decode_passed": true
+  },
+  {
+    "id": "scannerxi-files",
+    "duration": 34.333333,
+    "audio_duration": 34.333,
+    "width": 1080,
+    "height": 2340,
+    "picture_sha256": "0,v,SHA256=0df4d89f2652b0e114d3d0a76a4ffcf6b12249f1d29aa9a410be31d0658ae954",
+    "source_git_sha": "0b61c019a3f315829c042c45e8d48aa110c5653d",
+    "audio_peak_dbfs": -2.05,
+    "audio_rms_dbfs": -17.75,
+    "cue_levels": [
+      {
+        "start": 0.1,
+        "end": 2.38,
+        "rms_dbfs": -17.16,
+        "peak_dbfs": -2.67
+      },
+      {
+        "start": 2.58,
+        "end": 8.38,
+        "rms_dbfs": -18.6,
+        "peak_dbfs": -2.51
+      },
+      {
+        "start": 8.58,
+        "end": 12.02,
+        "rms_dbfs": -17.21,
+        "peak_dbfs": -2.5
+      },
+      {
+        "start": 12.22,
+        "end": 17.15,
+        "rms_dbfs": -20.47,
+        "peak_dbfs": -2.5
+      },
+      {
+        "start": 17.35,
+        "end": 21.28,
+        "rms_dbfs": -17.21,
+        "peak_dbfs": -2.29
+      },
+      {
+        "start": 21.48,
+        "end": 30.03,
+        "rms_dbfs": -17.18,
+        "peak_dbfs": -2.4
+      },
+      {
+        "start": 30.78,
+        "end": 33.73,
+        "rms_dbfs": -14.65,
+        "peak_dbfs": -2.05
+      }
+    ],
+    "quiet_cues": [],
+    "output_bytes": 2670672,
+    "audio_codec": "aac",
+    "narrated_git_sha": "e23e64dca1945402cb2045aae21e26ccf7c7b29c",
+    "decode_passed": true
+  },
+  {
+    "id": "settings",
+    "duration": 38.4,
+    "audio_duration": 38.4,
+    "width": 1080,
+    "height": 2340,
+    "picture_sha256": "0,v,SHA256=fda9d9f39a9a871e9f7545289f41e019e1f4e93553ecf2e5d5c9a2f4570dbac8",
+    "source_git_sha": "83cf09e62fd89dd7f5ac0b2c89857c9aa1113829",
+    "audio_peak_dbfs": -2.41,
+    "audio_rms_dbfs": -20.2,
+    "cue_levels": [
+      {
+        "start": 0.1,
+        "end": 2.38,
+        "rms_dbfs": -20.6,
+        "peak_dbfs": -2.47
+      },
+      {
+        "start": 2.58,
+        "end": 5.6,
+        "rms_dbfs": -21.01,
+        "peak_dbfs": -7.56
+      },
+      {
+        "start": 5.8,
+        "end": 9.92,
+        "rms_dbfs": -21.67,
+        "peak_dbfs": -2.5
+      },
+      {
+        "start": 10.12,
+        "end": 16.22,
+        "rms_dbfs": -20.57,
+        "peak_dbfs": -2.5
+      },
+      {
+        "start": 16.42,
+        "end": 22.08,
+        "rms_dbfs": -20.23,
+        "peak_dbfs": -2.89
+      },
+      {
+        "start": 22.28,
+        "end": 34.1,
+        "rms_dbfs": -19.37,
+        "peak_dbfs": -2.42
+      },
+      {
+        "start": 34.85,
+        "end": 37.8,
+        "rms_dbfs": -17.62,
+        "peak_dbfs": -2.41
+      }
+    ],
+    "quiet_cues": [],
+    "output_bytes": 3074399,
+    "audio_codec": "aac",
+    "narrated_git_sha": "eff6d917e28d443042857262e67447690bf9c32f",
+    "decode_passed": true
+  },
+  {
+    "id": "sign-pdf",
+    "duration": 35.1,
+    "audio_duration": 35.1,
+    "width": 1080,
+    "height": 2340,
+    "picture_sha256": "0,v,SHA256=0a812b33f806cf4575dd6a12be4f6a2240e5c9f695acda892036ec296da28814",
+    "source_git_sha": "9e7f4dc137a9c9799eb83062dce468e08eeae1ef",
+    "audio_peak_dbfs": -2.03,
+    "audio_rms_dbfs": -18.64,
+    "cue_levels": [
+      {
+        "start": 0.1,
+        "end": 2.42,
+        "rms_dbfs": -22.95,
+        "peak_dbfs": -2.49
+      },
+      {
+        "start": 2.62,
+        "end": 5.08,
+        "rms_dbfs": -17.81,
+        "peak_dbfs": -2.48
+      },
+      {
+        "start": 5.28,
+        "end": 9.18,
+        "rms_dbfs": -19.52,
+        "peak_dbfs": -2.5
+      },
+      {
+        "start": 9.38,
+        "end": 11.65,
+        "rms_dbfs": -18.66,
+        "peak_dbfs": -2.48
+      },
+      {
+        "start": 11.85,
+        "end": 15.58,
+        "rms_dbfs": -18.49,
+        "peak_dbfs": -2.24
+      },
+      {
+        "start": 15.78,
+        "end": 19.28,
+        "rms_dbfs": -18.92,
+        "peak_dbfs": -2.7
+      },
+      {
+        "start": 19.48,
+        "end": 22.58,
+        "rms_dbfs": -19.45,
+        "peak_dbfs": -2.42
+      },
+      {
+        "start": 22.78,
+        "end": 25.02,
+        "rms_dbfs": -15.9,
+        "peak_dbfs": -2.49
+      },
+      {
+        "start": 25.22,
+        "end": 27.1,
+        "rms_dbfs": -17.84,
+        "peak_dbfs": -2.03
+      },
+      {
+        "start": 27.3,
+        "end": 30.8,
+        "rms_dbfs": -17.42,
+        "peak_dbfs": -2.29
+      },
+      {
+        "start": 31.55,
+        "end": 34.5,
+        "rms_dbfs": -16.36,
+        "peak_dbfs": -2.52
+      }
+    ],
+    "quiet_cues": [],
+    "output_bytes": 2996238,
+    "audio_codec": "aac",
+    "narrated_git_sha": "bcbd08926f76b7abba2ef710cac202323a2c2629",
+    "decode_passed": true
+  },
+  {
+    "id": "siri-shortcuts",
+    "duration": 34.033333,
+    "audio_duration": 34.033,
+    "width": 1080,
+    "height": 2340,
+    "picture_sha256": "0,v,SHA256=cba26287d581833f3d43a6e7abbbc76cea6132af16f713739715d03ccc6baa14",
+    "source_git_sha": "ec81443e57d6b28fe3ea3c50bf5bde475119db20",
+    "audio_peak_dbfs": -2.47,
+    "audio_rms_dbfs": -19.37,
+    "cue_levels": [
+      {
+        "start": 0.1,
+        "end": 3.97,
+        "rms_dbfs": -18.01,
+        "peak_dbfs": -2.54
+      },
+      {
+        "start": 4.17,
+        "end": 7.48,
+        "rms_dbfs": -17.87,
+        "peak_dbfs": -2.51
+      },
+      {
+        "start": 7.68,
+        "end": 13.8,
+        "rms_dbfs": -18.8,
+        "peak_dbfs": -2.52
+      },
+      {
+        "start": 14,
+        "end": 16.3,
+        "rms_dbfs": -18.93,
+        "peak_dbfs": -3.19
+      },
+      {
+        "start": 16.5,
+        "end": 20.1,
+        "rms_dbfs": -19.8,
+        "peak_dbfs": -2.47
+      },
+      {
+        "start": 20.3,
+        "end": 22.37,
+        "rms_dbfs": -19.06,
+        "peak_dbfs": -3.08
+      },
+      {
+        "start": 22.57,
+        "end": 29.73,
+        "rms_dbfs": -19.95,
+        "peak_dbfs": -3.27
+      },
+      {
+        "start": 30.48,
+        "end": 33.43,
+        "rms_dbfs": -19.59,
+        "peak_dbfs": -3.53
+      }
+    ],
+    "quiet_cues": [],
+    "output_bytes": 3429939,
+    "audio_codec": "aac",
+    "narrated_git_sha": "7a87a2082fc72ec9a41bbeb0786d2108f10c994a",
+    "decode_passed": true
+  },
+  {
+    "id": "text-ocr",
+    "duration": 31.566667,
+    "audio_duration": 31.566,
+    "width": 1080,
+    "height": 2340,
+    "picture_sha256": "0,v,SHA256=efc73a021d3fd66b37d4592784f1fe93134c057feaed3541c34c877f36b7c2bf",
+    "source_git_sha": "16c05dc1e2b947b677fc9db01fb48fb7c1e7d66a",
+    "audio_peak_dbfs": -2.5,
+    "audio_rms_dbfs": -20.37,
+    "cue_levels": [
+      {
+        "start": 0.1,
+        "end": 2.38,
+        "rms_dbfs": -19.78,
+        "peak_dbfs": -2.52
+      },
+      {
+        "start": 2.58,
+        "end": 7.1,
+        "rms_dbfs": -18.89,
+        "peak_dbfs": -2.6
+      },
+      {
+        "start": 7.3,
+        "end": 10.13,
+        "rms_dbfs": -20.23,
+        "peak_dbfs": -5.1
+      },
+      {
+        "start": 10.33,
+        "end": 15.22,
+        "rms_dbfs": -19.21,
+        "peak_dbfs": -2.53
+      },
+      {
+        "start": 15.42,
+        "end": 18.55,
+        "rms_dbfs": -20.05,
+        "peak_dbfs": -2.5
+      },
+      {
+        "start": 18.75,
+        "end": 27.27,
+        "rms_dbfs": -21.71,
+        "peak_dbfs": -3.14
+      },
+      {
+        "start": 28.02,
+        "end": 30.97,
+        "rms_dbfs": -19.56,
+        "peak_dbfs": -2.55
+      }
+    ],
+    "quiet_cues": [],
+    "output_bytes": 2625457,
+    "audio_codec": "aac",
+    "narrated_git_sha": "a916089a18812f802b2ce7687d8c4160231a8074",
+    "decode_passed": true
+  }
+]
