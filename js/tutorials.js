@@ -208,7 +208,7 @@ window.TUTORIALS = [
      {
       "start": 7.2,
       "title": "Read the text",
-      "text": "The words are now real text.",
+      "text": "Check the recognized text against the original.",
       "end": 10.23
      },
      {
@@ -285,7 +285,7 @@ window.TUTORIALS = [
      {
       "start": 22.43,
       "title": "Follow the steps",
-      "text": "Every step is explained, and the answer is checked at the end.",
+      "text": "Review each solution step and check the final answer.",
       "end": 30.13
      }
     ]
@@ -384,7 +384,7 @@ window.TUTORIALS = [
      {
       "start": 12.0,
       "title": "Check the table",
-      "text": "ScannerXI finds the table and shows every row and column.",
+      "text": "Check the detected rows, columns and values.",
       "end": 15.8
      },
      {
@@ -402,7 +402,7 @@ window.TUTORIALS = [
      {
       "start": 21.33,
       "title": "Check the spreadsheet",
-      "text": "Each value has its own cell, ready to edit or calculate.",
+      "text": "Check the editable cells against the original.",
       "end": 29.92
      },
      {
@@ -448,7 +448,7 @@ window.TUTORIALS = [
      {
       "start": 14.4,
       "title": "Review the tables",
-      "text": "Every table it found is listed. Tap one to correct it.",
+      "text": "Review the detected tables and correct them if needed.",
       "end": 18.57
      },
      {
@@ -466,7 +466,7 @@ window.TUTORIALS = [
      {
       "start": 24.2,
       "title": "Check the document",
-      "text": "Headings, text and tables are kept, and the text can be edited.",
+      "text": "Check the editable text and tables against the original.",
       "end": 29.38
      },
      {

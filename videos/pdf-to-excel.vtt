@@ -10,7 +10,7 @@ Choose PDF to Excel. Under Convert, tap PDF to Excel.
 Select your PDF. Tap ScannerXI Files, then choose a document.
 
 00:12.000 --> 00:15.800
-Check the table. ScannerXI finds the table and shows every row and column.
+Check the table. Check the detected rows, columns and values.
 
 00:15.800 --> 00:17.680
 Export. Tap Export Excel.
@@ -19,7 +19,7 @@ Export. Tap Export Excel.
 Open the result. Tap Open File to see the Excel file.
 
 00:21.330 --> 00:29.920
-Check the spreadsheet. Each value has its own cell, ready to edit or calculate.
+Check the spreadsheet. Check the editable cells against the original.
 
 00:29.920 --> 00:36.470
 Share it. Tap Share to send the document or save it in another app.

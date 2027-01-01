@@ -16,3 +16,6 @@ Add `?theme=light` or `?theme=dark` to force an appearance.
 | `widget-guide.html`, `css/styles.css`, `js/tutorial.js`, `js/screens.js`, `js/icons.js` | Animated widget guide |
 | `assets/app-logo.png` | ScannerXI logo |
 | `THIRD-PARTY-NOTICES.txt` | Lucide license notices |
+
+## Tutorial quality
+See [the tutorial quality review](TUTORIAL-QUALITY-REVIEW.md) for the current audit, remaining filming, and proposed narration pilot. Run the dependency-free player behavior tests with `node --test tests/library.test.cjs`. Real browser and iPhone playback tests are still required before publishing the review branch.
