@@ -74,7 +74,7 @@ window.TUTORIALS = [
       "end": 34.07
      }
     ],
-    "hasAudio": true
+    "hasAudio": false
    },
    {
     "id": "import-photo",
@@ -133,7 +133,7 @@ window.TUTORIALS = [
       "end": 29.9
      }
     ],
-    "hasAudio": true
+    "hasAudio": false
    },
    {
     "id": "scannerxi-files",
@@ -180,7 +180,7 @@ window.TUTORIALS = [
       "end": 30.13
      }
     ],
-    "hasAudio": true
+    "hasAudio": false
    }
   ]
  },
@@ -233,7 +233,7 @@ window.TUTORIALS = [
       "end": 27.37
      }
     ],
-    "hasAudio": true
+    "hasAudio": false
    },
    {
     "id": "business-card",
@@ -293,7 +293,7 @@ window.TUTORIALS = [
       "end": 30.13
      }
     ],
-    "hasAudio": true
+    "hasAudio": false
    },
    {
     "id": "qr-barcode",
@@ -359,7 +359,7 @@ window.TUTORIALS = [
       "end": 33.9
      }
     ],
-    "hasAudio": true
+    "hasAudio": false
    },
    {
     "id": "pdf-to-excel",
@@ -418,7 +418,7 @@ window.TUTORIALS = [
       "end": 36.47
      }
     ],
-    "hasAudio": true
+    "hasAudio": false
    },
    {
     "id": "pdf-to-word",
@@ -483,7 +483,7 @@ window.TUTORIALS = [
       "end": 35.53
      }
     ],
-    "hasAudio": true
+    "hasAudio": false
    },
    {
     "id": "image-to-pdf",
@@ -548,7 +548,7 @@ window.TUTORIALS = [
       "end": 30.33
      }
     ],
-    "hasAudio": true
+    "hasAudio": false
    }
   ]
  },
@@ -619,7 +619,7 @@ window.TUTORIALS = [
       "end": 29.93
      }
     ],
-    "hasAudio": true
+    "hasAudio": false
    },
    {
     "id": "split-pdf",
@@ -743,7 +743,7 @@ window.TUTORIALS = [
       "end": 30.03
      }
     ],
-    "hasAudio": true
+    "hasAudio": false
    },
    {
     "id": "add-watermark",
@@ -808,7 +808,7 @@ window.TUTORIALS = [
       "end": 30.53
      }
     ],
-    "hasAudio": true
+    "hasAudio": false
    },
    {
     "id": "organize-pages",
@@ -873,7 +873,7 @@ window.TUTORIALS = [
       "end": 29.9
      }
     ],
-    "hasAudio": true
+    "hasAudio": false
    },
    {
     "id": "sign-pdf",
@@ -944,7 +944,7 @@ window.TUTORIALS = [
       "end": 30.9
      }
     ],
-    "hasAudio": true
+    "hasAudio": false
    }
   ]
  },
@@ -997,7 +997,7 @@ window.TUTORIALS = [
       "end": 34.4
      }
     ],
-    "hasAudio": true
+    "hasAudio": false
    },
    {
     "id": "lock-screen-widgets",
@@ -1044,7 +1044,7 @@ window.TUTORIALS = [
       "end": 37.33
      }
     ],
-    "hasAudio": true
+    "hasAudio": false
    },
    {
     "id": "siri-shortcuts",
@@ -1097,7 +1097,7 @@ window.TUTORIALS = [
       "end": 29.83
      }
     ],
-    "hasAudio": true
+    "hasAudio": false
    },
    {
     "id": "action-button",
@@ -1144,7 +1144,7 @@ window.TUTORIALS = [
       "end": 29.9
      }
     ],
-    "hasAudio": true
+    "hasAudio": false
    }
   ]
  },
@@ -1197,7 +1197,7 @@ window.TUTORIALS = [
       "end": 34.2
      }
     ],
-    "hasAudio": true
+    "hasAudio": false
    }
   ]
  }

@@ -51,7 +51,7 @@ test('23 links, correct direct route and chapter instructions',()=>{
   assert.equal(get('nav').querySelectorAll('[aria-current]').length,1);
   assert.equal(get('stage').querySelectorAll('img')[0].src,'videos/math-scan.jpg');
 });
-test('playback, poster, speed, captions, replay and narrated media control',()=>{
+test('playback, poster, speed, captions, replay and audio detection',()=>{
   const {get,find}=mount();
   const v=get('stage').querySelectorAll('video')[0];
   const poster=get('stage').querySelectorAll('img')[0];
@@ -68,7 +68,7 @@ test('playback, poster, speed, captions, replay and narrated media control',()=>
   cc.onclick();assert.equal(track.mode,'showing');
   cc.onclick();assert.equal(track.mode,'hidden');
   const sound=find('stage','button','Mute sound');
-  assert.equal(sound.hidden,false);
+  assert.equal(sound.hidden,true);
   v.audioTracks=[{}];v.fire('loadedmetadata');
   assert.equal(sound.hidden,false);
   sound.onclick();assert.equal(v.muted,true);
@@ -117,23 +117,25 @@ test('seek before metadata is retained, actual metadata used, errors allow retry
   assert.equal(retry.hidden,true);
 });
 
-test('narrated catalog and remaining silent tutorial are truthful',()=>{
+test('all 20 completed tutorials are marked silent',()=>{
   const {context}=mount();
   const items=context.window.TUTORIALS.flatMap(g=>g.items);
-  assert.equal(items.filter(t=>t.hasAudio===true).length,19);
-  assert.equal(items.filter(t=>t.duration&&!t.hasAudio).length,1);
+  assert.equal(items.filter(t=>t.hasAudio===true).length,0);
+  assert.equal(items.filter(t=>t.duration&&!t.hasAudio).length,20);
   assert.equal(items.filter(t=>!t.duration).length,3);
-  const silent=mount('#split-pdf');
-  const control=silent.find('stage','button','Mute sound');
-  assert.equal(control.hidden,true);
+  for (const item of items.filter(t=>t.duration)) {
+    const silent=mount('#'+item.id);
+    const control=silent.find('stage','button','Mute sound');
+    assert.equal(control.hidden,true,item.id);
+  }
 });
 
-test('narrated media and captions use release-specific URLs',()=>{
+test('silent media and captions use release-specific URLs',()=>{
   const {get}=mount('#pdf-to-word');
   const v=get('stage').querySelectorAll('video')[0];
-  assert.equal(v.src,'videos/pdf-to-word.mp4?v=20270101-voiceover2');
-  assert.equal(v.querySelectorAll('track')[0].src,'videos/pdf-to-word.vtt?v=20270101-voiceover2');
+  assert.equal(v.src,'videos/pdf-to-word.mp4?v=20270101-silent');
+  assert.equal(v.querySelectorAll('track')[0].src,'videos/pdf-to-word.vtt?v=20270101-silent');
   const silent=mount('#split-pdf').get('stage').querySelectorAll('video')[0];
-  assert.equal(silent.src,'videos/split-pdf.mp4');
+  assert.equal(silent.src,'videos/split-pdf.mp4?v=20270101-silent');
 });
 
