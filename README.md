@@ -6,7 +6,9 @@ Live: https://ekkacaffle-dot.github.io/ScannerXI-Tutorials/
 Static HTML, CSS and JavaScript with no build step, packages or tracking. Open `index.html` to preview.
 Add `?theme=light` or `?theme=dark` to force an appearance.
 
-20 of 23 videos are finished. All 20 have English narration by one voice. Not finished yet: Scan Document, Business Card, QR & Barcode. The page marks them.
+All 23 videos are finished and have English narration by one voice.
+
+Scan Document, Business Card and QR & Barcode were made in the iPhone simulator with a simulated camera picture: computer-drawn demo pages on a desk, not a filmed table. The app's own screens and its page cropping, card reading, saving, contact sheet and history are real; page tracking and code reading ran on the simulated picture through a recording-only build.
 
 | File | Purpose |
 |---|---|

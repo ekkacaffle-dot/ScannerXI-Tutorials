@@ -123,6 +123,68 @@
    "spoken": "Thank you for using Scanner Eleven."
   }
  ],
+ "business-card": [
+  {
+   "start": 0.18,
+   "end": 1.913,
+   "text": "On the Home Screen, tap Tools.",
+   "spoken": "On the Home Screen, tap Tools."
+  },
+  {
+   "start": 2.66,
+   "end": 4.59,
+   "text": "Under Scan, tap Business Card.",
+   "spoken": "Under Scan, tap Business Card."
+  },
+  {
+   "start": 5.95,
+   "end": 9.537,
+   "text": "Hold your iPhone over the card. It's captured automatically.",
+   "spoken": "Hold your iPhone over the card. It's captured automatically."
+  },
+  {
+   "start": 11.91,
+   "end": 13.747,
+   "text": "If the back is empty, tap Done.",
+   "spoken": "If the back is empty, tap Done."
+  },
+  {
+   "start": 14.0,
+   "end": 16.7,
+   "text": "Check the details. Tap any field to correct it.",
+   "spoken": "Check the details. Tap any field to correct it."
+  },
+  {
+   "start": 17.68,
+   "end": 19.736,
+   "text": "To keep the card, tap Save Card.",
+   "spoken": "To keep the card, tap Save Card."
+  },
+  {
+   "start": 20.3,
+   "end": 21.847,
+   "text": "Then tap Add to Contacts.",
+   "spoken": "Then tap Add to Contacts."
+  },
+  {
+   "start": 23.06,
+   "end": 25.456,
+   "text": "Check the details, then tap the check mark.",
+   "spoken": "Check the details, then tap the check mark."
+  },
+  {
+   "start": 27.31,
+   "end": 29.138,
+   "text": "Now the card is in your contacts.",
+   "spoken": "Now the card is in your contacts."
+  },
+  {
+   "start": 30.72,
+   "end": 32.618,
+   "text": "Thank you for using ScannerXI.",
+   "spoken": "Thank you for using Scanner Eleven."
+  }
+ ],
  "compress-pdf": [
   {
    "start": 0.18,
@@ -917,6 +979,124 @@
   {
    "start": 36.38,
    "end": 38.278,
+   "text": "Thank you for using ScannerXI.",
+   "spoken": "Thank you for using Scanner Eleven."
+  }
+ ],
+ "qr-barcode": [
+  {
+   "start": 0.18,
+   "end": 2.748,
+   "text": "On the Home Screen, tap QR and Barcode.",
+   "spoken": "On the Home Screen, tap QR and Barcode."
+  },
+  {
+   "start": 2.91,
+   "end": 4.784,
+   "text": "Point your iPhone at a QR code.",
+   "spoken": "Point your iPhone at a QR code."
+  },
+  {
+   "start": 6.65,
+   "end": 7.704,
+   "text": "Here's the result.",
+   "spoken": "Here's the result."
+  },
+  {
+   "start": 8.2,
+   "end": 10.089,
+   "text": "Check the address before you open it.",
+   "spoken": "Check the address before you open it."
+  },
+  {
+   "start": 10.61,
+   "end": 12.444,
+   "text": "Now scan a barcode the same way.",
+   "spoken": "Now scan a barcode the same way."
+  },
+  {
+   "start": 13.68,
+   "end": 15.678,
+   "text": "You can copy the result, or share it.",
+   "spoken": "You can copy the result, or share it."
+  },
+  {
+   "start": 17.46,
+   "end": 19.959,
+   "text": "To see your history, tap the clock at the top.",
+   "spoken": "To see your history, tap the clock at the top."
+  },
+  {
+   "start": 23.38,
+   "end": 24.774,
+   "text": "Every scan is saved here.",
+   "spoken": "Every scan is saved here."
+  },
+  {
+   "start": 28.72,
+   "end": 30.618,
+   "text": "Thank you for using ScannerXI.",
+   "spoken": "Thank you for using Scanner Eleven."
+  }
+ ],
+ "scan-document": [
+  {
+   "start": 0.18,
+   "end": 1.888,
+   "text": "On the Home Screen, tap Scan.",
+   "spoken": "On the Home Screen, tap Scan."
+  },
+  {
+   "start": 2.85,
+   "end": 6.412,
+   "text": "Hold your iPhone over the page. It's captured automatically.",
+   "spoken": "Hold your iPhone over the page. It's captured automatically."
+  },
+  {
+   "start": 7.95,
+   "end": 9.942,
+   "text": "To adjust the edges, tap Crop.",
+   "spoken": "To adjust the edges, tap Crop."
+  },
+  {
+   "start": 10.2,
+   "end": 12.098,
+   "text": "Drag the corners to choose what to keep.",
+   "spoken": "Drag the corners to choose what to keep."
+  },
+  {
+   "start": 16.9,
+   "end": 17.847,
+   "text": "Then tap Done.",
+   "spoken": "Then tap Done."
+  },
+  {
+   "start": 19.83,
+   "end": 21.597,
+   "text": "To keep your scan, tap Save.",
+   "spoken": "To keep your scan, tap Save."
+  },
+  {
+   "start": 23.6,
+   "end": 25.95,
+   "text": "Type a name, then tap Save PDF.",
+   "spoken": "Type a name, then tap Save PDF."
+  },
+  {
+   "start": 27.61,
+   "end": 28.971,
+   "text": "Here's your new PDF.",
+   "spoken": "Here's your new PDF."
+  },
+  {
+   "start": 29.2,
+   "end": 31.308,
+   "text": "It's saved in ScannerXI Files.",
+   "spoken": "It's saved in Scanner Eleven Files."
+  },
+  {
+   "start": 32.45,
+   "end": 34.348,
    "text": "Thank you for using ScannerXI.",
    "spoken": "Thank you for using Scanner Eleven."
   }

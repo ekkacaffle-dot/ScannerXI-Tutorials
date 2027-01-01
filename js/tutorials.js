@@ -9,7 +9,59 @@ window.TUTORIALS = [
     "title": "Scan Document",
     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 7V5a2 2 0 0 1 2-2h2\"></path><path d=\"M17 3h2a2 2 0 0 1 2 2v2\"></path><path d=\"M21 17v2a2 2 0 0 1-2 2h-2\"></path><path d=\"M7 21H5a2 2 0 0 1-2-2v-2\"></path><path d=\"M7 12h10\"></path></svg>",
     "light": "#0D9488",
-    "dark": "#2DD4BF"
+    "dark": "#2DD4BF",
+    "duration": 35.8,
+    "steps": [
+     {
+      "start": 0,
+      "title": "Open the camera",
+      "text": "On the Home Screen, tap Scan.",
+      "end": 2.67
+     },
+     {
+      "start": 2.67,
+      "title": "Scan the page",
+      "text": "Hold your iPhone over the page. It's captured automatically.",
+      "end": 7.77
+     },
+     {
+      "start": 7.77,
+      "title": "Open Crop",
+      "text": "To adjust the edges, tap Crop.",
+      "end": 10.02
+     },
+     {
+      "start": 10.02,
+      "title": "Adjust the edges",
+      "text": "Drag the corners to choose what to keep.",
+      "end": 16.72
+     },
+     {
+      "start": 16.72,
+      "title": "Finish the crop",
+      "text": "Tap Done.",
+      "end": 19.65
+     },
+     {
+      "start": 19.65,
+      "title": "Save your scan",
+      "text": "Tap Save.",
+      "end": 23.42
+     },
+     {
+      "start": 23.42,
+      "title": "Name it",
+      "text": "Type a name, then tap Save PDF.",
+      "end": 27.43
+     },
+     {
+      "start": 27.43,
+      "title": "Read your PDF",
+      "text": "The PDF opens right away. It's saved in ScannerXI Files.",
+      "end": 31.6
+     }
+    ],
+    "hasAudio": true
    },
    {
     "id": "import-file",
@@ -240,7 +292,65 @@ window.TUTORIALS = [
     "title": "Business Card",
     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M16 2v2\"></path><path d=\"M7 22v-2a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v2\"></path><path d=\"M8 2v2\"></path><circle cx=\"12\" cy=\"11\" r=\"3\"></circle><rect x=\"3\" y=\"4\" width=\"18\" height=\"18\" rx=\"2\"></rect></svg>",
     "light": "#0D9488",
-    "dark": "#2DD4BF"
+    "dark": "#2DD4BF",
+    "duration": 34.1,
+    "steps": [
+     {
+      "start": 0,
+      "title": "Open Tools",
+      "text": "On the Home Screen, tap Tools.",
+      "end": 2.48
+     },
+     {
+      "start": 2.48,
+      "title": "Choose Business Card",
+      "text": "Under Scan, tap Business Card.",
+      "end": 5.77
+     },
+     {
+      "start": 5.77,
+      "title": "Scan the card",
+      "text": "Hold your iPhone over the card. It's captured automatically.",
+      "end": 11.73
+     },
+     {
+      "start": 11.73,
+      "title": "Finish the scan",
+      "text": "If the back is empty, tap Done.",
+      "end": 13.82
+     },
+     {
+      "start": 13.82,
+      "title": "Check the details",
+      "text": "Tap any field to correct it.",
+      "end": 17.5
+     },
+     {
+      "start": 17.5,
+      "title": "Save the card",
+      "text": "Tap Save Card to keep it in ScannerXI.",
+      "end": 20.12
+     },
+     {
+      "start": 20.12,
+      "title": "Add it to your iPhone",
+      "text": "Tap Add to Contacts.",
+      "end": 22.88
+     },
+     {
+      "start": 22.88,
+      "title": "Save the contact",
+      "text": "Check the details, then tap the check mark.",
+      "end": 27.13
+     },
+     {
+      "start": 27.13,
+      "title": "All set",
+      "text": "The card is in ScannerXI and in your Contacts.",
+      "end": 29.87
+     }
+    ],
+    "hasAudio": true
    },
    {
     "id": "math-scan",
@@ -300,7 +410,53 @@ window.TUTORIALS = [
     "title": "QR & Barcode",
     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M17 12v4a1 1 0 0 1-1 1h-4\"></path><path d=\"M17 3h2a2 2 0 0 1 2 2v2\"></path><path d=\"M17 8V7\"></path><path d=\"M21 17v2a2 2 0 0 1-2 2h-2\"></path><path d=\"M3 7V5a2 2 0 0 1 2-2h2\"></path><path d=\"M7 17h.01\"></path><path d=\"M7 21H5a2 2 0 0 1-2-2v-2\"></path><rect x=\"7\" y=\"7\" width=\"5\" height=\"5\" rx=\"1\"></rect></svg>",
     "light": "#EA580C",
-    "dark": "#FB923C"
+    "dark": "#FB923C",
+    "duration": 32.1,
+    "steps": [
+     {
+      "start": 0,
+      "title": "Open QR & Barcode",
+      "text": "On the Home Screen, tap QR & Barcode.",
+      "end": 2.73
+     },
+     {
+      "start": 2.73,
+      "title": "Scan a QR code",
+      "text": "Point your iPhone at a QR code.",
+      "end": 6.47
+     },
+     {
+      "start": 6.47,
+      "title": "Read the result",
+      "text": "Check the address before you open it.",
+      "end": 10.43
+     },
+     {
+      "start": 10.43,
+      "title": "Scan a barcode",
+      "text": "Now point your iPhone at a barcode.",
+      "end": 13.5
+     },
+     {
+      "start": 13.5,
+      "title": "Use the result",
+      "text": "Tap Copy to copy it, or Share to send it.",
+      "end": 17.28
+     },
+     {
+      "start": 17.28,
+      "title": "Open History",
+      "text": "Tap the clock at the top.",
+      "end": 23.2
+     },
+     {
+      "start": 23.2,
+      "title": "See your scans",
+      "text": "Every scan is saved here.",
+      "end": 27.87
+     }
+    ],
+    "hasAudio": true
    }
   ]
  },

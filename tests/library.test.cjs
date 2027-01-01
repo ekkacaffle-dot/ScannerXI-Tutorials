@@ -92,15 +92,17 @@ test('switch tutorial releases old video and search works',()=>{
   get('search').value='math scan';get('search').oninput();
   assert.match(get('count').textContent,/found/);
 });
-test('theme query, unfinished route, mobile back and skip link',()=>{
+test('theme query, camera tutorial route, mobile back and skip link',()=>{
   const {root,get,location,handlers,skip}=mount('#scan-document',true,'?theme=dark');
   assert.equal(root.dataset.theme,'dark');
-  assert.equal(get('stage').querySelectorAll('video').length,0);
-  assert.equal(get('stage').querySelectorAll('strong')[0].textContent,'Video coming soon');
+  assert.equal(get('stage').querySelectorAll('video').length,1);
+  assert.equal(get('words').querySelectorAll('li').length,8);
+  assert.equal(get('stage').querySelectorAll('strong').length,0);
+  assert.equal(get('nav').querySelectorAll('span').filter(e=>e.className==='soon').length,0);
   location.hash='';handlers.hashchange();
   assert.equal(get('app').attr.get('open'),false);
   skip.events.get('click')[0]({preventDefault(){}});
-  assert.equal(location.hash,'import-file');
+  assert.equal(location.hash,'scan-document');
 });
 test('seek before metadata is retained, actual metadata used, errors allow retry',()=>{
   const {get,find}=mount();
@@ -120,12 +122,12 @@ test('seek before metadata is retained, actual metadata used, errors allow retry
   assert.equal(find('stage','div','Playback options').hidden,true);
 });
 
-test('all 20 completed tutorials are narrated, in the same minimal player',()=>{
+test('all 23 tutorials are narrated, in the same minimal player',()=>{
   const {context}=mount();
   const items=context.window.TUTORIALS.flatMap(g=>g.items);
-  assert.equal(items.filter(t=>t.hasAudio===true).length,20);
+  assert.equal(items.filter(t=>t.hasAudio===true).length,23);
   assert.equal(items.filter(t=>t.duration&&!t.hasAudio).length,0);
-  assert.equal(items.filter(t=>!t.duration).length,3);
+  assert.equal(items.filter(t=>!t.duration).length,0);
   for (const item of items.filter(t=>t.duration)) {
     const page=mount('#'+item.id);
     assert.equal(page.get('stage').querySelectorAll('video')[0].muted,false,item.id);

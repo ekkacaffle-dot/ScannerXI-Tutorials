@@ -7,7 +7,7 @@
 - The live PDF to Word tutorial played in a desktop Chrome session. Its recording is 1080 × 2340 portrait, approximately 39.7 seconds.
 - The repository metadata of 18 videos was independently inspected. Each is 1080 × 2340, is approximately 31.6–40.7 seconds long and contains a video track only (no audio track). The GitHub connector could not retrieve the two larger Home Screen Widgets and Lock Screen Widgets MP4s; their actual stream properties were not confirmed.
 - All 154 instructional caption cues match the chapter timestamps and text in the catalog, with an additional thank-you caption for each video. Existing files remain in place.
-- The remaining three videos are Scan Document, Business Card and QR & Barcode. Real camera recordings are still needed; do not present simulations as filmed demonstrations.
+- Update, January 1, 2027: the last three videos are finished. Scan Document, Business Card and QR & Barcode were made in the iPhone simulator with a simulated camera picture: computer-drawn demo pages on a desk, not a filmed table. The app's own screens and its page cropping, card reading, saving, contact sheet and history are real; page tracking and code reading ran on the simulated picture through a recording-only build. Do not present them as filmed demonstrations.
 
 ## Changes in this review
 - Sixteen app tutorials now use distinct preview images taken from the recordings themselves, rather than generic home-screen frames. Four widget/shortcut posters are unchanged. No MP4s were altered.

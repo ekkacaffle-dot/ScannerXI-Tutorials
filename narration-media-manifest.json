@@ -9,6 +9,11 @@
   "loudness_lufs": -16.05,
   "true_peak_dbtp": -2.58
  },
+ "business-card": {
+  "sha256": "9c1e9db16c00b41646c94da5b57591e0a60b4100539ff7b1d758261344ab400e",
+  "loudness_lufs": -16.01,
+  "true_peak_dbtp": -2.59
+ },
  "compress-pdf": {
   "sha256": "8d79e4cd5cd10a23a0abf0a2b5d553197382612afd80381a36e550146964032c",
   "loudness_lufs": -16.0,
@@ -67,6 +72,16 @@
  "pdf-to-word": {
   "sha256": "d205c1bb0fced138dde855a01874ef92e5ca593ea393d732dd6555d578fe4f1b",
   "loudness_lufs": -16.04,
+  "true_peak_dbtp": -2.59
+ },
+ "qr-barcode": {
+  "sha256": "65df75641625a18d51500ceb041f22f6c305d2f728b221d779fc7393d4de2266",
+  "loudness_lufs": -16.01,
+  "true_peak_dbtp": -2.58
+ },
+ "scan-document": {
+  "sha256": "a2c13ee89371e27ae2aafca0152368bb5bf88af785b1b2b2462bf977aada7696",
+  "loudness_lufs": -16.08,
   "true_peak_dbtp": -2.59
  },
  "scannerxi-files": {
