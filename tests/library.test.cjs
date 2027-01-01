@@ -131,8 +131,9 @@ test('narrated catalog and remaining silent tutorial are truthful',()=>{
 test('narrated media and captions use release-specific URLs',()=>{
   const {get}=mount('#pdf-to-word');
   const v=get('stage').querySelectorAll('video')[0];
-  assert.equal(v.src,'videos/pdf-to-word.mp4?v=20270101-voiceover1');
-  assert.equal(v.querySelectorAll('track')[0].src,'videos/pdf-to-word.vtt?v=20270101-voiceover1');
+  assert.equal(v.src,'videos/pdf-to-word.mp4?v=20270101-voiceover2');
+  assert.equal(v.querySelectorAll('track')[0].src,'videos/pdf-to-word.vtt?v=20270101-voiceover2');
   const silent=mount('#split-pdf').get('stage').querySelectorAll('video')[0];
   assert.equal(silent.src,'videos/split-pdf.mp4');
 });
+

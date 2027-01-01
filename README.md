@@ -21,3 +21,5 @@ Add `?theme=light` or `?theme=dark` to force an appearance.
 See [the tutorial quality review](TUTORIAL-QUALITY-REVIEW.md) for the current audit, remaining filming, and the original narration proposal. Run the dependency-free player behavior tests with `node --test tests/library.test.cjs`. Real browser and iPhone playback tests are still required before publishing the review branch.
 
 See [English narration review](NARRATION-REVIEW.md) for the current voiceover status, measured media validation and remaining listening checks.
+
+See [the updated audio polish review](AUDIO-POLISH-REVIEW.md) for the latest audio cleanup, consistent measured levels and five revised narrations.

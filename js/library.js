@@ -62,7 +62,7 @@
     }
     const v = video = el('video', { poster: `videos/${t.id}.jpg`, preload: 'metadata', playsInline: true, muted: false, 'aria-label': `${t.title} tutorial` });
     const cover = el('img', { className: 'poster', src: `videos/${t.id}.jpg`, alt: '', decoding: 'async', draggable: false });
-    const mediaVersion = t.hasAudio ? '?v=20270101-voiceover1' : '';
+    const mediaVersion = t.hasAudio ? '?v=20270101-voiceover2' : '';
     const track = el('track', { kind: 'captions', src: `videos/${t.id}.vtt${mediaVersion}`, srclang: 'en', label: 'English' });
     v.append(track);
     v.src = `videos/${t.id}.mp4${mediaVersion}`;
@@ -201,3 +201,4 @@
   else narrow.addListener?.(() => route(true));
   route(true);
 })();
+
