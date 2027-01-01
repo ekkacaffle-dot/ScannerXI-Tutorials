@@ -62,9 +62,10 @@
     }
     const v = video = el('video', { poster: `videos/${t.id}.jpg`, preload: 'metadata', playsInline: true, muted: false, 'aria-label': `${t.title} tutorial` });
     const cover = el('img', { className: 'poster', src: `videos/${t.id}.jpg`, alt: '', decoding: 'async', draggable: false });
-    const track = el('track', { kind: 'captions', src: `videos/${t.id}.vtt`, srclang: 'en', label: 'English' });
+    const mediaVersion = t.hasAudio ? '?v=20270101-voiceover1' : '';
+    const track = el('track', { kind: 'captions', src: `videos/${t.id}.vtt${mediaVersion}`, srclang: 'en', label: 'English' });
     v.append(track);
-    v.src = `videos/${t.id}.mp4`;
+    v.src = `videos/${t.id}.mp4${mediaVersion}`;
     const big = el('button', { type: 'button', className: 'big' }), play = el('button', { type: 'button' }), again = el('button', { type: 'button', innerHTML: I.again, 'aria-label': 'Replay from the beginning', title: 'Replay' }), full = el('button', { type: 'button', innerHTML: I.full, 'aria-label': 'Full screen', title: 'Full screen' });
     const bar = el('input', { type: 'range', min: 0, max: t.duration, step: 0.1, value: 0, 'aria-label': 'Position in the video' }), time = el('time');
     const cc = el('button', { type: 'button', className: 'option', 'aria-label': 'Captions', 'aria-pressed': 'false', textContent: 'CC' });
