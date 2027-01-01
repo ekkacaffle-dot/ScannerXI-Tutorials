@@ -68,14 +68,11 @@
     v.src = `videos/${t.id}.mp4${mediaVersion}`;
     const big = el('button', { type: 'button', className: 'big' }), play = el('button', { type: 'button' }), again = el('button', { type: 'button', innerHTML: I.again, 'aria-label': 'Replay from the beginning', title: 'Replay' }), full = el('button', { type: 'button', innerHTML: I.full, 'aria-label': 'Full screen', title: 'Full screen' });
     const bar = el('input', { type: 'range', min: 0, max: t.duration, step: 0.1, value: 0, 'aria-label': 'Position in the video' }), time = el('time');
-    const cc = el('button', { type: 'button', className: 'option', 'aria-label': 'Captions', 'aria-pressed': 'false', textContent: 'CC' });
     const sound = el('button', { type: 'button', className: 'option', 'aria-label': 'Mute sound', 'aria-pressed': 'false', textContent: 'Sound on', hidden: t.hasAudio !== true });
-    const speed = el('select', { 'aria-label': 'Playback speed', className: 'speed' }, ...[0.75, 1, 1.25, 1.5].map(n => el('option', {value: n, textContent: `${n}×`})));
-    speed.value = '1';
     const status = el('p', { className: 'media-status', role: 'status', hidden: true });
     const retry = el('button', { type: 'button', className: 'option retry', textContent: 'Retry video', hidden: true });
     const primary = el('div', { className: 'controls', role: 'group', 'aria-label': 'Video controls' }, play, again, bar, time, full);
-    const options = el('div', { className: 'options', role: 'group', 'aria-label': 'Playback options' }, el('label', {className:'speed-label'}, 'Speed', speed), cc, sound, retry);
+    const options = el('div', { className: 'options', role: 'group', 'aria-label': 'Playback options', hidden: sound.hidden && retry.hidden }, sound, retry);
     const shell = el('div', { className: 'shell' }, el('div', { className: 'phone' }, v, cover, big), primary, options, status);
     stage.append(shell);
     const title = el('strong'), description = el('p'), now = el('div', { className: 'now', 'aria-live': 'polite' }, title, description);
@@ -85,19 +82,21 @@
       return b;
     });
     words.append(now, el('h3', {className:'chapter-heading', textContent:'Steps'}), el('ol', { className: 'steps', 'aria-label': 'Steps' }, ...steps.map((b) => el('li', {}, b))));
-    let shown = -2, timer = 0, pendingSeek = null, captions = false, nativeFullscreen = false, disposed = false;
+    let shown = -2, timer = 0, pendingSeek = null, nativeFullscreen = false, disposed = false;
     const duration = () => Number.isFinite(v.duration) && v.duration > 0 ? v.duration : t.duration;
-    const setStatus = (message, canRetry = false) => { status.textContent = message; status.hidden = !message; retry.hidden = !canRetry; };
+    // Exceptional controls only: never reserve a second row for silent videos.
+    const syncOptions = () => { options.hidden = sound.hidden && retry.hidden; };
+    const setStatus = (message, canRetry = false) => { status.textContent = message; status.hidden = !message; retry.hidden = !canRetry; syncOptions(); };
     const applyCaptions = () => {
-      if (track.track) track.track.mode = (captions || nativeFullscreen) ? 'showing' : 'hidden';
-      cc.setAttribute('aria-pressed', String(captions));
+      if (track.track) track.track.mode = nativeFullscreen ? 'showing' : 'hidden';
     };
     const updateSound = () => {
       const hasAudio = t.hasAudio === true || (v.audioTracks && v.audioTracks.length > 0) || v.mozHasAudio === true || v.webkitAudioDecodedByteCount > 0;
-      if (hasAudio) sound.hidden = false;
+      sound.hidden = !hasAudio;
       sound.textContent = v.muted ? 'Sound off' : 'Sound on';
       sound.setAttribute('aria-label', v.muted ? 'Unmute sound' : 'Mute sound');
       sound.setAttribute('aria-pressed', String(v.muted));
+      syncOptions();
     };
     const go = () => {
       if (v.ended) seek(0);
@@ -158,8 +157,6 @@
     v.onclick = big.onclick = play.onclick = toggle;
     again.onclick = () => { seek(0); go(); };
     bar.oninput = () => seek(+bar.value);
-    speed.onchange = () => { v.playbackRate = Number(speed.value); };
-    cc.onclick = () => { captions = !captions; applyCaptions(); };
     sound.onclick = () => { v.muted = !v.muted; updateSound(); };
     retry.onclick = () => { const resume = v.currentTime; v.load(); pendingSeek = resume; go(); };
     full.onclick = async () => {

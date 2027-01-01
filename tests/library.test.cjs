@@ -51,7 +51,7 @@ test('23 links, correct direct route and chapter instructions',()=>{
   assert.equal(get('nav').querySelectorAll('[aria-current]').length,1);
   assert.equal(get('stage').querySelectorAll('img')[0].src,'videos/math-scan.jpg');
 });
-test('playback, poster, speed, captions, replay and audio detection',()=>{
+test('playback, poster, replay, native full-screen captions and audio detection',()=>{
   const {get,find}=mount();
   const v=get('stage').querySelectorAll('video')[0];
   const poster=get('stage').querySelectorAll('img')[0];
@@ -62,15 +62,20 @@ test('playback, poster, speed, captions, replay and audio detection',()=>{
   assert.equal(poster.hidden,true);
   find('stage','button','Pause').onclick();
   assert.equal(v.paused,true);
-  const speed=find('stage','select','Playback speed');speed.value='0.75';speed.onchange();
-  assert.equal(v.playbackRate,.75);
-  const cc=find('stage','button','Captions'),track=v.querySelectorAll('track')[0].track;
-  cc.onclick();assert.equal(track.mode,'showing');
-  cc.onclick();assert.equal(track.mode,'hidden');
+  assert.equal(find('stage','select','Playback speed'),undefined);
+  assert.equal(find('stage','button','Captions'),undefined);
+  assert.equal(v.playbackRate,1);
+  const track=v.querySelectorAll('track')[0].track;
+  assert.equal(track.mode,'hidden');
+  v.fire('webkitbeginfullscreen');assert.equal(track.mode,'showing');
+  v.fire('webkitendfullscreen');assert.equal(track.mode,'hidden');
+  const options=find('stage','div','Playback options');
+  assert.equal(options.hidden,true);
   const sound=find('stage','button','Mute sound');
   assert.equal(sound.hidden,true);
   v.audioTracks=[{}];v.fire('loadedmetadata');
   assert.equal(sound.hidden,false);
+  assert.equal(options.hidden,false);
   sound.onclick();assert.equal(v.muted,true);
   sound.onclick();assert.equal(v.muted,false);
   const step=get('words').querySelectorAll('button')[2];step.onclick();
@@ -113,8 +118,10 @@ test('seek before metadata is retained, actual metadata used, errors allow retry
   v.fire('error');
   const retry=get('stage').querySelectorAll('button').find(e=>e.textContent==='Retry video');
   assert.equal(retry.hidden,false);
+  assert.equal(find('stage','div','Playback options').hidden,false);
   retry.onclick();
   assert.equal(retry.hidden,true);
+  assert.equal(find('stage','div','Playback options').hidden,true);
 });
 
 test('all 20 completed tutorials are marked silent',()=>{
@@ -127,6 +134,13 @@ test('all 20 completed tutorials are marked silent',()=>{
     const silent=mount('#'+item.id);
     const control=silent.find('stage','button','Mute sound');
     assert.equal(control.hidden,true,item.id);
+    assert.equal(silent.find('stage','div','Playback options').hidden,true,item.id);
+    assert.equal(silent.find('stage','select','Playback speed'),undefined,item.id);
+    assert.equal(silent.find('stage','button','Captions'),undefined,item.id);
+    assert.ok(silent.find('stage','button','Play'),item.id);
+    assert.ok(silent.find('stage','button','Replay from the beginning'),item.id);
+    assert.ok(silent.find('stage','input','Position in the video'),item.id);
+    assert.ok(silent.find('stage','button','Full screen'),item.id);
   }
 });
 
