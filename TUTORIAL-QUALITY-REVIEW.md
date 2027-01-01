@@ -1,5 +1,7 @@
 # ScannerXI tutorial quality review — December 31, 2026
 
+> Historical baseline and review changes below. Current narration work is described in [English narration review](NARRATION-REVIEW.md).
+
 ## Verified baseline
 - The public library lists 23 tutorials. It contains 20 MP4s, 20 JPEG posters and 20 English VTT caption files.
 - The live PDF to Word tutorial played in a desktop Chrome session. Its recording is 1080 × 2340 portrait, approximately 39.7 seconds.

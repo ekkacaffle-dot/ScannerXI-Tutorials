@@ -51,7 +51,7 @@ test('23 links, correct direct route and chapter instructions',()=>{
   assert.equal(get('nav').querySelectorAll('[aria-current]').length,1);
   assert.equal(get('stage').querySelectorAll('img')[0].src,'videos/math-scan.jpg');
 });
-test('playback, poster, speed, captions, replay and silent media control',()=>{
+test('playback, poster, speed, captions, replay and narrated media control',()=>{
   const {get,find}=mount();
   const v=get('stage').querySelectorAll('video')[0];
   const poster=get('stage').querySelectorAll('img')[0];
@@ -68,7 +68,7 @@ test('playback, poster, speed, captions, replay and silent media control',()=>{
   cc.onclick();assert.equal(track.mode,'showing');
   cc.onclick();assert.equal(track.mode,'hidden');
   const sound=find('stage','button','Mute sound');
-  assert.equal(sound.hidden,true);
+  assert.equal(sound.hidden,false);
   v.audioTracks=[{}];v.fire('loadedmetadata');
   assert.equal(sound.hidden,false);
   sound.onclick();assert.equal(v.muted,true);
@@ -115,4 +115,15 @@ test('seek before metadata is retained, actual metadata used, errors allow retry
   assert.equal(retry.hidden,false);
   retry.onclick();
   assert.equal(retry.hidden,true);
+});
+
+test('narrated catalog and remaining silent tutorial are truthful',()=>{
+  const {context}=mount();
+  const items=context.window.TUTORIALS.flatMap(g=>g.items);
+  assert.equal(items.filter(t=>t.hasAudio===true).length,19);
+  assert.equal(items.filter(t=>t.duration&&!t.hasAudio).length,1);
+  assert.equal(items.filter(t=>!t.duration).length,3);
+  const silent=mount('#split-pdf');
+  const control=silent.find('stage','button','Mute sound');
+  assert.equal(control.hidden,true);
 });

@@ -73,7 +73,8 @@ window.TUTORIALS = [
       "text": "Tap Share to send the document or save it in another app.",
       "end": 34.07
      }
-    ]
+    ],
+    "hasAudio": true
    },
    {
     "id": "import-photo",
@@ -131,7 +132,8 @@ window.TUTORIALS = [
       "text": "Your photo is now a PDF in ScannerXI Files.",
       "end": 29.9
      }
-    ]
+    ],
+    "hasAudio": true
    },
    {
     "id": "scannerxi-files",
@@ -177,7 +179,8 @@ window.TUTORIALS = [
       "text": "Close the menu, then tap Share to send the document.",
       "end": 30.13
      }
-    ]
+    ],
+    "hasAudio": true
    }
   ]
  },
@@ -229,7 +232,8 @@ window.TUTORIALS = [
       "text": "Save the text, or make a PDF you can search.",
       "end": 27.37
      }
-    ]
+    ],
+    "hasAudio": true
    },
    {
     "id": "business-card",
@@ -288,7 +292,8 @@ window.TUTORIALS = [
       "text": "Review each solution step and check the final answer.",
       "end": 30.13
      }
-    ]
+    ],
+    "hasAudio": true
    },
    {
     "id": "qr-barcode",
@@ -353,7 +358,8 @@ window.TUTORIALS = [
       "text": "Tap a page to see it in full size.",
       "end": 33.9
      }
-    ]
+    ],
+    "hasAudio": true
    },
    {
     "id": "pdf-to-excel",
@@ -411,7 +417,8 @@ window.TUTORIALS = [
       "text": "Tap Share to send the document or save it in another app.",
       "end": 36.47
      }
-    ]
+    ],
+    "hasAudio": true
    },
    {
     "id": "pdf-to-word",
@@ -475,7 +482,8 @@ window.TUTORIALS = [
       "text": "Tap Share to send the document or save it in another app.",
       "end": 35.53
      }
-    ]
+    ],
+    "hasAudio": true
    },
    {
     "id": "image-to-pdf",
@@ -539,7 +547,8 @@ window.TUTORIALS = [
       "text": "Tap Share to send the document or save it in another app.",
       "end": 30.33
      }
-    ]
+    ],
+    "hasAudio": true
    }
   ]
  },
@@ -609,7 +618,8 @@ window.TUTORIALS = [
       "text": "Tap Share to send the document or save it in another app.",
       "end": 29.93
      }
-    ]
+    ],
+    "hasAudio": true
    },
    {
     "id": "split-pdf",
@@ -667,7 +677,8 @@ window.TUTORIALS = [
       "text": "Tap Share to send the document or save it in another app.",
       "end": 29.17
      }
-    ]
+    ],
+    "hasAudio": false
    },
    {
     "id": "compress-pdf",
@@ -731,7 +742,8 @@ window.TUTORIALS = [
       "text": "Tap Share to send the document or save it in another app.",
       "end": 30.03
      }
-    ]
+    ],
+    "hasAudio": true
    },
    {
     "id": "add-watermark",
@@ -795,7 +807,8 @@ window.TUTORIALS = [
       "text": "Tap Share to send the document or save it in another app.",
       "end": 30.53
      }
-    ]
+    ],
+    "hasAudio": true
    },
    {
     "id": "organize-pages",
@@ -859,7 +872,8 @@ window.TUTORIALS = [
       "text": "Tap Share to send the document or save it in another app.",
       "end": 29.9
      }
-    ]
+    ],
+    "hasAudio": true
    },
    {
     "id": "sign-pdf",
@@ -929,7 +943,8 @@ window.TUTORIALS = [
       "text": "The signed copy is saved. The original is unchanged.",
       "end": 30.9
      }
-    ]
+    ],
+    "hasAudio": true
    }
   ]
  },
@@ -981,7 +996,8 @@ window.TUTORIALS = [
       "text": "Tap a shortcut to go straight to that part of ScannerXI.",
       "end": 34.4
      }
-    ]
+    ],
+    "hasAudio": true
    },
    {
     "id": "lock-screen-widgets",
@@ -1027,7 +1043,8 @@ window.TUTORIALS = [
       "text": "Tap a shortcut on the Lock Screen to open it in ScannerXI.",
       "end": 37.33
      }
-    ]
+    ],
+    "hasAudio": true
    },
    {
     "id": "siri-shortcuts",
@@ -1079,7 +1096,8 @@ window.TUTORIALS = [
       "text": "Say “Open files in ScannerXI” or “Scan a document with ScannerXI.”",
       "end": 29.83
      }
-    ]
+    ],
+    "hasAudio": true
    },
    {
     "id": "action-button",
@@ -1125,7 +1143,8 @@ window.TUTORIALS = [
       "text": "Hold the Action Button on the side of your iPhone.",
       "end": 29.9
      }
-    ]
+    ],
+    "hasAudio": true
    }
   ]
  },
@@ -1177,7 +1196,8 @@ window.TUTORIALS = [
       "text": "Tap Appearance, then System, Light or Dark.",
       "end": 34.2
      }
-    ]
+    ],
+    "hasAudio": true
    }
   ]
  }
