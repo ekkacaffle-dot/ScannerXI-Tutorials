@@ -6,7 +6,7 @@ Live: https://ekkacaffle-dot.github.io/ScannerXI-Tutorials/
 Static HTML, CSS and JavaScript with no build step, packages or tracking. Open `index.html` to preview.
 Add `?theme=light` or `?theme=dark` to force an appearance.
 
-20 of 23 videos are finished. All 20 completed tutorial videos are temporarily silent while narration is being revised. Video, captions and steps are unchanged. Not finished yet: Scan Document, Business Card, QR & Barcode. The page marks them.
+20 of 23 videos are finished. All 20 have English narration by one voice. Not finished yet: Scan Document, Business Card, QR & Barcode. The page marks them.
 
 | File | Purpose |
 |---|---|
@@ -20,6 +20,6 @@ Add `?theme=light` or `?theme=dark` to force an appearance.
 ## Tutorial quality
 See [the tutorial quality review](TUTORIAL-QUALITY-REVIEW.md) for the current audit, remaining filming, and the original narration proposal. Run the dependency-free player behavior tests with `node --test tests/library.test.cjs`. Real browser and iPhone playback tests are still required before publishing the review branch.
 
-See [English narration review](NARRATION-REVIEW.md) for the historical voiceover status, measured media validation and remaining listening checks.
+See [English narration](NARRATION-REVIEW.md) for the current voice, its checks and the silent backup.
 
-See [the updated audio polish review](AUDIO-POLISH-REVIEW.md) for the pre-silence audio cleanup, consistent measured levels and five revised narrations.
+[The audio polish review](AUDIO-POLISH-REVIEW.md) describes an earlier narration that is no longer used.

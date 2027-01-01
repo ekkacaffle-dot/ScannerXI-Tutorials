@@ -1,992 +1,1284 @@
 {
-  "import-file": {
-    "duration": 38.3,
-    "transcript": [
-      {
-        "start": 0.1,
-        "end": 2.38,
-        "text": "Open Tools."
-      },
-      {
-        "start": 2.58,
-        "end": 5.52,
-        "text": "Under Import, tap File."
-      },
-      {
-        "start": 5.72,
-        "end": 8.55,
-        "text": "Go back to find your folders."
-      },
-      {
-        "start": 8.75,
-        "end": 13.93,
-        "text": "Select your document, then tap Open."
-      },
-      {
-        "start": 14.13,
-        "end": 17.53,
-        "text": "Your document is saved in Scanner Eleven Files."
-      },
-      {
-        "start": 17.73,
-        "end": 21.32,
-        "text": "Go Home to find it under Recent Documents."
-      },
-      {
-        "start": 21.52,
-        "end": 25.47,
-        "text": "Tap the document to open it."
-      },
-      {
-        "start": 25.67,
-        "end": 29.07,
-        "text": "Edit, recognize text, or add pages."
-      },
-      {
-        "start": 29.27,
-        "end": 33.97,
-        "text": "Tap Share to send or save your document."
-      },
-      {
-        "start": 34.72,
-        "end": 37.67,
-        "text": "Thank you for using Scanner Eleven."
-      }
-    ],
-    "status": "rendered"
+ "action-button": [
+  {
+   "start": 0.18,
+   "end": 2.139,
+   "text": "In Settings, tap Action Button.",
+   "spoken": "In Settings, tap Action Button."
   },
-  "import-photo": {
-    "duration": 34.1,
-    "transcript": [
-      {
-        "start": 0.1,
-        "end": 2.38,
-        "text": "Open Tools."
-      },
-      {
-        "start": 2.58,
-        "end": 5.28,
-        "text": "Under Import, tap Photo."
-      },
-      {
-        "start": 5.48,
-        "end": 9.08,
-        "text": "Select your document photo and tap the check mark."
-      },
-      {
-        "start": 9.28,
-        "end": 18.05,
-        "text": "Tap Crop. Drag the corners to fit the page, then tap Done."
-      },
-      {
-        "start": 18.25,
-        "end": 20.65,
-        "text": "Tap Convert to P D F."
-      },
-      {
-        "start": 20.85,
-        "end": 23.92,
-        "text": "Name your file, then tap Convert and Save."
-      },
-      {
-        "start": 24.12,
-        "end": 27.2,
-        "text": "Tap Open File to review it."
-      },
-      {
-        "start": 27.4,
-        "end": 29.8,
-        "text": "Saved in Scanner Eleven Files."
-      },
-      {
-        "start": 30.55,
-        "end": 33.5,
-        "text": "Thank you for using Scanner Eleven."
-      }
-    ],
-    "status": "rendered"
+  {
+   "start": 2.9,
+   "end": 4.49,
+   "text": "Swipe left through the choices,",
+   "spoken": "Swipe left through the choices,"
   },
-  "scannerxi-files": {
-    "duration": 34.3,
-    "transcript": [
-      {
-        "start": 0.1,
-        "end": 2.38,
-        "text": "Tap Files on the Home screen."
-      },
-      {
-        "start": 2.58,
-        "end": 8.38,
-        "text": "Use the button at the top to change the view or sort your files."
-      },
-      {
-        "start": 8.58,
-        "end": 12.02,
-        "text": "Search by entering part of a file name."
-      },
-      {
-        "start": 12.22,
-        "end": 17.15,
-        "text": "Tap a document to open it."
-      },
-      {
-        "start": 17.35,
-        "end": 21.28,
-        "text": "Tap the top-right menu for more actions."
-      },
-      {
-        "start": 21.48,
-        "end": 30.03,
-        "text": "Close the menu and tap Share to send the document or save it elsewhere."
-      },
-      {
-        "start": 30.78,
-        "end": 33.73,
-        "text": "Thank you for using Scanner Eleven."
-      }
-    ],
-    "status": "rendered"
+  {
+   "start": 7.2,
+   "end": 8.597,
+   "text": "until you reach Shortcut.",
+   "spoken": "until you reach Shortcut."
   },
-  "text-ocr": {
-    "duration": 31.6,
-    "transcript": [
-      {
-        "start": 0.1,
-        "end": 2.38,
-        "text": "Open a document."
-      },
-      {
-        "start": 2.58,
-        "end": 7.1,
-        "text": "Tap O C R to recognize the text on your iPhone."
-      },
-      {
-        "start": 7.3,
-        "end": 10.13,
-        "text": "Review the recognized text."
-      },
-      {
-        "start": 10.33,
-        "end": 15.22,
-        "text": "Tap Original to compare it with the page, then return to Text."
-      },
-      {
-        "start": 15.42,
-        "end": 18.55,
-        "text": "Tap Copy All to copy the text."
-      },
-      {
-        "start": 18.75,
-        "end": 27.27,
-        "text": "Save the recognized text, or create a searchable P D F. Check unclear words against the original."
-      },
-      {
-        "start": 28.02,
-        "end": 30.97,
-        "text": "Thank you for using Scanner Eleven."
-      }
-    ],
-    "status": "rendered"
+  {
+   "start": 11.22,
+   "end": 12.556,
+   "text": "Tap Choose a Shortcut,",
+   "spoken": "Tap Choose a Shortcut,"
   },
-  "math-scan": {
-    "duration": 34.3,
-    "transcript": [
-      {
-        "start": 0.1,
-        "end": 2.38,
-        "text": "Open Tools."
-      },
-      {
-        "start": 2.58,
-        "end": 5.52,
-        "text": "Under Scan, tap Math Scan."
-      },
-      {
-        "start": 5.72,
-        "end": 10.98,
-        "text": "Choose a document from Scanner Eleven Files, or use the camera."
-      },
-      {
-        "start": 11.18,
-        "end": 15.12,
-        "text": "Tap the detected equation you want to solve."
-      },
-      {
-        "start": 15.32,
-        "end": 18.5,
-        "text": "Compare it with the original. Edit it if needed."
-      },
-      {
-        "start": 18.7,
-        "end": 22.33,
-        "text": "Tap Solve Step by Step."
-      },
-      {
-        "start": 22.53,
-        "end": 30.03,
-        "text": "Review each solution step and check the final answer."
-      },
-      {
-        "start": 30.78,
-        "end": 33.73,
-        "text": "Thank you for using Scanner Eleven."
-      }
-    ],
-    "status": "rendered"
+  {
+   "start": 14.9,
+   "end": 16.358,
+   "text": "then tap ScannerXI.",
+   "spoken": "then tap Scanner Eleven."
   },
-  "pdf-to-image": {
-    "duration": 38.1,
-    "transcript": [
-      {
-        "start": 0.1,
-        "end": 2.38,
-        "text": "Open Tools."
-      },
-      {
-        "start": 2.58,
-        "end": 5.48,
-        "text": "Choose P D F to Image."
-      },
-      {
-        "start": 5.68,
-        "end": 10.65,
-        "text": "Select a document from Scanner Eleven Files."
-      },
-      {
-        "start": 10.85,
-        "end": 16.22,
-        "text": "Choose J P G or P N G, and enter page numbers if needed."
-      },
-      {
-        "start": 16.42,
-        "end": 24.08,
-        "text": "Save the images to Photos or Files, or share them."
-      },
-      {
-        "start": 24.28,
-        "end": 29.43,
-        "text": "Open Photos to find the converted pages."
-      },
-      {
-        "start": 29.63,
-        "end": 33.8,
-        "text": "Tap a picture to see it in full size."
-      },
-      {
-        "start": 34.55,
-        "end": 37.5,
-        "text": "Thank you for using Scanner Eleven."
-      }
-    ],
-    "status": "rendered"
+  {
+   "start": 17.26,
+   "end": 20.224,
+   "text": "Pick what it should open. Here, it's Open Files.",
+   "spoken": "Pick what it should open. Here, it's Open Files."
   },
-  "pdf-to-excel": {
-    "duration": 40.7,
-    "transcript": [
-      {
-        "start": 0.1,
-        "end": 2.42,
-        "text": "Open Tools."
-      },
-      {
-        "start": 2.62,
-        "end": 5.55,
-        "text": "Choose P D F to Excel."
-      },
-      {
-        "start": 5.75,
-        "end": 11.9,
-        "text": "Select your P D F from Scanner Eleven Files."
-      },
-      {
-        "start": 12.1,
-        "end": 15.7,
-        "text": "Check the detected rows, columns, and values."
-      },
-      {
-        "start": 15.9,
-        "end": 17.58,
-        "text": "Tap Export Excel."
-      },
-      {
-        "start": 17.78,
-        "end": 21.23,
-        "text": "Tap Open File to view the spreadsheet."
-      },
-      {
-        "start": 21.43,
-        "end": 29.82,
-        "text": "Compare the editable cells with the original. Make any corrections you need."
-      },
-      {
-        "start": 30.02,
-        "end": 36.37,
-        "text": "Tap Share to send or save the Excel file."
-      },
-      {
-        "start": 37.12,
-        "end": 40.07,
-        "text": "Thank you for using Scanner Eleven."
-      }
-    ],
-    "status": "rendered"
+  {
+   "start": 20.9,
+   "end": 23.623,
+   "text": "Go back to the Home Screen. Your choice is saved.",
+   "spoken": "Go back to the Home Screen. Your choice is saved."
   },
-  "image-to-pdf": {
-    "duration": 34.5,
-    "transcript": [
-      {
-        "start": 0.1,
-        "end": 2.38,
-        "text": "Open Tools."
-      },
-      {
-        "start": 2.58,
-        "end": 5.48,
-        "text": "Choose Image to P D F."
-      },
-      {
-        "start": 5.68,
-        "end": 11.58,
-        "text": "Tap Photo, select your pictures, then tap the check mark."
-      },
-      {
-        "start": 11.78,
-        "end": 14.48,
-        "text": "Rotate, crop, or arrange the pages."
-      },
-      {
-        "start": 14.68,
-        "end": 17.35,
-        "text": "Tap Convert to P D F."
-      },
-      {
-        "start": 17.55,
-        "end": 20.85,
-        "text": "Choose a name, then tap Convert and Save."
-      },
-      {
-        "start": 21.05,
-        "end": 24.23,
-        "text": "Tap Open File to review the result."
-      },
-      {
-        "start": 24.43,
-        "end": 26.2,
-        "text": "Check the pages."
-      },
-      {
-        "start": 26.4,
-        "end": 30.23,
-        "text": "Tap Share to send or save it."
-      },
-      {
-        "start": 30.98,
-        "end": 33.93,
-        "text": "Thank you for using Scanner Eleven."
-      }
-    ],
-    "status": "rendered"
+  {
+   "start": 24.98,
+   "end": 28.359,
+   "text": "Now press and hold the Action Button, and your files open.",
+   "spoken": "Now press and hold the Action Button, and your files open."
   },
-  "merge-pdf": {
-    "duration": 34.1,
-    "transcript": [
-      {
-        "start": 0.1,
-        "end": 2.38,
-        "text": "Open Tools."
-      },
-      {
-        "start": 2.58,
-        "end": 5.48,
-        "text": "Choose Merge P D F."
-      },
-      {
-        "start": 5.68,
-        "end": 9.88,
-        "text": "Select the documents you want to combine."
-      },
-      {
-        "start": 10.08,
-        "end": 12.22,
-        "text": "Tap Use Selected."
-      },
-      {
-        "start": 12.42,
-        "end": 15.72,
-        "text": "Use the arrows to arrange the documents."
-      },
-      {
-        "start": 15.92,
-        "end": 19.12,
-        "text": "Tap Merge P D F to combine them."
-      },
-      {
-        "start": 19.32,
-        "end": 22.03,
-        "text": "Tap Open File to see the result."
-      },
-      {
-        "start": 22.23,
-        "end": 24.93,
-        "text": "Check the pages in the merged copy."
-      },
-      {
-        "start": 25.13,
-        "end": 29.83,
-        "text": "Tap Share to send or save it."
-      },
-      {
-        "start": 30.58,
-        "end": 33.53,
-        "text": "Thank you for using Scanner Eleven."
-      }
-    ],
-    "status": "rendered"
-  },
-  "split-pdf": {
-    "duration": 33.4,
-    "transcript": [
-      {
-        "start": 0.1,
-        "end": 2.38,
-        "text": "Open Tools."
-      },
-      {
-        "start": 2.58,
-        "end": 5.52,
-        "text": "Choose Split P D F."
-      },
-      {
-        "start": 5.72,
-        "end": 8.82,
-        "text": "Choose the document to split."
-      },
-      {
-        "start": 9.02,
-        "end": 12.15,
-        "text": "Enter page ranges, separated by semicolons."
-      },
-      {
-        "start": 12.35,
-        "end": 17.02,
-        "text": "Tap Split P D F to create new documents."
-      },
-      {
-        "start": 17.22,
-        "end": 20.2,
-        "text": "Tap Open File to review the first result."
-      },
-      {
-        "start": 20.4,
-        "end": 23.97,
-        "text": "Check the selected pages. Your original stays unchanged."
-      },
-      {
-        "start": 24.17,
-        "end": 29.07,
-        "text": "Tap Share to send or save your file."
-      },
-      {
-        "start": 29.82,
-        "end": 32.77,
-        "text": "Thank you for using Scanner Eleven."
-      }
-    ],
-    "status": "blocked - not narrated"
-  },
-  "compress-pdf": {
-    "duration": 34.2,
-    "transcript": [
-      {
-        "start": 0.1,
-        "end": 2.35,
-        "text": "Open Tools."
-      },
-      {
-        "start": 2.55,
-        "end": 5.48,
-        "text": "Choose Compress P D F."
-      },
-      {
-        "start": 5.68,
-        "end": 8.78,
-        "text": "Select the document to make smaller."
-      },
-      {
-        "start": 8.98,
-        "end": 12.52,
-        "text": "Choose Standard, Smaller, or Smallest."
-      },
-      {
-        "start": 12.72,
-        "end": 15.95,
-        "text": "Tap Compress P D F."
-      },
-      {
-        "start": 16.15,
-        "end": 19.38,
-        "text": "Tap Done and compare the file sizes."
-      },
-      {
-        "start": 19.58,
-        "end": 22.7,
-        "text": "Open the new copy under Created."
-      },
-      {
-        "start": 22.9,
-        "end": 25.33,
-        "text": "Check the compressed document."
-      },
-      {
-        "start": 25.53,
-        "end": 29.93,
-        "text": "Tap Share to send or save it."
-      },
-      {
-        "start": 30.68,
-        "end": 33.63,
-        "text": "Thank you for using Scanner Eleven."
-      }
-    ],
-    "status": "rendered"
-  },
-  "add-watermark": {
-    "duration": 34.7,
-    "transcript": [
-      {
-        "start": 0.1,
-        "end": 2.38,
-        "text": "Open Tools."
-      },
-      {
-        "start": 2.58,
-        "end": 5.52,
-        "text": "Choose Add Watermark."
-      },
-      {
-        "start": 5.72,
-        "end": 10.65,
-        "text": "Tap P D F from Files and choose a document."
-      },
-      {
-        "start": 10.85,
-        "end": 14.05,
-        "text": "Select a preset or enter your own text."
-      },
-      {
-        "start": 14.25,
-        "end": 17.86,
-        "text": "Adjust size, opacity, and position."
-      },
-      {
-        "start": 18.06,
-        "end": 20.95,
-        "text": "Tap Apply to save the watermarked copy."
-      },
-      {
-        "start": 21.15,
-        "end": 23.9,
-        "text": "Tap Open File to review it."
-      },
-      {
-        "start": 24.1,
-        "end": 26.13,
-        "text": "Check the watermark."
-      },
-      {
-        "start": 26.33,
-        "end": 30.43,
-        "text": "Tap Share to send or save it."
-      },
-      {
-        "start": 31.18,
-        "end": 34.13,
-        "text": "Thank you for using Scanner Eleven."
-      }
-    ],
-    "status": "rendered"
-  },
-  "organize-pages": {
-    "duration": 34.1,
-    "transcript": [
-      {
-        "start": 0.1,
-        "end": 2.38,
-        "text": "Open Tools."
-      },
-      {
-        "start": 2.58,
-        "end": 5.48,
-        "text": "Choose Organize Pages."
-      },
-      {
-        "start": 5.68,
-        "end": 8.78,
-        "text": "Select your P D F."
-      },
-      {
-        "start": 8.98,
-        "end": 12.45,
-        "text": "Tap the round arrow to rotate a page."
-      },
-      {
-        "start": 12.65,
-        "end": 15.98,
-        "text": "Use the arrows to reorder pages."
-      },
-      {
-        "start": 16.18,
-        "end": 19.62,
-        "text": "Tap Save as Copy to preserve the original."
-      },
-      {
-        "start": 19.82,
-        "end": 22.53,
-        "text": "Tap Open File to review it."
-      },
-      {
-        "start": 22.73,
-        "end": 25.17,
-        "text": "Check the page order."
-      },
-      {
-        "start": 25.37,
-        "end": 29.8,
-        "text": "Tap Share to send or save it."
-      },
-      {
-        "start": 30.55,
-        "end": 33.5,
-        "text": "Thank you for using Scanner Eleven."
-      }
-    ],
-    "status": "rendered"
-  },
-  "sign-pdf": {
-    "duration": 35.1,
-    "transcript": [
-      {
-        "start": 0.1,
-        "end": 2.42,
-        "text": "Open Tools."
-      },
-      {
-        "start": 2.62,
-        "end": 5.08,
-        "text": "Choose Sign P D F."
-      },
-      {
-        "start": 5.28,
-        "end": 9.18,
-        "text": "Select your P D F from Scanner Eleven Files."
-      },
-      {
-        "start": 9.38,
-        "end": 11.65,
-        "text": "Tap Signature to add one."
-      },
-      {
-        "start": 11.85,
-        "end": 15.58,
-        "text": "Type your name and choose a style."
-      },
-      {
-        "start": 15.78,
-        "end": 19.28,
-        "text": "Tap Use Signature to insert it."
-      },
-      {
-        "start": 19.48,
-        "end": 22.58,
-        "text": "Drag the signature into position."
-      },
-      {
-        "start": 22.78,
-        "end": 25.02,
-        "text": "Tap Save Signed P D F."
-      },
-      {
-        "start": 25.22,
-        "end": 27.1,
-        "text": "Tap Open to review it."
-      },
-      {
-        "start": 27.3,
-        "end": 30.8,
-        "text": "Check the signed copy. The original stays unchanged."
-      },
-      {
-        "start": 31.55,
-        "end": 34.5,
-        "text": "Thank you for using Scanner Eleven."
-      }
-    ],
-    "status": "rendered"
-  },
-  "home-screen-widgets": {
-    "duration": 38.6,
-    "transcript": [
-      {
-        "start": 0.1,
-        "end": 2.18,
-        "text": "Hold the Home screen."
-      },
-      {
-        "start": 2.38,
-        "end": 9.58,
-        "text": "When the icons move, tap Edit, then choose Add Widget."
-      },
-      {
-        "start": 9.78,
-        "end": 14.75,
-        "text": "Search for Scanner Eleven and tap it."
-      },
-      {
-        "start": 14.95,
-        "end": 23.42,
-        "text": "Swipe through the widget sizes, then tap Add Widget to place your choice."
-      },
-      {
-        "start": 23.62,
-        "end": 28.82,
-        "text": "Tap the check mark. You can drag the widget to another spot."
-      },
-      {
-        "start": 29.02,
-        "end": 34.3,
-        "text": "Tap a shortcut to open that tool in Scanner Eleven."
-      },
-      {
-        "start": 35.05,
-        "end": 38,
-        "text": "Thank you for using Scanner Eleven."
-      }
-    ],
-    "status": "rendered"
-  },
-  "lock-screen-widgets": {
-    "duration": 41.5,
-    "transcript": [
-      {
-        "start": 0.1,
-        "end": 2.35,
-        "text": "Touch and hold the Lock screen."
-      },
-      {
-        "start": 2.55,
-        "end": 8.55,
-        "text": "Tap Customize, then select the area below the clock."
-      },
-      {
-        "start": 8.75,
-        "end": 15.62,
-        "text": "Scroll to Scanner Eleven and tap it."
-      },
-      {
-        "start": 15.82,
-        "end": 24.75,
-        "text": "Add the shortcuts you want. Swipe to find Files, Math Scan, and Q R scanning."
-      },
-      {
-        "start": 24.95,
-        "end": 34.95,
-        "text": "Close the list, then tap Done to save your Lock screen. Your shortcuts are ready to use."
-      },
-      {
-        "start": 35.15,
-        "end": 37.23,
-        "text": "Tap a shortcut."
-      },
-      {
-        "start": 37.98,
-        "end": 40.93,
-        "text": "Thank you for using Scanner Eleven."
-      }
-    ],
-    "status": "rendered"
-  },
-  "siri-shortcuts": {
-    "duration": 34,
-    "transcript": [
-      {
-        "start": 0.1,
-        "end": 3.97,
-        "text": "Open Apple's Shortcuts app and go to the Library."
-      },
-      {
-        "start": 4.17,
-        "end": 7.48,
-        "text": "Find Scanner Eleven under Apps."
-      },
-      {
-        "start": 7.68,
-        "end": 13.8,
-        "text": "Choose Scan Document, Open Files, Math Scan, or Scan Q R and Barcode."
-      },
-      {
-        "start": 14,
-        "end": 16.3,
-        "text": "The selected tool opens."
-      },
-      {
-        "start": 16.5,
-        "end": 20.1,
-        "text": "Return to Shortcuts and tap Math Scan."
-      },
-      {
-        "start": 20.3,
-        "end": 22.37,
-        "text": "Math Scan opens directly."
-      },
-      {
-        "start": 22.57,
-        "end": 29.73,
-        "text": "Or ask Siri, open files in Scanner Eleven, or scan a document with Scanner Eleven."
-      },
-      {
-        "start": 30.48,
-        "end": 33.43,
-        "text": "Thank you for using Scanner Eleven."
-      }
-    ],
-    "status": "rendered"
-  },
-  "action-button": {
-    "duration": 34.1,
-    "transcript": [
-      {
-        "start": 0.1,
-        "end": 2.62,
-        "text": "Open iPhone Settings."
-      },
-      {
-        "start": 2.82,
-        "end": 10.94,
-        "text": "Tap Action Button, then swipe until you see Shortcut."
-      },
-      {
-        "start": 11.14,
-        "end": 16.98,
-        "text": "Tap Choose a Shortcut and select Scanner Eleven."
-      },
-      {
-        "start": 17.18,
-        "end": 20.62,
-        "text": "Choose a tool, such as Open Files."
-      },
-      {
-        "start": 20.82,
-        "end": 24.7,
-        "text": "Return to the Home screen. Your choice is saved."
-      },
-      {
-        "start": 24.9,
-        "end": 29.8,
-        "text": "Press and hold the Action Button to open the shortcut."
-      },
-      {
-        "start": 30.55,
-        "end": 33.5,
-        "text": "Thank you for using Scanner Eleven."
-      }
-    ],
-    "status": "rendered"
-  },
-  "settings": {
-    "duration": 38.4,
-    "transcript": [
-      {
-        "start": 0.1,
-        "end": 2.38,
-        "text": "Tap Settings."
-      },
-      {
-        "start": 2.58,
-        "end": 5.6,
-        "text": "Choose iCloud Drive or On My iPhone."
-      },
-      {
-        "start": 5.8,
-        "end": 9.92,
-        "text": "Use Scan Settings to adjust cropping, enhancement, and quality."
-      },
-      {
-        "start": 10.12,
-        "end": 16.22,
-        "text": "Use File Settings to choose your preferred format and compression."
-      },
-      {
-        "start": 16.42,
-        "end": 22.08,
-        "text": "Use App Lock to protect the app with Face I D or a PIN."
-      },
-      {
-        "start": 22.28,
-        "end": 34.1,
-        "text": "Tap Appearance, then choose System, Light, or Dark to personalize Scanner Eleven."
-      },
-      {
-        "start": 34.85,
-        "end": 37.8,
-        "text": "Thank you for using Scanner Eleven."
-      }
-    ],
-    "status": "rendered"
-  },
-  "pdf-to-word": {
-    "duration": 39.733333,
-    "transcript": [
-      {
-        "start": 0.15,
-        "end": 2.35,
-        "text": "Open Tools in Scanner Eleven."
-      },
-      {
-        "start": 2.6,
-        "end": 5.35,
-        "text": "Choose PDF to Word."
-      },
-      {
-        "start": 5.8,
-        "end": 10.2,
-        "text": "Open Scanner Eleven Files and select your PDF."
-      },
-      {
-        "start": 10.8,
-        "end": 14.1,
-        "text": "Tap Convert to Word."
-      },
-      {
-        "start": 14.6,
-        "end": 18.35,
-        "text": "Review the tables and correct them if needed."
-      },
-      {
-        "start": 18.75,
-        "end": 20.55,
-        "text": "Create the Word document."
-      },
-      {
-        "start": 20.85,
-        "end": 24.05,
-        "text": "Tap Open File to view it."
-      },
-      {
-        "start": 24.45,
-        "end": 29.1,
-        "text": "Check the text and tables against your original PDF."
-      },
-      {
-        "start": 29.65,
-        "end": 35.1,
-        "text": "Use Share to send or save your Word document."
-      },
-      {
-        "start": 36.2,
-        "end": 39.2,
-        "text": "Thank you for using Scanner Eleven."
-      }
-    ],
-    "status": "rendered"
+  {
+   "start": 30.75,
+   "end": 32.648,
+   "text": "Thank you for using ScannerXI.",
+   "spoken": "Thank you for using Scanner Eleven."
   }
+ ],
+ "add-watermark": [
+  {
+   "start": 0.18,
+   "end": 1.913,
+   "text": "On the Home Screen, tap Tools.",
+   "spoken": "On the Home Screen, tap Tools."
+  },
+  {
+   "start": 2.66,
+   "end": 5.141,
+   "text": "Under Edit PDF, tap Add Watermark.",
+   "spoken": "Under Edit PDF, tap Add Watermark."
+  },
+  {
+   "start": 5.8,
+   "end": 7.37,
+   "text": "Tap PDF from Files,",
+   "spoken": "Tap PDF from Files,"
+  },
+  {
+   "start": 8.6,
+   "end": 10.055,
+   "text": "then select a document.",
+   "spoken": "then select a document."
+  },
+  {
+   "start": 10.93,
+   "end": 13.258,
+   "text": "Tap a ready-made word, or type your own.",
+   "spoken": "Tap a ready-made word, or type your own."
+  },
+  {
+   "start": 14.33,
+   "end": 16.963,
+   "text": "Adjust the size, opacity and position.",
+   "spoken": "Adjust the size, opacity and position."
+  },
+  {
+   "start": 18.14,
+   "end": 20.007,
+   "text": "Tap Apply to save a marked copy.",
+   "spoken": "Tap Apply to save a marked copy."
+  },
+  {
+   "start": 21.23,
+   "end": 22.785,
+   "text": "Tap Open File to see it.",
+   "spoken": "Tap Open File to see it."
+  },
+  {
+   "start": 24.18,
+   "end": 25.941,
+   "text": "Every page has the watermark.",
+   "spoken": "Every page has the watermark."
+  },
+  {
+   "start": 26.41,
+   "end": 29.141,
+   "text": "Tap Share to send it, or save it in another app.",
+   "spoken": "Tap Share to send it, or save it in another app."
+  },
+  {
+   "start": 31.38,
+   "end": 33.278,
+   "text": "Thank you for using ScannerXI.",
+   "spoken": "Thank you for using Scanner Eleven."
+  }
+ ],
+ "compress-pdf": [
+  {
+   "start": 0.18,
+   "end": 1.913,
+   "text": "On the Home Screen, tap Tools.",
+   "spoken": "On the Home Screen, tap Tools."
+  },
+  {
+   "start": 2.63,
+   "end": 5.435,
+   "text": "Under Edit PDF, tap Compress PDF.",
+   "spoken": "Under Edit PDF, tap Compress PDF."
+  },
+  {
+   "start": 5.76,
+   "end": 7.607,
+   "text": "Choose the document to make smaller.",
+   "spoken": "Choose the document to make smaller."
+  },
+  {
+   "start": 9.06,
+   "end": 11.719,
+   "text": "Pick a size. A note explains each choice.",
+   "spoken": "Pick a size. A note explains each choice."
+  },
+  {
+   "start": 12.8,
+   "end": 14.45,
+   "text": "Then tap Compress PDF.",
+   "spoken": "Then tap Compress PDF."
+  },
+  {
+   "start": 16.23,
+   "end": 18.476,
+   "text": "See how much smaller it is, then tap Done.",
+   "spoken": "See how much smaller it is, then tap Done."
+  },
+  {
+   "start": 19.66,
+   "end": 21.751,
+   "text": "Under Created, tap the new copy.",
+   "spoken": "Under Created, tap the new copy."
+  },
+  {
+   "start": 22.98,
+   "end": 24.807,
+   "text": "Your original stays unchanged.",
+   "spoken": "Your original stays unchanged."
+  },
+  {
+   "start": 25.61,
+   "end": 28.341,
+   "text": "Tap Share to send it, or save it in another app.",
+   "spoken": "Tap Share to send it, or save it in another app."
+  },
+  {
+   "start": 30.88,
+   "end": 32.778,
+   "text": "Thank you for using ScannerXI.",
+   "spoken": "Thank you for using Scanner Eleven."
+  }
+ ],
+ "home-screen-widgets": [
+  {
+   "start": 0.18,
+   "end": 1.723,
+   "text": "Touch and hold the Home Screen.",
+   "spoken": "Touch and hold the Home Screen."
+  },
+  {
+   "start": 2.46,
+   "end": 4.443,
+   "text": "When the icons move, tap Edit,",
+   "spoken": "When the icons move, tap Edit,"
+  },
+  {
+   "start": 7.0,
+   "end": 8.286,
+   "text": "then tap Add Widget.",
+   "spoken": "then tap Add Widget."
+  },
+  {
+   "start": 9.86,
+   "end": 11.248,
+   "text": "Search for ScannerXI,",
+   "spoken": "Search for Scanner Eleven,"
+  },
+  {
+   "start": 12.6,
+   "end": 13.825,
+   "text": "and tap it in the list.",
+   "spoken": "and tap it in the list."
+  },
+  {
+   "start": 15.03,
+   "end": 16.78,
+   "text": "Swipe to see the different sizes.",
+   "spoken": "Swipe to see the different sizes."
+  },
+  {
+   "start": 19.9,
+   "end": 21.84,
+   "text": "When you like one, tap Add Widget.",
+   "spoken": "When you like one, tap Add Widget."
+  },
+  {
+   "start": 23.7,
+   "end": 26.67,
+   "text": "Drag the widget where you want it, then tap the check mark.",
+   "spoken": "Drag the widget where you want it, then tap the check mark."
+  },
+  {
+   "start": 29.1,
+   "end": 32.943,
+   "text": "Now tap a shortcut, and go straight to that part of ScannerXI.",
+   "spoken": "Now tap a shortcut, and go straight to that part of Scanner Eleven."
+  },
+  {
+   "start": 35.25,
+   "end": 37.148,
+   "text": "Thank you for using ScannerXI.",
+   "spoken": "Thank you for using Scanner Eleven."
+  }
+ ],
+ "image-to-pdf": [
+  {
+   "start": 0.18,
+   "end": 1.913,
+   "text": "On the Home Screen, tap Tools.",
+   "spoken": "On the Home Screen, tap Tools."
+  },
+  {
+   "start": 2.66,
+   "end": 5.19,
+   "text": "Under Convert, tap Image to PDF.",
+   "spoken": "Under Convert, tap Image to PDF."
+  },
+  {
+   "start": 5.76,
+   "end": 6.568,
+   "text": "Tap Photo,",
+   "spoken": "Tap Photo,"
+  },
+  {
+   "start": 7.3,
+   "end": 8.541,
+   "text": "select your pictures,",
+   "spoken": "select your pictures,"
+  },
+  {
+   "start": 9.5,
+   "end": 10.875,
+   "text": "then tap the check mark.",
+   "spoken": "then tap the check mark."
+  },
+  {
+   "start": 11.86,
+   "end": 13.993,
+   "text": "Rotate, crop or move each page.",
+   "spoken": "Rotate, crop or move each page."
+  },
+  {
+   "start": 14.76,
+   "end": 16.597,
+   "text": "Then tap Convert to PDF.",
+   "spoken": "Then tap Convert to PDF."
+  },
+  {
+   "start": 17.63,
+   "end": 20.357,
+   "text": "Name it if you like, then tap Convert and Save.",
+   "spoken": "Name it if you like, then tap Convert and Save."
+  },
+  {
+   "start": 21.13,
+   "end": 23.465,
+   "text": "Tap Open File to see the new PDF.",
+   "spoken": "Tap Open File to see the new PDF."
+  },
+  {
+   "start": 24.51,
+   "end": 26.221,
+   "text": "Every picture is now a page.",
+   "spoken": "Every picture is now a page."
+  },
+  {
+   "start": 26.48,
+   "end": 29.211,
+   "text": "Tap Share to send it, or save it in another app.",
+   "spoken": "Tap Share to send it, or save it in another app."
+  },
+  {
+   "start": 31.18,
+   "end": 33.078,
+   "text": "Thank you for using ScannerXI.",
+   "spoken": "Thank you for using Scanner Eleven."
+  }
+ ],
+ "import-file": [
+  {
+   "start": 0.18,
+   "end": 1.913,
+   "text": "On the Home Screen, tap Tools.",
+   "spoken": "On the Home Screen, tap Tools."
+  },
+  {
+   "start": 2.66,
+   "end": 4.216,
+   "text": "Under Import, tap File.",
+   "spoken": "Under Import, tap File."
+  },
+  {
+   "start": 5.8,
+   "end": 7.802,
+   "text": "Tap the back arrow to see your folders.",
+   "spoken": "Tap the back arrow to see your folders."
+  },
+  {
+   "start": 8.83,
+   "end": 10.301,
+   "text": "Tap the document you need,",
+   "spoken": "Tap the document you need,"
+  },
+  {
+   "start": 11.9,
+   "end": 12.988,
+   "text": "then tap Open.",
+   "spoken": "then tap Open."
+  },
+  {
+   "start": 14.21,
+   "end": 17.302,
+   "text": "It opens, and is saved in ScannerXI Files.",
+   "spoken": "It opens, and is saved in Scanner Eleven Files."
+  },
+  {
+   "start": 17.81,
+   "end": 20.011,
+   "text": "Go back, and tap Home to find it again.",
+   "spoken": "Go back, and tap Home to find it again."
+  },
+  {
+   "start": 21.6,
+   "end": 24.55,
+   "text": "It's under Recent Documents. Tap it to open it.",
+   "spoken": "It's under Recent Documents. Tap it to open it."
+  },
+  {
+   "start": 25.75,
+   "end": 28.396,
+   "text": "Here you can edit it, or recognize its text.",
+   "spoken": "Here you can edit it, or recognize its text."
+  },
+  {
+   "start": 29.35,
+   "end": 32.081,
+   "text": "Tap Share to send it, or save it in another app.",
+   "spoken": "Tap Share to send it, or save it in another app."
+  },
+  {
+   "start": 34.92,
+   "end": 36.818,
+   "text": "Thank you for using ScannerXI.",
+   "spoken": "Thank you for using Scanner Eleven."
+  }
+ ],
+ "import-photo": [
+  {
+   "start": 0.18,
+   "end": 1.913,
+   "text": "On the Home Screen, tap Tools.",
+   "spoken": "On the Home Screen, tap Tools."
+  },
+  {
+   "start": 2.66,
+   "end": 4.289,
+   "text": "Under Import, tap Photo.",
+   "spoken": "Under Import, tap Photo."
+  },
+  {
+   "start": 5.56,
+   "end": 8.63,
+   "text": "Pick a photo of a document, then tap the check mark.",
+   "spoken": "Pick a photo of a document, then tap the check mark."
+  },
+  {
+   "start": 9.36,
+   "end": 10.559,
+   "text": "Tap the crop button,",
+   "spoken": "Tap the crop button,"
+  },
+  {
+   "start": 11.9,
+   "end": 14.271,
+   "text": "and drag the corners to the edges of the page.",
+   "spoken": "and drag the corners to the edges of the page."
+  },
+  {
+   "start": 16.0,
+   "end": 16.947,
+   "text": "Then tap Done.",
+   "spoken": "Then tap Done."
+  },
+  {
+   "start": 18.33,
+   "end": 19.955,
+   "text": "Tap Convert to PDF.",
+   "spoken": "Tap Convert to PDF."
+  },
+  {
+   "start": 20.93,
+   "end": 23.318,
+   "text": "Type a name, then tap Convert and Save.",
+   "spoken": "Type a name, then tap Convert and Save."
+  },
+  {
+   "start": 24.2,
+   "end": 26.535,
+   "text": "Tap Open File to see the new PDF.",
+   "spoken": "Tap Open File to see the new PDF."
+  },
+  {
+   "start": 27.48,
+   "end": 29.588,
+   "text": "It's saved in ScannerXI Files.",
+   "spoken": "It's saved in Scanner Eleven Files."
+  },
+  {
+   "start": 30.75,
+   "end": 32.648,
+   "text": "Thank you for using ScannerXI.",
+   "spoken": "Thank you for using Scanner Eleven."
+  }
+ ],
+ "lock-screen-widgets": [
+  {
+   "start": 0.18,
+   "end": 1.772,
+   "text": "Touch and hold the Lock Screen.",
+   "spoken": "Touch and hold the Lock Screen."
+  },
+  {
+   "start": 2.63,
+   "end": 3.732,
+   "text": "Tap Customize,",
+   "spoken": "Tap Customize,"
+  },
+  {
+   "start": 6.2,
+   "end": 7.662,
+   "text": "then the box below the clock.",
+   "spoken": "then the box below the clock."
+  },
+  {
+   "start": 8.83,
+   "end": 10.356,
+   "text": "Scroll down the list of apps,",
+   "spoken": "Scroll down the list of apps,"
+  },
+  {
+   "start": 13.2,
+   "end": 14.582,
+   "text": "and tap ScannerXI.",
+   "spoken": "and tap Scanner Eleven."
+  },
+  {
+   "start": 15.9,
+   "end": 17.28,
+   "text": "Tap the widget to add it.",
+   "spoken": "Tap the widget to add it."
+  },
+  {
+   "start": 19.8,
+   "end": 20.998,
+   "text": "Swipe to see more,",
+   "spoken": "Swipe to see more,"
+  },
+  {
+   "start": 22.3,
+   "end": 23.611,
+   "text": "and tap the ones you want.",
+   "spoken": "and tap the ones you want."
+  },
+  {
+   "start": 25.03,
+   "end": 26.546,
+   "text": "Close the list when you're ready.",
+   "spoken": "Close the list when you're ready."
+  },
+  {
+   "start": 30.2,
+   "end": 32.247,
+   "text": "Then tap Done to save your Lock Screen.",
+   "spoken": "Then tap Done to save your Lock Screen."
+  },
+  {
+   "start": 35.23,
+   "end": 36.616,
+   "text": "Your shortcuts are ready.",
+   "spoken": "Your shortcuts are ready."
+  },
+  {
+   "start": 38.18,
+   "end": 40.078,
+   "text": "Thank you for using ScannerXI.",
+   "spoken": "Thank you for using Scanner Eleven."
+  }
+ ],
+ "math-scan": [
+  {
+   "start": 0.18,
+   "end": 1.913,
+   "text": "On the Home Screen, tap Tools.",
+   "spoken": "On the Home Screen, tap Tools."
+  },
+  {
+   "start": 2.66,
+   "end": 4.465,
+   "text": "Under Scan, tap Math Scan.",
+   "spoken": "Under Scan, tap Math Scan."
+  },
+  {
+   "start": 5.8,
+   "end": 7.489,
+   "text": "Tap ScannerXI Files,",
+   "spoken": "Tap Scanner Eleven Files,"
+  },
+  {
+   "start": 8.7,
+   "end": 10.096,
+   "text": "then choose a document.",
+   "spoken": "then choose a document."
+  },
+  {
+   "start": 11.26,
+   "end": 13.808,
+   "text": "The equations it found are marked. Tap one.",
+   "spoken": "The equations it found are marked. Tap one."
+  },
+  {
+   "start": 15.4,
+   "end": 18.173,
+   "text": "Compare it with the page. Tap Edit to correct it.",
+   "spoken": "Compare it with the page. Tap Edit to correct it."
+  },
+  {
+   "start": 18.78,
+   "end": 20.529,
+   "text": "Then tap Solve Step by Step.",
+   "spoken": "Then tap Solve Step by Step."
+  },
+  {
+   "start": 22.61,
+   "end": 24.345,
+   "text": "Follow each step to the answer.",
+   "spoken": "Follow each step to the answer."
+  },
+  {
+   "start": 26.3,
+   "end": 27.927,
+   "text": "Then the answer is checked for you.",
+   "spoken": "Then the answer is checked for you."
+  },
+  {
+   "start": 30.98,
+   "end": 32.878,
+   "text": "Thank you for using ScannerXI.",
+   "spoken": "Thank you for using Scanner Eleven."
+  }
+ ],
+ "merge-pdf": [
+  {
+   "start": 0.18,
+   "end": 1.913,
+   "text": "On the Home Screen, tap Tools.",
+   "spoken": "On the Home Screen, tap Tools."
+  },
+  {
+   "start": 2.66,
+   "end": 5.365,
+   "text": "Under Edit PDF, tap Merge PDF.",
+   "spoken": "Under Edit PDF, tap Merge PDF."
+  },
+  {
+   "start": 5.76,
+   "end": 7.927,
+   "text": "Tap each document you want to combine.",
+   "spoken": "Tap each document you want to combine."
+  },
+  {
+   "start": 10.16,
+   "end": 11.557,
+   "text": "Then confirm your choice.",
+   "spoken": "Then confirm your choice."
+  },
+  {
+   "start": 12.5,
+   "end": 14.425,
+   "text": "Use the arrows to change the order.",
+   "spoken": "Use the arrows to change the order."
+  },
+  {
+   "start": 16.0,
+   "end": 18.536,
+   "text": "When the order is right, tap Merge PDF.",
+   "spoken": "When the order is right, tap Merge PDF."
+  },
+  {
+   "start": 19.4,
+   "end": 21.309,
+   "text": "Tap Open File to see the result.",
+   "spoken": "Tap Open File to see the result."
+  },
+  {
+   "start": 22.31,
+   "end": 24.672,
+   "text": "All the pages are now in one PDF.",
+   "spoken": "All the pages are now in one PDF."
+  },
+  {
+   "start": 25.21,
+   "end": 27.941,
+   "text": "Tap Share to send it, or save it in another app.",
+   "spoken": "Tap Share to send it, or save it in another app."
+  },
+  {
+   "start": 30.78,
+   "end": 32.678,
+   "text": "Thank you for using ScannerXI.",
+   "spoken": "Thank you for using Scanner Eleven."
+  }
+ ],
+ "organize-pages": [
+  {
+   "start": 0.18,
+   "end": 1.913,
+   "text": "On the Home Screen, tap Tools.",
+   "spoken": "On the Home Screen, tap Tools."
+  },
+  {
+   "start": 2.66,
+   "end": 5.526,
+   "text": "Under Edit PDF, tap Organize Pages.",
+   "spoken": "Under Edit PDF, tap Organize Pages."
+  },
+  {
+   "start": 5.76,
+   "end": 7.662,
+   "text": "Choose the document to organize.",
+   "spoken": "Choose the document to organize."
+  },
+  {
+   "start": 9.06,
+   "end": 10.952,
+   "text": "Tap the round arrow to turn a page.",
+   "spoken": "Tap the round arrow to turn a page."
+  },
+  {
+   "start": 12.73,
+   "end": 14.722,
+   "text": "Use the other arrows to move a page.",
+   "spoken": "Use the other arrows to move a page."
+  },
+  {
+   "start": 16.26,
+   "end": 18.94,
+   "text": "Tap Save as Copy. Your original is kept.",
+   "spoken": "Tap Save as Copy. Your original is kept."
+  },
+  {
+   "start": 19.9,
+   "end": 21.809,
+   "text": "Tap Open File to see the result.",
+   "spoken": "Tap Open File to see the result."
+  },
+  {
+   "start": 22.81,
+   "end": 24.399,
+   "text": "Every page is now in order.",
+   "spoken": "Every page is now in order."
+  },
+  {
+   "start": 25.45,
+   "end": 28.181,
+   "text": "Tap Share to send it, or save it in another app.",
+   "spoken": "Tap Share to send it, or save it in another app."
+  },
+  {
+   "start": 30.75,
+   "end": 32.648,
+   "text": "Thank you for using ScannerXI.",
+   "spoken": "Thank you for using Scanner Eleven."
+  }
+ ],
+ "pdf-to-excel": [
+  {
+   "start": 0.18,
+   "end": 1.913,
+   "text": "On the Home Screen, tap Tools.",
+   "spoken": "On the Home Screen, tap Tools."
+  },
+  {
+   "start": 2.7,
+   "end": 5.148,
+   "text": "Under Convert, tap PDF to Excel.",
+   "spoken": "Under Convert, tap PDF to Excel."
+  },
+  {
+   "start": 5.83,
+   "end": 7.519,
+   "text": "Tap ScannerXI Files,",
+   "spoken": "Tap Scanner Eleven Files,"
+  },
+  {
+   "start": 8.5,
+   "end": 9.896,
+   "text": "then choose a document.",
+   "spoken": "then choose a document."
+  },
+  {
+   "start": 12.18,
+   "end": 14.135,
+   "text": "Check the rows and columns it found.",
+   "spoken": "Check the rows and columns it found."
+  },
+  {
+   "start": 15.98,
+   "end": 17.273,
+   "text": "Tap Export Excel.",
+   "spoken": "Tap Export Excel."
+  },
+  {
+   "start": 17.86,
+   "end": 20.154,
+   "text": "Then tap Open File to see the spreadsheet.",
+   "spoken": "Then tap Open File to see the spreadsheet."
+  },
+  {
+   "start": 21.51,
+   "end": 24.058,
+   "text": "Each value has its own cell, ready to edit.",
+   "spoken": "Each value has its own cell, ready to edit."
+  },
+  {
+   "start": 25.6,
+   "end": 27.517,
+   "text": "Compare the values with your original.",
+   "spoken": "Compare the values with your original."
+  },
+  {
+   "start": 30.1,
+   "end": 33.502,
+   "text": "When you're ready, tap Share to send it, or save it in another app.",
+   "spoken": "When you're ready, tap Share to send it, or save it in another app."
+  },
+  {
+   "start": 37.32,
+   "end": 39.218,
+   "text": "Thank you for using ScannerXI.",
+   "spoken": "Thank you for using Scanner Eleven."
+  }
+ ],
+ "pdf-to-image": [
+  {
+   "start": 0.18,
+   "end": 1.913,
+   "text": "On the Home Screen, tap Tools.",
+   "spoken": "On the Home Screen, tap Tools."
+  },
+  {
+   "start": 2.66,
+   "end": 5.032,
+   "text": "Under Convert, tap PDF to Image.",
+   "spoken": "Under Convert, tap PDF to Image."
+  },
+  {
+   "start": 5.76,
+   "end": 7.449,
+   "text": "Tap ScannerXI Files,",
+   "spoken": "Tap Scanner Eleven Files,"
+  },
+  {
+   "start": 8.4,
+   "end": 9.796,
+   "text": "then choose a document.",
+   "spoken": "then choose a document."
+  },
+  {
+   "start": 10.93,
+   "end": 13.017,
+   "text": "Select JPG or PNG.",
+   "spoken": "Select JPG or PNG."
+  },
+  {
+   "start": 13.7,
+   "end": 15.414,
+   "text": "You can also choose the pages.",
+   "spoken": "You can also choose the pages."
+  },
+  {
+   "start": 16.5,
+   "end": 18.78,
+   "text": "Save the images to Photos or Files,",
+   "spoken": "Save the images to Photos or Files,"
+  },
+  {
+   "start": 20.9,
+   "end": 22.658,
+   "text": "or share them. Then tap Done.",
+   "spoken": "or share them. Then tap Done."
+  },
+  {
+   "start": 24.36,
+   "end": 27.482,
+   "text": "Open the Photos app. Every page is now a picture.",
+   "spoken": "Open the Photos app. Every page is now a picture."
+  },
+  {
+   "start": 29.71,
+   "end": 31.695,
+   "text": "Tap a page to see it in full size.",
+   "spoken": "Tap a page to see it in full size."
+  },
+  {
+   "start": 34.75,
+   "end": 36.648,
+   "text": "Thank you for using ScannerXI.",
+   "spoken": "Thank you for using Scanner Eleven."
+  }
+ ],
+ "pdf-to-word": [
+  {
+   "start": 0.18,
+   "end": 1.913,
+   "text": "On the Home Screen, tap Tools.",
+   "spoken": "On the Home Screen, tap Tools."
+  },
+  {
+   "start": 2.66,
+   "end": 5.01,
+   "text": "Under Convert, tap PDF to Word.",
+   "spoken": "Under Convert, tap PDF to Word."
+  },
+  {
+   "start": 5.8,
+   "end": 7.489,
+   "text": "Tap ScannerXI Files,",
+   "spoken": "Tap Scanner Eleven Files,"
+  },
+  {
+   "start": 8.3,
+   "end": 9.696,
+   "text": "then choose a document.",
+   "spoken": "then choose a document."
+  },
+  {
+   "start": 10.76,
+   "end": 13.884,
+   "text": "Tap Convert to Word. It all happens on your iPhone.",
+   "spoken": "Tap Convert to Word. It all happens on your iPhone."
+  },
+  {
+   "start": 14.58,
+   "end": 17.516,
+   "text": "Review the tables it found. Tap one to correct it.",
+   "spoken": "Review the tables it found. Tap one to correct it."
+  },
+  {
+   "start": 18.75,
+   "end": 20.052,
+   "text": "Create the document.",
+   "spoken": "Create the document."
+  },
+  {
+   "start": 20.83,
+   "end": 22.739,
+   "text": "Tap Open File to see the result.",
+   "spoken": "Tap Open File to see the result."
+  },
+  {
+   "start": 24.38,
+   "end": 26.846,
+   "text": "Compare the text and tables with your original.",
+   "spoken": "Compare the text and tables with your original."
+  },
+  {
+   "start": 29.56,
+   "end": 32.962,
+   "text": "When you're ready, tap Share to send it, or save it in another app.",
+   "spoken": "When you're ready, tap Share to send it, or save it in another app."
+  },
+  {
+   "start": 36.38,
+   "end": 38.278,
+   "text": "Thank you for using ScannerXI.",
+   "spoken": "Thank you for using Scanner Eleven."
+  }
+ ],
+ "scannerxi-files": [
+  {
+   "start": 0.18,
+   "end": 1.977,
+   "text": "On the Home Screen, tap Files.",
+   "spoken": "On the Home Screen, tap Files."
+  },
+  {
+   "start": 2.66,
+   "end": 3.995,
+   "text": "Tap the button at the top,",
+   "spoken": "Tap the button at the top,"
+  },
+  {
+   "start": 6.2,
+   "end": 8.111,
+   "text": "to show a list or sort your files.",
+   "spoken": "to show a list or sort your files."
+  },
+  {
+   "start": 8.66,
+   "end": 11.035,
+   "text": "To search, type part of a document's name.",
+   "spoken": "To search, type part of a document's name."
+  },
+  {
+   "start": 12.3,
+   "end": 14.838,
+   "text": "Tap a document's name to open and read it.",
+   "spoken": "Tap a document's name to open and read it."
+  },
+  {
+   "start": 17.43,
+   "end": 19.995,
+   "text": "For more actions, tap the top right button.",
+   "spoken": "For more actions, tap the top right button."
+  },
+  {
+   "start": 21.56,
+   "end": 23.045,
+   "text": "Close the menu when you're done.",
+   "spoken": "Close the menu when you're done."
+  },
+  {
+   "start": 25.2,
+   "end": 27.123,
+   "text": "Then tap Share to send the document.",
+   "spoken": "Then tap Share to send the document."
+  },
+  {
+   "start": 30.98,
+   "end": 32.878,
+   "text": "Thank you for using ScannerXI.",
+   "spoken": "Thank you for using Scanner Eleven."
+  }
+ ],
+ "settings": [
+  {
+   "start": 0.18,
+   "end": 1.999,
+   "text": "On the Home Screen, tap Settings.",
+   "spoken": "On the Home Screen, tap Settings."
+  },
+  {
+   "start": 2.66,
+   "end": 4.591,
+   "text": "Choose where new documents are saved.",
+   "spoken": "Choose where new documents are saved."
+  },
+  {
+   "start": 5.88,
+   "end": 8.293,
+   "text": "In Scan Settings, choose how your scans look.",
+   "spoken": "In Scan Settings, choose how your scans look."
+  },
+  {
+   "start": 10.2,
+   "end": 13.431,
+   "text": "In File Settings, set the usual format and compression.",
+   "spoken": "In File Settings, set the usual format and compression."
+  },
+  {
+   "start": 16.5,
+   "end": 20.573,
+   "text": "App Lock protects ScannerXI with Face ID or a PIN.",
+   "spoken": "App Lock protects Scanner Eleven with Face ID or a PIN."
+  },
+  {
+   "start": 22.36,
+   "end": 23.36,
+   "text": "Under Appearance,",
+   "spoken": "Under Appearance,"
+  },
+  {
+   "start": 25.2,
+   "end": 26.869,
+   "text": "tap Dark for a darker screen.",
+   "spoken": "tap Dark for a darker screen."
+  },
+  {
+   "start": 29.9,
+   "end": 32.123,
+   "text": "Or tap System to match your iPhone.",
+   "spoken": "Or tap System to match your iPhone."
+  },
+  {
+   "start": 35.05,
+   "end": 36.948,
+   "text": "Thank you for using ScannerXI.",
+   "spoken": "Thank you for using Scanner Eleven."
+  }
+ ],
+ "sign-pdf": [
+  {
+   "start": 0.18,
+   "end": 1.913,
+   "text": "On the Home Screen, tap Tools.",
+   "spoken": "On the Home Screen, tap Tools."
+  },
+  {
+   "start": 2.7,
+   "end": 4.219,
+   "text": "Then choose Sign PDF.",
+   "spoken": "Then choose Sign PDF."
+  },
+  {
+   "start": 5.36,
+   "end": 8.469,
+   "text": "Tap ScannerXI Files, then choose a document.",
+   "spoken": "Tap Scanner Eleven Files, then choose a document."
+  },
+  {
+   "start": 9.46,
+   "end": 11.216,
+   "text": "Tap Signature to add yours.",
+   "spoken": "Tap Signature to add yours."
+  },
+  {
+   "start": 11.93,
+   "end": 13.506,
+   "text": "Tap Type, and enter your name.",
+   "spoken": "Tap Type, and enter your name."
+  },
+  {
+   "start": 15.86,
+   "end": 18.168,
+   "text": "Choose a style, then tap Use Signature.",
+   "spoken": "Choose a style, then tap Use Signature."
+  },
+  {
+   "start": 19.56,
+   "end": 21.182,
+   "text": "Drag the signature to the line.",
+   "spoken": "Drag the signature to the line."
+  },
+  {
+   "start": 22.86,
+   "end": 24.519,
+   "text": "Tap Save Signed PDF.",
+   "spoken": "Tap Save Signed PDF."
+  },
+  {
+   "start": 25.3,
+   "end": 26.388,
+   "text": "Then tap Open.",
+   "spoken": "Then tap Open."
+  },
+  {
+   "start": 27.38,
+   "end": 30.681,
+   "text": "A signed copy is saved. Your original is unchanged.",
+   "spoken": "A signed copy is saved. Your original is unchanged."
+  },
+  {
+   "start": 31.75,
+   "end": 33.648,
+   "text": "Thank you for using ScannerXI.",
+   "spoken": "Thank you for using Scanner Eleven."
+  }
+ ],
+ "siri-shortcuts": [
+  {
+   "start": 0.18,
+   "end": 2.844,
+   "text": "Open the Shortcuts app, and go to the Library.",
+   "spoken": "Open the Shortcuts app, and go to the Library."
+  },
+  {
+   "start": 4.25,
+   "end": 6.201,
+   "text": "Under Apps, tap ScannerXI.",
+   "spoken": "Under Apps, tap Scanner Eleven."
+  },
+  {
+   "start": 7.76,
+   "end": 9.021,
+   "text": "Here are its shortcuts.",
+   "spoken": "Here are its shortcuts."
+  },
+  {
+   "start": 10.6,
+   "end": 13.03,
+   "text": "To see your documents, tap Open Files.",
+   "spoken": "To see your documents, tap Open Files."
+  },
+  {
+   "start": 14.08,
+   "end": 16.124,
+   "text": "ScannerXI opens your files.",
+   "spoken": "Scanner Eleven opens your files."
+  },
+  {
+   "start": 16.58,
+   "end": 19.042,
+   "text": "Go back to Shortcuts, and tap Math Scan.",
+   "spoken": "Go back to Shortcuts, and tap Math Scan."
+  },
+  {
+   "start": 20.38,
+   "end": 21.596,
+   "text": "Math Scan opens.",
+   "spoken": "Math Scan opens."
+  },
+  {
+   "start": 22.65,
+   "end": 24.038,
+   "text": "You can also ask Siri.",
+   "spoken": "You can also ask Siri."
+  },
+  {
+   "start": 24.9,
+   "end": 27.468,
+   "text": "Just say: Open files in ScannerXI.",
+   "spoken": "Just say: Open files in Scanner Eleven."
+  },
+  {
+   "start": 30.68,
+   "end": 32.578,
+   "text": "Thank you for using ScannerXI.",
+   "spoken": "Thank you for using Scanner Eleven."
+  }
+ ],
+ "split-pdf": [
+  {
+   "start": 0.18,
+   "end": 1.913,
+   "text": "On the Home Screen, tap Tools.",
+   "spoken": "On the Home Screen, tap Tools."
+  },
+  {
+   "start": 2.66,
+   "end": 5.368,
+   "text": "Under Edit PDF, tap Split PDF.",
+   "spoken": "Under Edit PDF, tap Split PDF."
+  },
+  {
+   "start": 5.8,
+   "end": 7.456,
+   "text": "Choose the document to split.",
+   "spoken": "Choose the document to split."
+  },
+  {
+   "start": 9.1,
+   "end": 10.534,
+   "text": "Type the page ranges.",
+   "spoken": "Type the page ranges."
+  },
+  {
+   "start": 12.43,
+   "end": 16.135,
+   "text": "Tap Split PDF. Each range becomes a new PDF.",
+   "spoken": "Tap Split PDF. Each range becomes a new PDF."
+  },
+  {
+   "start": 17.3,
+   "end": 19.299,
+   "text": "Tap Open File to see the first one.",
+   "spoken": "Tap Open File to see the first one."
+  },
+  {
+   "start": 20.48,
+   "end": 22.128,
+   "text": "It holds pages one and two.",
+   "spoken": "It holds pages one and two."
+  },
+  {
+   "start": 24.25,
+   "end": 26.981,
+   "text": "Tap Share to send it, or save it in another app.",
+   "spoken": "Tap Share to send it, or save it in another app."
+  },
+  {
+   "start": 30.02,
+   "end": 31.918,
+   "text": "Thank you for using ScannerXI.",
+   "spoken": "Thank you for using Scanner Eleven."
+  }
+ ],
+ "text-ocr": [
+  {
+   "start": 0.18,
+   "end": 2.227,
+   "text": "On the Home Screen, tap a document.",
+   "spoken": "On the Home Screen, tap a document."
+  },
+  {
+   "start": 2.66,
+   "end": 5.723,
+   "text": "Tap OCR. The text is read on your iPhone.",
+   "spoken": "Tap OCR. The text is read on your iPhone."
+  },
+  {
+   "start": 7.38,
+   "end": 9.255,
+   "text": "Now you can read the text it found.",
+   "spoken": "Now you can read the text it found."
+  },
+  {
+   "start": 10.41,
+   "end": 12.078,
+   "text": "Tap Original to see the page,",
+   "spoken": "Tap Original to see the page,"
+  },
+  {
+   "start": 13.0,
+   "end": 14.503,
+   "text": "then tap Text to go back.",
+   "spoken": "then tap Text to go back."
+  },
+  {
+   "start": 15.5,
+   "end": 18.039,
+   "text": "Tap Copy All to use the text in another app.",
+   "spoken": "Tap Copy All to use the text in another app."
+  },
+  {
+   "start": 18.83,
+   "end": 20.147,
+   "text": "You can save the text,",
+   "spoken": "You can save the text,"
+  },
+  {
+   "start": 21.0,
+   "end": 22.825,
+   "text": "or make a PDF you can search.",
+   "spoken": "or make a PDF you can search."
+  },
+  {
+   "start": 23.9,
+   "end": 25.727,
+   "text": "Check the words against the original.",
+   "spoken": "Check the words against the original."
+  },
+  {
+   "start": 28.22,
+   "end": 30.118,
+   "text": "Thank you for using ScannerXI.",
+   "spoken": "Thank you for using Scanner Eleven."
+  }
+ ]
 }

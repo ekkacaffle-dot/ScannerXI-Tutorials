@@ -62,17 +62,16 @@
     }
     const v = video = el('video', { poster: `videos/${t.id}.jpg`, preload: 'metadata', playsInline: true, muted: false, 'aria-label': `${t.title} tutorial` });
     const cover = el('img', { className: 'poster', src: `videos/${t.id}.jpg`, alt: '', decoding: 'async', draggable: false });
-    const mediaVersion = '?v=20270101-silent';
+    const mediaVersion = '?v=20270101-voice';
     const track = el('track', { kind: 'captions', src: `videos/${t.id}.vtt${mediaVersion}`, srclang: 'en', label: 'English' });
     v.append(track);
     v.src = `videos/${t.id}.mp4${mediaVersion}`;
     const big = el('button', { type: 'button', className: 'big' }), play = el('button', { type: 'button' }), again = el('button', { type: 'button', innerHTML: I.again, 'aria-label': 'Replay from the beginning', title: 'Replay' }), full = el('button', { type: 'button', innerHTML: I.full, 'aria-label': 'Full screen', title: 'Full screen' });
     const bar = el('input', { type: 'range', min: 0, max: t.duration, step: 0.1, value: 0, 'aria-label': 'Position in the video' }), time = el('time');
-    const sound = el('button', { type: 'button', className: 'option', 'aria-label': 'Mute sound', 'aria-pressed': 'false', textContent: 'Sound on', hidden: t.hasAudio !== true });
     const status = el('p', { className: 'media-status', role: 'status', hidden: true });
     const retry = el('button', { type: 'button', className: 'option retry', textContent: 'Retry video', hidden: true });
     const primary = el('div', { className: 'controls', role: 'group', 'aria-label': 'Video controls' }, play, again, bar, time, full);
-    const options = el('div', { className: 'options', role: 'group', 'aria-label': 'Playback options', hidden: sound.hidden && retry.hidden }, sound, retry);
+    const options = el('div', { className: 'options', role: 'group', 'aria-label': 'Playback options', hidden: true }, retry);
     const shell = el('div', { className: 'shell' }, el('div', { className: 'phone' }, v, cover, big), primary, options, status);
     stage.append(shell);
     const title = el('strong'), description = el('p'), now = el('div', { className: 'now', 'aria-live': 'polite' }, title, description);
@@ -84,19 +83,11 @@
     words.append(now, el('h3', {className:'chapter-heading', textContent:'Steps'}), el('ol', { className: 'steps', 'aria-label': 'Steps' }, ...steps.map((b) => el('li', {}, b))));
     let shown = -2, timer = 0, pendingSeek = null, nativeFullscreen = false, disposed = false;
     const duration = () => Number.isFinite(v.duration) && v.duration > 0 ? v.duration : t.duration;
-    // Exceptional controls only: never reserve a second row for silent videos.
-    const syncOptions = () => { options.hidden = sound.hidden && retry.hidden; };
+    // Exceptional controls only: never reserve a second row during ordinary playback.
+    const syncOptions = () => { options.hidden = retry.hidden; };
     const setStatus = (message, canRetry = false) => { status.textContent = message; status.hidden = !message; retry.hidden = !canRetry; syncOptions(); };
     const applyCaptions = () => {
       if (track.track) track.track.mode = nativeFullscreen ? 'showing' : 'hidden';
-    };
-    const updateSound = () => {
-      const hasAudio = t.hasAudio === true || (v.audioTracks && v.audioTracks.length > 0) || v.mozHasAudio === true || v.webkitAudioDecodedByteCount > 0;
-      sound.hidden = !hasAudio;
-      sound.textContent = v.muted ? 'Sound off' : 'Sound on';
-      sound.setAttribute('aria-label', v.muted ? 'Unmute sound' : 'Mute sound');
-      sound.setAttribute('aria-pressed', String(v.muted));
-      syncOptions();
     };
     const go = () => {
       if (v.ended) seek(0);
@@ -141,14 +132,13 @@
       cancelAnimationFrame(timer); if (on) tick(); else show();
     };
     for (const event of ['play', 'pause', 'ended']) v.addEventListener(event, state);
-    v.addEventListener('playing', () => { cover.hidden = true; setStatus(''); updateSound(); });
+    v.addEventListener('playing', () => { cover.hidden = true; setStatus(''); });
     v.addEventListener('timeupdate', show);
     v.addEventListener('seeked', show);
     v.addEventListener('loadedmetadata', () => {
       if (pendingSeek !== null) { const target = pendingSeek; pendingSeek = null; seek(target); }
-      applyCaptions(); updateSound(); show();
+      applyCaptions(); show();
     });
-    v.addEventListener('volumechange', updateSound);
     v.addEventListener('waiting', () => { if (!v.paused) setStatus('Loading video…'); });
     v.addEventListener('error', () => {
       if (!disposed && video === v) { setStatus('The video could not be loaded. Check your connection and retry.', true); state(); }
@@ -157,7 +147,6 @@
     v.onclick = big.onclick = play.onclick = toggle;
     again.onclick = () => { seek(0); go(); };
     bar.oninput = () => seek(+bar.value);
-    sound.onclick = () => { v.muted = !v.muted; updateSound(); };
     retry.onclick = () => { const resume = v.currentTime; v.load(); pendingSeek = resume; go(); };
     full.onclick = async () => {
       try {

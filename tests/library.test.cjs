@@ -51,7 +51,7 @@ test('23 links, correct direct route and chapter instructions',()=>{
   assert.equal(get('nav').querySelectorAll('[aria-current]').length,1);
   assert.equal(get('stage').querySelectorAll('img')[0].src,'videos/math-scan.jpg');
 });
-test('playback, poster, replay, native full-screen captions and audio detection',()=>{
+test('playback, poster, replay, native full-screen captions, and sound without extra controls',()=>{
   const {get,find}=mount();
   const v=get('stage').querySelectorAll('video')[0];
   const poster=get('stage').querySelectorAll('img')[0];
@@ -71,13 +71,9 @@ test('playback, poster, replay, native full-screen captions and audio detection'
   v.fire('webkitendfullscreen');assert.equal(track.mode,'hidden');
   const options=find('stage','div','Playback options');
   assert.equal(options.hidden,true);
-  const sound=find('stage','button','Mute sound');
-  assert.equal(sound.hidden,true);
-  v.audioTracks=[{}];v.fire('loadedmetadata');
-  assert.equal(sound.hidden,false);
-  assert.equal(options.hidden,false);
-  sound.onclick();assert.equal(v.muted,true);
-  sound.onclick();assert.equal(v.muted,false);
+  v.audioTracks=[{}];v.fire('loadedmetadata');v.fire('playing');
+  assert.equal(options.hidden,true,'sound adds no second row of controls');
+  assert.equal(v.muted,false);
   const step=get('words').querySelectorAll('button')[2];step.onclick();
   assert.equal(v.currentTime,5.67);
   find('stage','button','Replay from the beginning').onclick();
@@ -124,32 +120,44 @@ test('seek before metadata is retained, actual metadata used, errors allow retry
   assert.equal(find('stage','div','Playback options').hidden,true);
 });
 
-test('all 20 completed tutorials are marked silent',()=>{
+test('all 20 completed tutorials are narrated, in the same minimal player',()=>{
   const {context}=mount();
   const items=context.window.TUTORIALS.flatMap(g=>g.items);
-  assert.equal(items.filter(t=>t.hasAudio===true).length,0);
-  assert.equal(items.filter(t=>t.duration&&!t.hasAudio).length,20);
+  assert.equal(items.filter(t=>t.hasAudio===true).length,20);
+  assert.equal(items.filter(t=>t.duration&&!t.hasAudio).length,0);
   assert.equal(items.filter(t=>!t.duration).length,3);
   for (const item of items.filter(t=>t.duration)) {
-    const silent=mount('#'+item.id);
-    const control=silent.find('stage','button','Mute sound');
-    assert.equal(control.hidden,true,item.id);
-    assert.equal(silent.find('stage','div','Playback options').hidden,true,item.id);
-    assert.equal(silent.find('stage','select','Playback speed'),undefined,item.id);
-    assert.equal(silent.find('stage','button','Captions'),undefined,item.id);
-    assert.ok(silent.find('stage','button','Play'),item.id);
-    assert.ok(silent.find('stage','button','Replay from the beginning'),item.id);
-    assert.ok(silent.find('stage','input','Position in the video'),item.id);
-    assert.ok(silent.find('stage','button','Full screen'),item.id);
+    const page=mount('#'+item.id);
+    assert.equal(page.get('stage').querySelectorAll('video')[0].muted,false,item.id);
+    assert.equal(page.find('stage','div','Playback options').hidden,true,item.id);
+    assert.equal(page.find('stage','select','Playback speed'),undefined,item.id);
+    assert.equal(page.find('stage','button','Captions'),undefined,item.id);
+    assert.ok(page.find('stage','button','Play'),item.id);
+    assert.ok(page.find('stage','button','Replay from the beginning'),item.id);
+    assert.ok(page.find('stage','input','Position in the video'),item.id);
+    assert.ok(page.find('stage','button','Full screen'),item.id);
   }
 });
 
-test('silent media and captions use release-specific URLs',()=>{
+test('narrated media and captions use release-specific URLs',()=>{
   const {get}=mount('#pdf-to-word');
   const v=get('stage').querySelectorAll('video')[0];
-  assert.equal(v.src,'videos/pdf-to-word.mp4?v=20270101-silent');
-  assert.equal(v.querySelectorAll('track')[0].src,'videos/pdf-to-word.vtt?v=20270101-silent');
-  const silent=mount('#split-pdf').get('stage').querySelectorAll('video')[0];
-  assert.equal(silent.src,'videos/split-pdf.mp4?v=20270101-silent');
+  assert.equal(v.src,'videos/pdf-to-word.mp4?v=20270101-voice');
+  assert.equal(v.querySelectorAll('track')[0].src,'videos/pdf-to-word.vtt?v=20270101-voice');
+  const split=mount('#split-pdf').get('stage').querySelectorAll('video')[0];
+  assert.equal(split.src,'videos/split-pdf.mp4?v=20270101-voice');
 });
 
+
+test('captions hold the spoken words, in order, without overlap, and keep the written name',()=>{
+  const {context}=mount();
+  const seconds=s=>s.split(':').reduce((a,x)=>a*60+ +x,0);
+  for (const item of context.window.TUTORIALS.flatMap(g=>g.items).filter(t=>t.duration)) {
+    const vtt=read(`videos/${item.id}.vtt`);
+    const cues=[...vtt.matchAll(/([\d:.]+) --> ([\d:.]+)\n(.+)/g)].map(m=>[seconds(m[1]),seconds(m[2]),m[3]]);
+    cues.forEach((c,i)=>assert.ok(c[0]<c[1]&&(!i||c[0]>=cues[i-1][1])&&c[1]<item.duration,item.id+' '+c[2]));
+    for (const s of item.steps) assert.ok(cues.some(c=>c[0]>=s.start&&c[0]<s.end),`${item.id}: ${s.title}`);
+    assert.equal(cues.at(-1)[2],'Thank you for using ScannerXI.');
+    assert.ok(!/eleven/i.test(vtt),item.id);
+  }
+});

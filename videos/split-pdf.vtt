@@ -1,28 +1,37 @@
 WEBVTT
 
-00:00.000 --> 00:02.480
-Open Tools. Start on the Home Screen and tap Tools.
+1
+00:00:00.180 --> 00:00:01.913
+On the Home Screen, tap Tools.
 
-00:02.480 --> 00:05.620
-Choose Split PDF. Under Edit PDF, tap Split PDF.
+2
+00:00:02.660 --> 00:00:05.368
+Under Edit PDF, tap Split PDF.
 
-00:05.620 --> 00:08.920
-Select your PDF. Choose the document you want to split.
+3
+00:00:05.800 --> 00:00:07.456
+Choose the document to split.
 
-00:08.920 --> 00:12.250
-Enter the pages. Type page ranges, separated by a semicolon.
+4
+00:00:09.100 --> 00:00:10.534
+Type the page ranges.
 
-00:12.250 --> 00:17.120
-Split. Tap Split PDF. Each range becomes a new PDF.
+5
+00:00:12.430 --> 00:00:16.135
+Tap Split PDF. Each range becomes a new PDF.
 
-00:17.120 --> 00:20.300
-Open the result. Tap Open File to see the first new PDF.
+6
+00:00:17.300 --> 00:00:19.299
+Tap Open File to see the first one.
 
-00:20.300 --> 00:24.070
-Check the document. The new PDF holds pages 1 and 2. The original is unchanged.
+7
+00:00:20.480 --> 00:00:22.128
+It holds pages one and two.
 
-00:24.070 --> 00:29.170
-Share it. Tap Share to send the document or save it in another app.
+8
+00:00:24.250 --> 00:00:26.981
+Tap Share to send it, or save it in another app.
 
-00:29.767 --> 00:32.567
-Thank you for using ScannerXI
+9
+00:00:30.020 --> 00:00:31.918
+Thank you for using ScannerXI.

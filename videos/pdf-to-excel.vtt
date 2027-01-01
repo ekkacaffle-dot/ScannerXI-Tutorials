@@ -1,28 +1,45 @@
 WEBVTT
 
-00:00:00.100 --> 00:00:02.420
-Open Tools.
+1
+00:00:00.180 --> 00:00:01.913
+On the Home Screen, tap Tools.
 
-00:00:02.620 --> 00:00:05.550
-Choose PDF to Excel.
+2
+00:00:02.700 --> 00:00:05.148
+Under Convert, tap PDF to Excel.
 
-00:00:05.750 --> 00:00:11.900
-Select your PDF from ScannerXI Files.
+3
+00:00:05.830 --> 00:00:07.519
+Tap ScannerXI Files,
 
-00:00:12.100 --> 00:00:15.700
-Check the detected rows, columns, and values.
+4
+00:00:08.500 --> 00:00:09.896
+then choose a document.
 
-00:00:15.900 --> 00:00:17.580
+5
+00:00:12.180 --> 00:00:14.135
+Check the rows and columns it found.
+
+6
+00:00:15.980 --> 00:00:17.273
 Tap Export Excel.
 
-00:00:17.780 --> 00:00:21.230
-Tap Open File to view the spreadsheet.
+7
+00:00:17.860 --> 00:00:20.154
+Then tap Open File to see the spreadsheet.
 
-00:00:21.430 --> 00:00:29.820
-Compare the editable cells with the original. Make any corrections you need.
+8
+00:00:21.510 --> 00:00:24.058
+Each value has its own cell, ready to edit.
 
-00:00:30.020 --> 00:00:36.370
-Tap Share to send or save the Excel file.
+9
+00:00:25.600 --> 00:00:27.517
+Compare the values with your original.
 
-00:00:37.120 --> 00:00:40.070
+10
+00:00:30.100 --> 00:00:33.502
+When you're ready, tap Share to send it, or save it in another app.
+
+11
+00:00:37.320 --> 00:00:39.218
 Thank you for using ScannerXI.
