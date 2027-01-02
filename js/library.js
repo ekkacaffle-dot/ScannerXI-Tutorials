@@ -63,9 +63,10 @@
       if (t.guide) n.append(el('a', { href: t.guide, textContent: 'Open the widget guide' }));
       stage.append(n); return;
     }
-    const v = video = el('video', { poster: `videos/${t.id}.jpg`, preload: 'metadata', playsInline: true, muted: false, 'aria-label': `${t.title} tutorial` });
-    const cover = el('img', { className: 'poster', src: `videos/${t.id}.jpg`, alt: '', decoding: 'async', draggable: false });
-    const mediaVersion = '?v=20270101-voice';
+    const posterUrl = `videos/${t.id}.jpg${t.mediaVersion || ''}`;
+    const v = video = el('video', { poster: posterUrl, preload: 'metadata', playsInline: true, muted: false, 'aria-label': `${t.title} tutorial` });
+    const cover = el('img', { className: 'poster', src: posterUrl, alt: '', decoding: 'async', draggable: false });
+    const mediaVersion = t.mediaVersion || '?v=20270101-voice';
     const track = el('track', { kind: 'captions', src: `videos/${t.id}.vtt${mediaVersion}`, srclang: 'en', label: 'English' });
     v.append(track);
     v.src = `videos/${t.id}.mp4${mediaVersion}`;
@@ -76,7 +77,6 @@
     const primary = el('div', { className: 'controls', role: 'group', 'aria-label': 'Video controls' }, play, again, bar, time, full);
     const options = el('div', { className: 'options', role: 'group', 'aria-label': 'Playback options', hidden: true }, retry);
     const shell = el('div', { className: 'shell' }, el('div', { className: 'phone' }, v, cover, big), primary, options, status);
-    if (t.presentation === 'master') shell.className += ' master-video';
     stage.append(shell);
     const title = el('strong'), description = el('p'), now = el('div', { className: 'now', 'aria-live': 'polite' }, title, description);
     const steps = t.steps.map((s) => {

@@ -51,6 +51,6 @@ window.TUTORIALS.find(g => g.id === "getting-started").items.push({
   }
  ],
  "isNew": true,
- "presentation": "master",
+ "mediaVersion": "?v=24-polish-1",
  "tutorialNumber": 24
 });

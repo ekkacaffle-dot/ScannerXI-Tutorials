@@ -1,0 +1,2314 @@
+{
+  "geometry_and_complete_playback": {
+    "bad": 0,
+    "results": [
+      {
+        "name": "iphone-se",
+        "theme": "light",
+        "full": false,
+        "ok": true,
+        "reference": {
+          "phone": {
+            "width": "215px",
+            "height": "466px",
+            "aspectRatio": "1290 / 2796",
+            "borderTopWidth": "1px",
+            "borderRadius": "31.175px",
+            "paddingTop": "3.87px",
+            "paddingBottom": "3.87px",
+            "objectFit": "fill",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          },
+          "video": {
+            "width": "215px",
+            "height": "466px",
+            "aspectRatio": "auto",
+            "borderTopWidth": "0px",
+            "borderRadius": "26.875px",
+            "paddingTop": "0px",
+            "paddingBottom": "0px",
+            "objectFit": "contain",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          },
+          "phoneWidth": 224.71875,
+          "phoneHeight": 475.71875,
+          "phoneCenter": 187.5,
+          "headingGap": 12,
+          "controlsGap": 14,
+          "controlsWidth": 343,
+          "controlsHeight": 54,
+          "buttons": [
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 7,
+              "y": 5
+            },
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 55,
+              "y": 5
+            },
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 292,
+              "y": 5
+            }
+          ],
+          "w": 1080,
+          "h": 2340,
+          "duration": 31.566667,
+          "fullscreen": false,
+          "extraFrame": false,
+          "badge": "New",
+          "overflow": false
+        },
+        "tutorial24": {
+          "phone": {
+            "width": "215px",
+            "height": "466px",
+            "aspectRatio": "1290 / 2796",
+            "borderTopWidth": "1px",
+            "borderRadius": "31.175px",
+            "paddingTop": "3.87px",
+            "paddingBottom": "3.87px",
+            "objectFit": "fill",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          },
+          "video": {
+            "width": "215px",
+            "height": "466px",
+            "aspectRatio": "auto",
+            "borderTopWidth": "0px",
+            "borderRadius": "26.875px",
+            "paddingTop": "0px",
+            "paddingBottom": "0px",
+            "objectFit": "contain",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          },
+          "phoneWidth": 224.71875,
+          "phoneHeight": 475.71875,
+          "phoneCenter": 187.5,
+          "headingGap": 12,
+          "controlsGap": 14,
+          "controlsWidth": 343,
+          "controlsHeight": 54,
+          "buttons": [
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 7,
+              "y": 5
+            },
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 55,
+              "y": 5
+            },
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 292,
+              "y": 5
+            }
+          ],
+          "w": 1080,
+          "h": 2340,
+          "duration": 90,
+          "fullscreen": false,
+          "extraFrame": false,
+          "badge": "New",
+          "overflow": false
+        }
+      },
+      {
+        "name": "iphone-se",
+        "theme": "dark",
+        "full": false,
+        "ok": true,
+        "reference": {
+          "phone": {
+            "width": "215px",
+            "height": "466px",
+            "aspectRatio": "1290 / 2796",
+            "borderTopWidth": "1px",
+            "borderRadius": "31.175px",
+            "paddingTop": "3.87px",
+            "paddingBottom": "3.87px",
+            "objectFit": "fill",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          },
+          "video": {
+            "width": "215px",
+            "height": "466px",
+            "aspectRatio": "auto",
+            "borderTopWidth": "0px",
+            "borderRadius": "26.875px",
+            "paddingTop": "0px",
+            "paddingBottom": "0px",
+            "objectFit": "contain",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          },
+          "phoneWidth": 224.71875,
+          "phoneHeight": 475.71875,
+          "phoneCenter": 187.5,
+          "headingGap": 12,
+          "controlsGap": 14,
+          "controlsWidth": 343,
+          "controlsHeight": 54,
+          "buttons": [
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 7,
+              "y": 5
+            },
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 55,
+              "y": 5
+            },
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 292,
+              "y": 5
+            }
+          ],
+          "w": 1080,
+          "h": 2340,
+          "duration": 31.566667,
+          "fullscreen": false,
+          "extraFrame": false,
+          "badge": "New",
+          "overflow": false
+        },
+        "tutorial24": {
+          "phone": {
+            "width": "215px",
+            "height": "466px",
+            "aspectRatio": "1290 / 2796",
+            "borderTopWidth": "1px",
+            "borderRadius": "31.175px",
+            "paddingTop": "3.87px",
+            "paddingBottom": "3.87px",
+            "objectFit": "fill",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          },
+          "video": {
+            "width": "215px",
+            "height": "466px",
+            "aspectRatio": "auto",
+            "borderTopWidth": "0px",
+            "borderRadius": "26.875px",
+            "paddingTop": "0px",
+            "paddingBottom": "0px",
+            "objectFit": "contain",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          },
+          "phoneWidth": 224.71875,
+          "phoneHeight": 475.71875,
+          "phoneCenter": 187.5,
+          "headingGap": 12,
+          "controlsGap": 14,
+          "controlsWidth": 343,
+          "controlsHeight": 54,
+          "buttons": [
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 7,
+              "y": 5
+            },
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 55,
+              "y": 5
+            },
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 292,
+              "y": 5
+            }
+          ],
+          "w": 1080,
+          "h": 2340,
+          "duration": 90,
+          "fullscreen": false,
+          "extraFrame": false,
+          "badge": "New",
+          "overflow": false
+        }
+      },
+      {
+        "name": "iphone",
+        "theme": "light",
+        "full": false,
+        "ok": true,
+        "reference": {
+          "phone": {
+            "width": "237.203px",
+            "height": "514.109px",
+            "aspectRatio": "1290 / 2796",
+            "borderTopWidth": "1px",
+            "borderRadius": "34.3956px",
+            "paddingTop": "4.2698px",
+            "paddingBottom": "4.2698px",
+            "objectFit": "fill",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          },
+          "video": {
+            "width": "237.203px",
+            "height": "514.109px",
+            "aspectRatio": "auto",
+            "borderTopWidth": "0px",
+            "borderRadius": "29.6514px",
+            "paddingTop": "0px",
+            "paddingBottom": "0px",
+            "objectFit": "contain",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          },
+          "phoneWidth": 247.734375,
+          "phoneHeight": 524.640625,
+          "phoneCenter": 194.9921875,
+          "headingGap": 12,
+          "controlsGap": 14,
+          "controlsWidth": 358,
+          "controlsHeight": 54,
+          "buttons": [
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 7,
+              "y": 5
+            },
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 55,
+              "y": 5
+            },
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 307,
+              "y": 5
+            }
+          ],
+          "w": 1080,
+          "h": 2340,
+          "duration": 31.566667,
+          "fullscreen": false,
+          "extraFrame": false,
+          "badge": "New",
+          "overflow": false
+        },
+        "tutorial24": {
+          "phone": {
+            "width": "237.203px",
+            "height": "514.109px",
+            "aspectRatio": "1290 / 2796",
+            "borderTopWidth": "1px",
+            "borderRadius": "34.3956px",
+            "paddingTop": "4.2698px",
+            "paddingBottom": "4.2698px",
+            "objectFit": "fill",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          },
+          "video": {
+            "width": "237.203px",
+            "height": "514.109px",
+            "aspectRatio": "auto",
+            "borderTopWidth": "0px",
+            "borderRadius": "29.6514px",
+            "paddingTop": "0px",
+            "paddingBottom": "0px",
+            "objectFit": "contain",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          },
+          "phoneWidth": 247.734375,
+          "phoneHeight": 524.640625,
+          "phoneCenter": 194.9921875,
+          "headingGap": 12,
+          "controlsGap": 14,
+          "controlsWidth": 358,
+          "controlsHeight": 54,
+          "buttons": [
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 7,
+              "y": 5
+            },
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 55,
+              "y": 5
+            },
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 307,
+              "y": 5
+            }
+          ],
+          "w": 1080,
+          "h": 2340,
+          "duration": 90,
+          "fullscreen": false,
+          "extraFrame": false,
+          "badge": "New",
+          "overflow": false
+        }
+      },
+      {
+        "name": "iphone",
+        "theme": "light",
+        "full": true,
+        "ok": true,
+        "reference": {
+          "phone": {
+            "width": "320.266px",
+            "height": "694.156px",
+            "aspectRatio": "1290 / 2796",
+            "borderTopWidth": "1px",
+            "borderRadius": "46.4407px",
+            "paddingTop": "5.76506px",
+            "paddingBottom": "5.76506px",
+            "objectFit": "fill",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          },
+          "video": {
+            "width": "320.266px",
+            "height": "694.156px",
+            "aspectRatio": "auto",
+            "borderTopWidth": "0px",
+            "borderRadius": "40.0351px",
+            "paddingTop": "0px",
+            "paddingBottom": "0px",
+            "objectFit": "contain",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          },
+          "phoneWidth": 333.765625,
+          "phoneHeight": 707.65625,
+          "phoneCenter": 194.9921875,
+          "headingGap": null,
+          "controlsGap": 14,
+          "controlsWidth": 390,
+          "controlsHeight": 54,
+          "buttons": [
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 7,
+              "y": 5
+            },
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 55,
+              "y": 5
+            },
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 339,
+              "y": 5
+            }
+          ],
+          "w": 1080,
+          "h": 2340,
+          "duration": 31.566667,
+          "fullscreen": true,
+          "extraFrame": false,
+          "badge": "New",
+          "overflow": false
+        },
+        "tutorial24": {
+          "phone": {
+            "width": "320.266px",
+            "height": "694.156px",
+            "aspectRatio": "1290 / 2796",
+            "borderTopWidth": "1px",
+            "borderRadius": "46.4407px",
+            "paddingTop": "5.76506px",
+            "paddingBottom": "5.76506px",
+            "objectFit": "fill",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          },
+          "video": {
+            "width": "320.266px",
+            "height": "694.156px",
+            "aspectRatio": "auto",
+            "borderTopWidth": "0px",
+            "borderRadius": "40.0351px",
+            "paddingTop": "0px",
+            "paddingBottom": "0px",
+            "objectFit": "contain",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          },
+          "phoneWidth": 333.765625,
+          "phoneHeight": 707.65625,
+          "phoneCenter": 194.9921875,
+          "headingGap": null,
+          "controlsGap": 14,
+          "controlsWidth": 390,
+          "controlsHeight": 54,
+          "buttons": [
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 7,
+              "y": 5
+            },
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 55,
+              "y": 5
+            },
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 339,
+              "y": 5
+            }
+          ],
+          "w": 1080,
+          "h": 2340,
+          "duration": 90,
+          "fullscreen": true,
+          "extraFrame": false,
+          "badge": "New",
+          "overflow": false
+        }
+      },
+      {
+        "name": "iphone",
+        "theme": "dark",
+        "full": false,
+        "ok": true,
+        "reference": {
+          "phone": {
+            "width": "237.203px",
+            "height": "514.109px",
+            "aspectRatio": "1290 / 2796",
+            "borderTopWidth": "1px",
+            "borderRadius": "34.3956px",
+            "paddingTop": "4.2698px",
+            "paddingBottom": "4.2698px",
+            "objectFit": "fill",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          },
+          "video": {
+            "width": "237.203px",
+            "height": "514.109px",
+            "aspectRatio": "auto",
+            "borderTopWidth": "0px",
+            "borderRadius": "29.6514px",
+            "paddingTop": "0px",
+            "paddingBottom": "0px",
+            "objectFit": "contain",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          },
+          "phoneWidth": 247.734375,
+          "phoneHeight": 524.640625,
+          "phoneCenter": 194.9921875,
+          "headingGap": 12,
+          "controlsGap": 14,
+          "controlsWidth": 358,
+          "controlsHeight": 54,
+          "buttons": [
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 7,
+              "y": 5
+            },
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 55,
+              "y": 5
+            },
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 307,
+              "y": 5
+            }
+          ],
+          "w": 1080,
+          "h": 2340,
+          "duration": 31.566667,
+          "fullscreen": false,
+          "extraFrame": false,
+          "badge": "New",
+          "overflow": false
+        },
+        "tutorial24": {
+          "phone": {
+            "width": "237.203px",
+            "height": "514.109px",
+            "aspectRatio": "1290 / 2796",
+            "borderTopWidth": "1px",
+            "borderRadius": "34.3956px",
+            "paddingTop": "4.2698px",
+            "paddingBottom": "4.2698px",
+            "objectFit": "fill",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          },
+          "video": {
+            "width": "237.203px",
+            "height": "514.109px",
+            "aspectRatio": "auto",
+            "borderTopWidth": "0px",
+            "borderRadius": "29.6514px",
+            "paddingTop": "0px",
+            "paddingBottom": "0px",
+            "objectFit": "contain",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          },
+          "phoneWidth": 247.734375,
+          "phoneHeight": 524.640625,
+          "phoneCenter": 194.9921875,
+          "headingGap": 12,
+          "controlsGap": 14,
+          "controlsWidth": 358,
+          "controlsHeight": 54,
+          "buttons": [
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 7,
+              "y": 5
+            },
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 55,
+              "y": 5
+            },
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 307,
+              "y": 5
+            }
+          ],
+          "w": 1080,
+          "h": 2340,
+          "duration": 90,
+          "fullscreen": false,
+          "extraFrame": false,
+          "badge": "New",
+          "overflow": false
+        }
+      },
+      {
+        "name": "iphone",
+        "theme": "dark",
+        "full": true,
+        "ok": true,
+        "reference": {
+          "phone": {
+            "width": "320.266px",
+            "height": "694.156px",
+            "aspectRatio": "1290 / 2796",
+            "borderTopWidth": "1px",
+            "borderRadius": "46.4407px",
+            "paddingTop": "5.76506px",
+            "paddingBottom": "5.76506px",
+            "objectFit": "fill",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          },
+          "video": {
+            "width": "320.266px",
+            "height": "694.156px",
+            "aspectRatio": "auto",
+            "borderTopWidth": "0px",
+            "borderRadius": "40.0351px",
+            "paddingTop": "0px",
+            "paddingBottom": "0px",
+            "objectFit": "contain",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          },
+          "phoneWidth": 333.765625,
+          "phoneHeight": 707.65625,
+          "phoneCenter": 194.9921875,
+          "headingGap": null,
+          "controlsGap": 14,
+          "controlsWidth": 390,
+          "controlsHeight": 54,
+          "buttons": [
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 7,
+              "y": 5
+            },
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 55,
+              "y": 5
+            },
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 339,
+              "y": 5
+            }
+          ],
+          "w": 1080,
+          "h": 2340,
+          "duration": 31.566667,
+          "fullscreen": true,
+          "extraFrame": false,
+          "badge": "New",
+          "overflow": false
+        },
+        "tutorial24": {
+          "phone": {
+            "width": "320.266px",
+            "height": "694.156px",
+            "aspectRatio": "1290 / 2796",
+            "borderTopWidth": "1px",
+            "borderRadius": "46.4407px",
+            "paddingTop": "5.76506px",
+            "paddingBottom": "5.76506px",
+            "objectFit": "fill",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          },
+          "video": {
+            "width": "320.266px",
+            "height": "694.156px",
+            "aspectRatio": "auto",
+            "borderTopWidth": "0px",
+            "borderRadius": "40.0351px",
+            "paddingTop": "0px",
+            "paddingBottom": "0px",
+            "objectFit": "contain",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          },
+          "phoneWidth": 333.765625,
+          "phoneHeight": 707.65625,
+          "phoneCenter": 194.9921875,
+          "headingGap": null,
+          "controlsGap": 14,
+          "controlsWidth": 390,
+          "controlsHeight": 54,
+          "buttons": [
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 7,
+              "y": 5
+            },
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 55,
+              "y": 5
+            },
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 339,
+              "y": 5
+            }
+          ],
+          "w": 1080,
+          "h": 2340,
+          "duration": 90,
+          "fullscreen": true,
+          "extraFrame": false,
+          "badge": "New",
+          "overflow": false
+        }
+      },
+      {
+        "name": "ipad",
+        "theme": "light",
+        "full": false,
+        "ok": true,
+        "reference": {
+          "phone": {
+            "width": "330px",
+            "height": "715.25px",
+            "aspectRatio": "1290 / 2796",
+            "borderTopWidth": "1px",
+            "borderRadius": "47.85px",
+            "paddingTop": "5.94px",
+            "paddingBottom": "5.94px",
+            "objectFit": "fill",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          },
+          "video": {
+            "width": "330px",
+            "height": "715.25px",
+            "aspectRatio": "auto",
+            "borderTopWidth": "0px",
+            "borderRadius": "41.25px",
+            "paddingTop": "0px",
+            "paddingBottom": "0px",
+            "objectFit": "contain",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          },
+          "phoneWidth": 343.875,
+          "phoneHeight": 729.125,
+          "phoneCenter": 587,
+          "headingGap": 16,
+          "controlsGap": 14,
+          "controlsWidth": 438,
+          "controlsHeight": 54,
+          "buttons": [
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 7,
+              "y": 5
+            },
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 55,
+              "y": 5
+            },
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 387,
+              "y": 5
+            }
+          ],
+          "w": 1080,
+          "h": 2340,
+          "duration": 31.566667,
+          "fullscreen": false,
+          "extraFrame": false,
+          "badge": "New",
+          "overflow": false
+        },
+        "tutorial24": {
+          "phone": {
+            "width": "330px",
+            "height": "715.25px",
+            "aspectRatio": "1290 / 2796",
+            "borderTopWidth": "1px",
+            "borderRadius": "47.85px",
+            "paddingTop": "5.94px",
+            "paddingBottom": "5.94px",
+            "objectFit": "fill",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          },
+          "video": {
+            "width": "330px",
+            "height": "715.25px",
+            "aspectRatio": "auto",
+            "borderTopWidth": "0px",
+            "borderRadius": "41.25px",
+            "paddingTop": "0px",
+            "paddingBottom": "0px",
+            "objectFit": "contain",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          },
+          "phoneWidth": 343.875,
+          "phoneHeight": 729.125,
+          "phoneCenter": 587,
+          "headingGap": 16,
+          "controlsGap": 14,
+          "controlsWidth": 438,
+          "controlsHeight": 54,
+          "buttons": [
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 7,
+              "y": 5
+            },
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 55,
+              "y": 5
+            },
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 387,
+              "y": 5
+            }
+          ],
+          "w": 1080,
+          "h": 2340,
+          "duration": 90,
+          "fullscreen": false,
+          "extraFrame": false,
+          "badge": "New",
+          "overflow": false
+        }
+      },
+      {
+        "name": "ipad",
+        "theme": "dark",
+        "full": false,
+        "ok": true,
+        "reference": {
+          "phone": {
+            "width": "330px",
+            "height": "715.25px",
+            "aspectRatio": "1290 / 2796",
+            "borderTopWidth": "1px",
+            "borderRadius": "47.85px",
+            "paddingTop": "5.94px",
+            "paddingBottom": "5.94px",
+            "objectFit": "fill",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          },
+          "video": {
+            "width": "330px",
+            "height": "715.25px",
+            "aspectRatio": "auto",
+            "borderTopWidth": "0px",
+            "borderRadius": "41.25px",
+            "paddingTop": "0px",
+            "paddingBottom": "0px",
+            "objectFit": "contain",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          },
+          "phoneWidth": 343.875,
+          "phoneHeight": 729.125,
+          "phoneCenter": 587,
+          "headingGap": 16,
+          "controlsGap": 14,
+          "controlsWidth": 438,
+          "controlsHeight": 54,
+          "buttons": [
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 7,
+              "y": 5
+            },
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 55,
+              "y": 5
+            },
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 387,
+              "y": 5
+            }
+          ],
+          "w": 1080,
+          "h": 2340,
+          "duration": 31.566667,
+          "fullscreen": false,
+          "extraFrame": false,
+          "badge": "New",
+          "overflow": false
+        },
+        "tutorial24": {
+          "phone": {
+            "width": "330px",
+            "height": "715.25px",
+            "aspectRatio": "1290 / 2796",
+            "borderTopWidth": "1px",
+            "borderRadius": "47.85px",
+            "paddingTop": "5.94px",
+            "paddingBottom": "5.94px",
+            "objectFit": "fill",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          },
+          "video": {
+            "width": "330px",
+            "height": "715.25px",
+            "aspectRatio": "auto",
+            "borderTopWidth": "0px",
+            "borderRadius": "41.25px",
+            "paddingTop": "0px",
+            "paddingBottom": "0px",
+            "objectFit": "contain",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          },
+          "phoneWidth": 343.875,
+          "phoneHeight": 729.125,
+          "phoneCenter": 587,
+          "headingGap": 16,
+          "controlsGap": 14,
+          "controlsWidth": 438,
+          "controlsHeight": 54,
+          "buttons": [
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 7,
+              "y": 5
+            },
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 55,
+              "y": 5
+            },
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 387,
+              "y": 5
+            }
+          ],
+          "w": 1080,
+          "h": 2340,
+          "duration": 90,
+          "fullscreen": false,
+          "extraFrame": false,
+          "badge": "New",
+          "overflow": false
+        }
+      },
+      {
+        "name": "desktop",
+        "theme": "light",
+        "full": false,
+        "ok": true,
+        "reference": {
+          "phone": {
+            "width": "330px",
+            "height": "715.25px",
+            "aspectRatio": "1290 / 2796",
+            "borderTopWidth": "1px",
+            "borderRadius": "47.85px",
+            "paddingTop": "5.94px",
+            "paddingBottom": "5.94px",
+            "objectFit": "fill",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          },
+          "video": {
+            "width": "330px",
+            "height": "715.25px",
+            "aspectRatio": "auto",
+            "borderTopWidth": "0px",
+            "borderRadius": "41.25px",
+            "paddingTop": "0px",
+            "paddingBottom": "0px",
+            "objectFit": "contain",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          },
+          "phoneWidth": 343.875,
+          "phoneHeight": 729.125,
+          "phoneCenter": 635,
+          "headingGap": 22,
+          "controlsGap": 14,
+          "controlsWidth": 440,
+          "controlsHeight": 54,
+          "buttons": [
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 7,
+              "y": 5
+            },
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 55,
+              "y": 5
+            },
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 389,
+              "y": 5
+            }
+          ],
+          "w": 1080,
+          "h": 2340,
+          "duration": 31.566667,
+          "fullscreen": false,
+          "extraFrame": false,
+          "badge": "New",
+          "overflow": false
+        },
+        "tutorial24": {
+          "phone": {
+            "width": "330px",
+            "height": "715.25px",
+            "aspectRatio": "1290 / 2796",
+            "borderTopWidth": "1px",
+            "borderRadius": "47.85px",
+            "paddingTop": "5.94px",
+            "paddingBottom": "5.94px",
+            "objectFit": "fill",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          },
+          "video": {
+            "width": "330px",
+            "height": "715.25px",
+            "aspectRatio": "auto",
+            "borderTopWidth": "0px",
+            "borderRadius": "41.25px",
+            "paddingTop": "0px",
+            "paddingBottom": "0px",
+            "objectFit": "contain",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          },
+          "phoneWidth": 343.875,
+          "phoneHeight": 729.125,
+          "phoneCenter": 635,
+          "headingGap": 22,
+          "controlsGap": 14,
+          "controlsWidth": 440,
+          "controlsHeight": 54,
+          "buttons": [
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 7,
+              "y": 5
+            },
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 55,
+              "y": 5
+            },
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 389,
+              "y": 5
+            }
+          ],
+          "w": 1080,
+          "h": 2340,
+          "duration": 90,
+          "fullscreen": false,
+          "extraFrame": false,
+          "badge": "New",
+          "overflow": false
+        }
+      },
+      {
+        "name": "desktop",
+        "theme": "light",
+        "full": true,
+        "ok": true,
+        "reference": {
+          "phone": {
+            "width": "392.266px",
+            "height": "850.203px",
+            "aspectRatio": "1290 / 2796",
+            "borderTopWidth": "1px",
+            "borderRadius": "56.8799px",
+            "paddingTop": "7.06095px",
+            "paddingBottom": "7.06095px",
+            "objectFit": "fill",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          },
+          "video": {
+            "width": "392.266px",
+            "height": "850.203px",
+            "aspectRatio": "auto",
+            "borderTopWidth": "0px",
+            "borderRadius": "49.0344px",
+            "paddingTop": "0px",
+            "paddingBottom": "0px",
+            "objectFit": "contain",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          },
+          "phoneWidth": 408.359375,
+          "phoneHeight": 866.296875,
+          "phoneCenter": 719.9921875,
+          "headingGap": null,
+          "controlsGap": 14,
+          "controlsWidth": 440,
+          "controlsHeight": 54,
+          "buttons": [
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 7,
+              "y": 5
+            },
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 55,
+              "y": 5
+            },
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 389,
+              "y": 5
+            }
+          ],
+          "w": 1080,
+          "h": 2340,
+          "duration": 31.566667,
+          "fullscreen": true,
+          "extraFrame": false,
+          "badge": "New",
+          "overflow": false
+        },
+        "tutorial24": {
+          "phone": {
+            "width": "392.266px",
+            "height": "850.203px",
+            "aspectRatio": "1290 / 2796",
+            "borderTopWidth": "1px",
+            "borderRadius": "56.8799px",
+            "paddingTop": "7.06095px",
+            "paddingBottom": "7.06095px",
+            "objectFit": "fill",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          },
+          "video": {
+            "width": "392.266px",
+            "height": "850.203px",
+            "aspectRatio": "auto",
+            "borderTopWidth": "0px",
+            "borderRadius": "49.0344px",
+            "paddingTop": "0px",
+            "paddingBottom": "0px",
+            "objectFit": "contain",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          },
+          "phoneWidth": 408.359375,
+          "phoneHeight": 866.296875,
+          "phoneCenter": 719.9921875,
+          "headingGap": null,
+          "controlsGap": 14,
+          "controlsWidth": 440,
+          "controlsHeight": 54,
+          "buttons": [
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 7,
+              "y": 5
+            },
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 55,
+              "y": 5
+            },
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 389,
+              "y": 5
+            }
+          ],
+          "w": 1080,
+          "h": 2340,
+          "duration": 90,
+          "fullscreen": true,
+          "extraFrame": false,
+          "badge": "New",
+          "overflow": false
+        }
+      },
+      {
+        "name": "desktop",
+        "theme": "dark",
+        "full": false,
+        "ok": true,
+        "reference": {
+          "phone": {
+            "width": "330px",
+            "height": "715.25px",
+            "aspectRatio": "1290 / 2796",
+            "borderTopWidth": "1px",
+            "borderRadius": "47.85px",
+            "paddingTop": "5.94px",
+            "paddingBottom": "5.94px",
+            "objectFit": "fill",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          },
+          "video": {
+            "width": "330px",
+            "height": "715.25px",
+            "aspectRatio": "auto",
+            "borderTopWidth": "0px",
+            "borderRadius": "41.25px",
+            "paddingTop": "0px",
+            "paddingBottom": "0px",
+            "objectFit": "contain",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          },
+          "phoneWidth": 343.875,
+          "phoneHeight": 729.125,
+          "phoneCenter": 635,
+          "headingGap": 22,
+          "controlsGap": 14,
+          "controlsWidth": 440,
+          "controlsHeight": 54,
+          "buttons": [
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 7,
+              "y": 5
+            },
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 55,
+              "y": 5
+            },
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 389,
+              "y": 5
+            }
+          ],
+          "w": 1080,
+          "h": 2340,
+          "duration": 31.566667,
+          "fullscreen": false,
+          "extraFrame": false,
+          "badge": "New",
+          "overflow": false
+        },
+        "tutorial24": {
+          "phone": {
+            "width": "330px",
+            "height": "715.25px",
+            "aspectRatio": "1290 / 2796",
+            "borderTopWidth": "1px",
+            "borderRadius": "47.85px",
+            "paddingTop": "5.94px",
+            "paddingBottom": "5.94px",
+            "objectFit": "fill",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          },
+          "video": {
+            "width": "330px",
+            "height": "715.25px",
+            "aspectRatio": "auto",
+            "borderTopWidth": "0px",
+            "borderRadius": "41.25px",
+            "paddingTop": "0px",
+            "paddingBottom": "0px",
+            "objectFit": "contain",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          },
+          "phoneWidth": 343.875,
+          "phoneHeight": 729.125,
+          "phoneCenter": 635,
+          "headingGap": 22,
+          "controlsGap": 14,
+          "controlsWidth": 440,
+          "controlsHeight": 54,
+          "buttons": [
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 7,
+              "y": 5
+            },
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 55,
+              "y": 5
+            },
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 389,
+              "y": 5
+            }
+          ],
+          "w": 1080,
+          "h": 2340,
+          "duration": 90,
+          "fullscreen": false,
+          "extraFrame": false,
+          "badge": "New",
+          "overflow": false
+        }
+      },
+      {
+        "name": "desktop",
+        "theme": "dark",
+        "full": true,
+        "ok": true,
+        "reference": {
+          "phone": {
+            "width": "392.266px",
+            "height": "850.203px",
+            "aspectRatio": "1290 / 2796",
+            "borderTopWidth": "1px",
+            "borderRadius": "56.8799px",
+            "paddingTop": "7.06095px",
+            "paddingBottom": "7.06095px",
+            "objectFit": "fill",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          },
+          "video": {
+            "width": "392.266px",
+            "height": "850.203px",
+            "aspectRatio": "auto",
+            "borderTopWidth": "0px",
+            "borderRadius": "49.0344px",
+            "paddingTop": "0px",
+            "paddingBottom": "0px",
+            "objectFit": "contain",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          },
+          "phoneWidth": 408.359375,
+          "phoneHeight": 866.296875,
+          "phoneCenter": 719.9921875,
+          "headingGap": null,
+          "controlsGap": 14,
+          "controlsWidth": 440,
+          "controlsHeight": 54,
+          "buttons": [
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 7,
+              "y": 5
+            },
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 55,
+              "y": 5
+            },
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 389,
+              "y": 5
+            }
+          ],
+          "w": 1080,
+          "h": 2340,
+          "duration": 31.566667,
+          "fullscreen": true,
+          "extraFrame": false,
+          "badge": "New",
+          "overflow": false
+        },
+        "tutorial24": {
+          "phone": {
+            "width": "392.266px",
+            "height": "850.203px",
+            "aspectRatio": "1290 / 2796",
+            "borderTopWidth": "1px",
+            "borderRadius": "56.8799px",
+            "paddingTop": "7.06095px",
+            "paddingBottom": "7.06095px",
+            "objectFit": "fill",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          },
+          "video": {
+            "width": "392.266px",
+            "height": "850.203px",
+            "aspectRatio": "auto",
+            "borderTopWidth": "0px",
+            "borderRadius": "49.0344px",
+            "paddingTop": "0px",
+            "paddingBottom": "0px",
+            "objectFit": "contain",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          },
+          "phoneWidth": 408.359375,
+          "phoneHeight": 866.296875,
+          "phoneCenter": 719.9921875,
+          "headingGap": null,
+          "controlsGap": 14,
+          "controlsWidth": 440,
+          "controlsHeight": 54,
+          "buttons": [
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 7,
+              "y": 5
+            },
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 55,
+              "y": 5
+            },
+            {
+              "style": {
+                "width": "44px",
+                "height": "44px",
+                "aspectRatio": "auto",
+                "borderTopWidth": "0px",
+                "borderRadius": "12px",
+                "paddingTop": "1px",
+                "paddingBottom": "1px",
+                "objectFit": "fill",
+                "marginTop": "0px",
+                "marginBottom": "0px"
+              },
+              "x": 389,
+              "y": 5
+            }
+          ],
+          "w": 1080,
+          "h": 2340,
+          "duration": 90,
+          "fullscreen": true,
+          "extraFrame": false,
+          "badge": "New",
+          "overflow": false
+        }
+      },
+      {
+        "play": {
+          "ended": true,
+          "time": 90,
+          "duration": 90,
+          "w": 1080,
+          "h": 2340,
+          "muted": false,
+          "error": null,
+          "stalls": 0,
+          "quality": 2700,
+          "ok": true
+        }
+      }
+    ]
+  },
+  "fullscreen_playback": [
+    {
+      "fullscreen": true,
+      "advance": 1.158418999999995,
+      "paused": false,
+      "error": null,
+      "w": 1080,
+      "h": 2340,
+      "name": "iphone",
+      "theme": "light",
+      "ok": true
+    },
+    {
+      "fullscreen": true,
+      "advance": 1.1580749999999966,
+      "paused": false,
+      "error": null,
+      "w": 1080,
+      "h": 2340,
+      "name": "iphone",
+      "theme": "dark",
+      "ok": true
+    },
+    {
+      "fullscreen": true,
+      "advance": 1.127699000000007,
+      "paused": false,
+      "error": null,
+      "w": 1080,
+      "h": 2340,
+      "name": "desktop",
+      "theme": "light",
+      "ok": true
+    },
+    {
+      "fullscreen": true,
+      "advance": 1.158009000000007,
+      "paused": false,
+      "error": null,
+      "w": 1080,
+      "h": 2340,
+      "name": "desktop",
+      "theme": "dark",
+      "ok": true
+    }
+  ],
+  "stream_and_media_preservation": {
+    "audio_before": "SHA256=63aaac7903c53c4ea98ef5b2bba331e485a6fd1b5dcfa9ef9e9fc5c0b85e1dd5",
+    "audio_after": "SHA256=63aaac7903c53c4ea98ef5b2bba331e485a6fd1b5dcfa9ef9e9fc5c0b85e1dd5",
+    "screen_source": "SHA256=893b9d0e6d620f03d5787651816a3e1ea26e05244f92328b1e9fc22d17968a49",
+    "corrected_video": "SHA256=893b9d0e6d620f03d5787651816a3e1ea26e05244f92328b1e9fc22d17968a49",
+    "old_media_preserved": 69
+  },
+  "captions_unchanged": true,
+  "steps_unchanged": true,
+  "duration_unchanged": true,
+  "decode_errors": "",
+  "behavioral_tests": {
+    "passed": 8,
+    "failed": 0
+  }
+}

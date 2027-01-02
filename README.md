@@ -26,4 +26,4 @@ See [English narration](NARRATION-REVIEW.md) for the current voice, its checks a
 
 [The audio polish review](AUDIO-POLISH-REVIEW.md) describes an earlier narration that is no longer used.
 
-Tutorial #24: [Delete Files & Manage Trash](https://ekkacaffle-dot.github.io/ScannerXI-Tutorials/#delete-files-manage-trash), 90 seconds at 1080 × 1920. Recorded in an isolated simulator from the January 1 latest app source; only demo files were used. [Production and validation](production/tutorial-24/VALIDATION.md).
+Tutorial #24: [Delete Files & Manage Trash](https://ekkacaffle-dot.github.io/ScannerXI-Tutorials/#delete-files-manage-trash), 90 seconds at 1080 × 2340. Recorded in an isolated simulator from the January 1 latest app source; only demo files were used. [Production and validation](production/tutorial-24/VALIDATION.md).
