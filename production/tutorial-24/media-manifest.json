@@ -1,0 +1,14 @@
+{
+  "videos/delete-files-manage-trash.mp4": {
+    "bytes": 7098530,
+    "sha256": "54dddb0abf5fbc84887d207ad3b4ec1975dd3745b34c084f9d24d218b3aadc62"
+  },
+  "videos/delete-files-manage-trash.jpg": {
+    "bytes": 66308,
+    "sha256": "f256a5463be9bfbebea0002026954f2af369e204c751118e5e8a4ef2ee4d7a04"
+  },
+  "videos/delete-files-manage-trash.vtt": {
+    "bytes": 1285,
+    "sha256": "565bc6bae2e3eaa082a7e6ed42c30d1ad65a6c6be98b0a5bd5e4a5167cf5aa6a"
+  }
+}

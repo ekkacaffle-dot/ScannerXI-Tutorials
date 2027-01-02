@@ -26,7 +26,10 @@
     const list = el('ul');
     for (const i of g.items) {
       const a = el('a', { href: `#${i.id}` }); a.dataset.id = i.id; a.style.cssText = `--l:${i.light};--d:${i.dark}`;
-      a.innerHTML = i.svg.replace('<svg', '<svg aria-hidden="true"'); a.append(el('span', { textContent: i.title }));
+      a.innerHTML = i.svg.replace('<svg', '<svg aria-hidden="true"');
+      const label = el('span', { textContent: i.title });
+      if (i.isNew) label.append(el('span', { className: 'tutorial-new-badge', textContent: 'New' }));
+      a.append(label);
       a.append(i.duration ? el('time', { dateTime: `PT${Math.round(i.duration)}S`, textContent: clock(Math.round(i.duration)) }) : el('span', { className: 'soon', textContent: 'Not finished' }));
       list.append(el('li', {}, a));
     }
@@ -73,6 +76,7 @@
     const primary = el('div', { className: 'controls', role: 'group', 'aria-label': 'Video controls' }, play, again, bar, time, full);
     const options = el('div', { className: 'options', role: 'group', 'aria-label': 'Playback options', hidden: true }, retry);
     const shell = el('div', { className: 'shell' }, el('div', { className: 'phone' }, v, cover, big), primary, options, status);
+    if (t.presentation === 'master') shell.className += ' master-video';
     stage.append(shell);
     const title = el('strong'), description = el('p'), now = el('div', { className: 'now', 'aria-live': 'polite' }, title, description);
     const steps = t.steps.map((s) => {

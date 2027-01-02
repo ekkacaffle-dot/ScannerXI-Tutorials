@@ -1,0 +1,130 @@
+{
+  "id": "delete-files-manage-trash",
+  "title": "Delete Files & Manage Trash",
+  "duration": 90,
+  "steps": [
+    {
+      "start": 0,
+      "end": 8,
+      "title": "Delete Files & Manage Trash",
+      "text": "Delete, restore and manage your files."
+    },
+    {
+      "start": 8,
+      "end": 25,
+      "title": "Delete a single file",
+      "text": "Open a document, then tap Delete."
+    },
+    {
+      "start": 25,
+      "end": 45,
+      "title": "Delete multiple files",
+      "text": "Choose Select, pick files, then tap Trash."
+    },
+    {
+      "start": 45,
+      "end": 58,
+      "title": "Open Trash",
+      "text": "Settings \u2192 Trash shows your deleted files."
+    },
+    {
+      "start": 58,
+      "end": 72,
+      "title": "Restore deleted files",
+      "text": "Select a file, then tap Restore."
+    },
+    {
+      "start": 72,
+      "end": 85,
+      "title": "Permanently delete",
+      "text": "Select All, then Delete. This cannot be undone."
+    }
+  ],
+  "taps": [
+    {
+      "at": 6.8,
+      "name": "=Files",
+      "raw": 2.115940809249878
+    },
+    {
+      "at": 11.5,
+      "name": "^Demo Weekly",
+      "raw": 4.061506986618042
+    },
+    {
+      "at": 17.2,
+      "name": "=Delete",
+      "raw": 6.602721929550171
+    },
+    {
+      "at": 29.5,
+      "name": "=File view and sorting options",
+      "raw": 9.154974937438965
+    },
+    {
+      "at": 31.4,
+      "name": "=Select",
+      "raw": 10.586915969848633
+    },
+    {
+      "at": 36.2,
+      "name": "^Demo Community",
+      "raw": 12.034693002700806
+    },
+    {
+      "at": 37.8,
+      "name": "^Demo Equipment",
+      "raw": 13.494352102279663
+    },
+    {
+      "at": 43.5,
+      "name": "=Delete",
+      "raw": 15.050967931747437
+    },
+    {
+      "at": 44.5,
+      "name": "=Done",
+      "raw": 16.976640939712524
+    },
+    {
+      "at": 47.2,
+      "name": "=Settings",
+      "raw": 18.435664892196655
+    },
+    {
+      "at": 49.2,
+      "name": "=Trash",
+      "raw": 19.88823890686035
+    },
+    {
+      "at": 60.8,
+      "name": "=Select",
+      "raw": 22.45935606956482
+    },
+    {
+      "at": 62.5,
+      "name": "^Demo Weekly",
+      "raw": 23.90867781639099
+    },
+    {
+      "at": 67.2,
+      "name": "=Restore",
+      "raw": 25.464096784591675
+    },
+    {
+      "at": 75.7,
+      "name": "=Select All",
+      "raw": 28.048197031021118
+    },
+    {
+      "at": 77.7,
+      "name": "=Delete",
+      "raw": 29.503737926483154
+    },
+    {
+      "at": 83.4,
+      "name": "=Delete 2 Files",
+      "raw": 32.07909083366394
+    }
+  ]
+}

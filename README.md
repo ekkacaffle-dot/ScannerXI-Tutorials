@@ -6,7 +6,7 @@ Live: https://ekkacaffle-dot.github.io/ScannerXI-Tutorials/
 Static HTML, CSS and JavaScript with no build step, packages or tracking. Open `index.html` to preview.
 Add `?theme=light` or `?theme=dark` to force an appearance.
 
-All 23 videos are finished and have English narration by one voice.
+All 24 videos are finished and have English narration by one voice.
 
 Scan Document, Business Card and QR & Barcode were made in the iPhone simulator with a simulated camera picture: computer-drawn demo pages on a desk, not a filmed table. The app's own screens and its page cropping, card reading, saving, contact sheet and history are real; page tracking and code reading ran on the simulated picture through a recording-only build.
 
@@ -25,3 +25,5 @@ See [the tutorial quality review](TUTORIAL-QUALITY-REVIEW.md) for the current au
 See [English narration](NARRATION-REVIEW.md) for the current voice, its checks and the silent backup.
 
 [The audio polish review](AUDIO-POLISH-REVIEW.md) describes an earlier narration that is no longer used.
+
+Tutorial #24: [Delete Files & Manage Trash](https://ekkacaffle-dot.github.io/ScannerXI-Tutorials/#delete-files-manage-trash), 90 seconds at 1080 × 1920. Recorded in an isolated simulator from the January 1 latest app source; only demo files were used. [Production and validation](production/tutorial-24/VALIDATION.md).

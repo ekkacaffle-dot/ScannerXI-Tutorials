@@ -1,0 +1,92 @@
+[
+  {
+    "start": 0.35,
+    "end": 5.221,
+    "text": "Welcome to ScannerXI. Let\u2019s delete files, restore them, and manage Trash.",
+    "limit": 7.8
+  },
+  {
+    "start": 8.2,
+    "end": 11.084,
+    "text": "In Files, open a document you no longer need.",
+    "limit": 13.4
+  },
+  {
+    "start": 14.0,
+    "end": 15.997,
+    "text": "Tap Delete at the bottom of the screen.",
+    "limit": 19.0
+  },
+  {
+    "start": 20.0,
+    "end": 22.724,
+    "text": "The file moves to Trash, where you can recover it.",
+    "limit": 24.8
+  },
+  {
+    "start": 25.2,
+    "end": 29.726,
+    "text": "To delete several files, open the view and sorting menu, then tap Select.",
+    "limit": 33.5
+  },
+  {
+    "start": 34.0,
+    "end": 35.844,
+    "text": "Choose the files you want to remove.",
+    "limit": 39.0
+  },
+  {
+    "start": 39.5,
+    "end": 43.544,
+    "text": "Tap the red Trash button. Only the selected files move to Trash.",
+    "limit": 44.8
+  },
+  {
+    "start": 45.2,
+    "end": 47.026,
+    "text": "Open Settings, then tap Trash.",
+    "limit": 50.0
+  },
+  {
+    "start": 51.0,
+    "end": 55.192,
+    "text": "Your deleted files appear here, ready to restore or permanently delete.",
+    "limit": 57.8
+  },
+  {
+    "start": 58.2,
+    "end": 60.68,
+    "text": "Tap Select and choose the files you want to keep.",
+    "limit": 64.0
+  },
+  {
+    "start": 64.5,
+    "end": 66.65,
+    "text": "Tap Restore. They return to Files.",
+    "limit": 69.0
+  },
+  {
+    "start": 69.2,
+    "end": 70.991,
+    "text": "The remaining files stay in Trash.",
+    "limit": 71.9
+  },
+  {
+    "start": 72.15,
+    "end": 75.493,
+    "text": "To empty Trash, tap Select All, then the red Trash button.",
+    "limit": 78.5
+  },
+  {
+    "start": 78.7,
+    "end": 82.991,
+    "text": "Review the warning. Confirm only when you are sure. This cannot be undone.",
+    "limit": 84.8
+  },
+  {
+    "start": 85.85,
+    "end": 87.748,
+    "text": "Thank you for using ScannerXI.",
+    "limit": 89.65
+  }
+]

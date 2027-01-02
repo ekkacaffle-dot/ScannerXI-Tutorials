@@ -1,0 +1,2776 @@
+{
+  "chromium": {
+    "bad": 0,
+    "results": [
+      {
+        "count": 24,
+        "badge": "New",
+        "title": "Delete Files & Manage Trash",
+        "duration": 90,
+        "w": 1080,
+        "h": 1920,
+        "overflow": false,
+        "videoFits": true,
+        "controls": [
+          {
+            "label": "Play",
+            "w": 44,
+            "h": 44
+          },
+          {
+            "label": "Replay from the beginning",
+            "w": 44,
+            "h": 44
+          },
+          {
+            "label": "Full screen",
+            "w": 44,
+            "h": 44
+          }
+        ],
+        "captions": "http://127.0.0.1:8774/videos/delete-files-manage-trash.vtt?v=20270101-voice",
+        "name": "iphone-se",
+        "theme": "light",
+        "errors": [],
+        "ok": true
+      },
+      {
+        "count": 24,
+        "badge": "New",
+        "title": "Delete Files & Manage Trash",
+        "duration": 90,
+        "w": 1080,
+        "h": 1920,
+        "overflow": false,
+        "videoFits": true,
+        "controls": [
+          {
+            "label": "Play",
+            "w": 44,
+            "h": 44
+          },
+          {
+            "label": "Replay from the beginning",
+            "w": 44,
+            "h": 44
+          },
+          {
+            "label": "Full screen",
+            "w": 44,
+            "h": 44
+          }
+        ],
+        "captions": "http://127.0.0.1:8774/videos/delete-files-manage-trash.vtt?v=20270101-voice",
+        "name": "iphone-se",
+        "theme": "dark",
+        "errors": [],
+        "ok": true
+      },
+      {
+        "count": 24,
+        "badge": "New",
+        "title": "Delete Files & Manage Trash",
+        "duration": 90,
+        "w": 1080,
+        "h": 1920,
+        "overflow": false,
+        "videoFits": true,
+        "controls": [
+          {
+            "label": "Play",
+            "w": 44,
+            "h": 44
+          },
+          {
+            "label": "Replay from the beginning",
+            "w": 44,
+            "h": 44
+          },
+          {
+            "label": "Full screen",
+            "w": 44,
+            "h": 44
+          }
+        ],
+        "captions": "http://127.0.0.1:8774/videos/delete-files-manage-trash.vtt?v=20270101-voice",
+        "name": "iphone",
+        "theme": "light",
+        "errors": [],
+        "ok": true
+      },
+      {
+        "count": 24,
+        "badge": "New",
+        "title": "Delete Files & Manage Trash",
+        "duration": 90,
+        "w": 1080,
+        "h": 1920,
+        "overflow": false,
+        "videoFits": true,
+        "controls": [
+          {
+            "label": "Play",
+            "w": 44,
+            "h": 44
+          },
+          {
+            "label": "Replay from the beginning",
+            "w": 44,
+            "h": 44
+          },
+          {
+            "label": "Full screen",
+            "w": 44,
+            "h": 44
+          }
+        ],
+        "captions": "http://127.0.0.1:8774/videos/delete-files-manage-trash.vtt?v=20270101-voice",
+        "name": "iphone",
+        "theme": "dark",
+        "errors": [],
+        "ok": true
+      },
+      {
+        "count": 24,
+        "badge": "New",
+        "title": "Delete Files & Manage Trash",
+        "duration": 90,
+        "w": 1080,
+        "h": 1920,
+        "overflow": false,
+        "videoFits": true,
+        "controls": [
+          {
+            "label": "Play",
+            "w": 44,
+            "h": 44
+          },
+          {
+            "label": "Replay from the beginning",
+            "w": 44,
+            "h": 44
+          },
+          {
+            "label": "Full screen",
+            "w": 44,
+            "h": 44
+          }
+        ],
+        "captions": "http://127.0.0.1:8774/videos/delete-files-manage-trash.vtt?v=20270101-voice",
+        "name": "ipad",
+        "theme": "light",
+        "errors": [],
+        "ok": true
+      },
+      {
+        "count": 24,
+        "badge": "New",
+        "title": "Delete Files & Manage Trash",
+        "duration": 90,
+        "w": 1080,
+        "h": 1920,
+        "overflow": false,
+        "videoFits": true,
+        "controls": [
+          {
+            "label": "Play",
+            "w": 44,
+            "h": 44
+          },
+          {
+            "label": "Replay from the beginning",
+            "w": 44,
+            "h": 44
+          },
+          {
+            "label": "Full screen",
+            "w": 44,
+            "h": 44
+          }
+        ],
+        "captions": "http://127.0.0.1:8774/videos/delete-files-manage-trash.vtt?v=20270101-voice",
+        "name": "ipad",
+        "theme": "dark",
+        "errors": [],
+        "ok": true
+      },
+      {
+        "count": 24,
+        "badge": "New",
+        "title": "Delete Files & Manage Trash",
+        "duration": 90,
+        "w": 1080,
+        "h": 1920,
+        "overflow": false,
+        "videoFits": true,
+        "controls": [
+          {
+            "label": "Play",
+            "w": 44,
+            "h": 44
+          },
+          {
+            "label": "Replay from the beginning",
+            "w": 44,
+            "h": 44
+          },
+          {
+            "label": "Full screen",
+            "w": 44,
+            "h": 44
+          }
+        ],
+        "captions": "http://127.0.0.1:8774/videos/delete-files-manage-trash.vtt?v=20270101-voice",
+        "name": "desktop",
+        "theme": "light",
+        "errors": [],
+        "ok": true
+      },
+      {
+        "count": 24,
+        "badge": "New",
+        "title": "Delete Files & Manage Trash",
+        "duration": 90,
+        "w": 1080,
+        "h": 1920,
+        "overflow": false,
+        "videoFits": true,
+        "controls": [
+          {
+            "label": "Play",
+            "w": 44,
+            "h": 44
+          },
+          {
+            "label": "Replay from the beginning",
+            "w": 44,
+            "h": 44
+          },
+          {
+            "label": "Full screen",
+            "w": 44,
+            "h": 44
+          }
+        ],
+        "captions": "http://127.0.0.1:8774/videos/delete-files-manage-trash.vtt?v=20270101-voice",
+        "name": "desktop",
+        "theme": "dark",
+        "errors": [],
+        "ok": true
+      },
+      {
+        "ended": true,
+        "duration": 90,
+        "time": 90,
+        "frames": 2700,
+        "dropped": 0,
+        "muted": false,
+        "rate": 1,
+        "stalls": 0,
+        "samples": [
+          {
+            "time": 0.749696,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 1.743596,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 2.746673,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 3.741313,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 4.74527,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 5.749967,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 6.742187,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 7.747256,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 8.74022,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 9.74596,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 10.748691,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 11.742984,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 12.746913,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 13.740603,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 14.74277,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 15.747712,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 16.740409,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 17.74455,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 18.749034,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 19.743228,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 20.746883,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 21.740158,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 22.7437,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 23.748797,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 24.742251,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 25.746702,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 26.739551,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 27.744611,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 28.748619,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 29.741182,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 30.744419,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 31.747744,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 32.742187,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 33.746698,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 34.750342,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 35.743616,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 36.747796,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 37.740921,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 38.744845,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 39.749944,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 40.743518,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 41.74767,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 42.741451,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 43.746298,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 44.748466,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 45.741662,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 46.745311,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 47.748946,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 48.743773,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 49.747451,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 50.740686,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 51.745143,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 52.749637,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 53.742534,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 54.747144,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 55.740977,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 56.744206,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 57.749372,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 58.743724,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 59.745126,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 60.748877,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 61.742559,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 62.7462,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 63.740467,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 64.744781,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 65.748821,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 66.742776,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 67.747286,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 68.739509,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 69.744298,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 70.748136,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 71.742804,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 72.747162,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 73.739312,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 74.743095,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 75.746431,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 76.740518,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 77.743624,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 78.748752,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 79.742086,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 80.745948,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 81.739393,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 82.74389,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 83.748944,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 84.74167,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 85.745829,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 86.750911,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 87.744242,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 88.747566,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 89.740537,
+            "paused": false,
+            "ready": 4
+          }
+        ],
+        "mediaError": null,
+        "name": "mobile-play",
+        "errors": [],
+        "ok": true
+      },
+      {
+        "ended": true,
+        "duration": 90,
+        "time": 90,
+        "frames": 2700,
+        "dropped": 1,
+        "muted": false,
+        "rate": 1,
+        "stalls": 0,
+        "samples": [
+          {
+            "time": 0.725317,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 1.727786,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 2.73345,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 3.726262,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 4.729759,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 5.723267,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 6.728229,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 7.732106,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 8.726575,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 9.729798,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 10.731768,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 11.726503,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 12.730608,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 13.724257,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 14.728166,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 15.731538,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 16.726095,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 17.729331,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 18.723516,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 19.727081,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 20.731866,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 21.725132,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 22.728811,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 23.723587,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 24.726854,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 25.730075,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 26.723412,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 27.726873,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 28.731116,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 29.725126,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 30.728759,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 31.734334,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 32.726643,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 33.73135,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 34.72421,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 35.729986,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 36.733554,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 37.726192,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 38.731387,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 39.724097,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 40.726885,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 41.73053,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 42.724302,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 43.728414,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 44.732998,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 45.726922,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 46.730479,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 47.724707,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 48.72883,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 49.732382,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 50.726334,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 51.729905,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 52.724527,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 53.727927,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 54.7328,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 55.724038,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 56.728469,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 57.732296,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 58.725946,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 59.731966,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 60.723683,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 61.728915,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 62.733007,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 63.726016,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 64.72973,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 65.723649,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 66.72816,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 67.731639,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 68.726048,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 69.729572,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 70.731773,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 71.724884,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 72.730189,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 73.722692,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 74.7279,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 75.731926,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 76.724543,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 77.729283,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 78.733338,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 79.727645,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 80.731151,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 81.724874,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 82.729446,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 83.733853,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 84.726554,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 85.729714,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 86.733462,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 87.727972,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 88.730926,
+            "paused": false,
+            "ready": 4
+          },
+          {
+            "time": 89.72428,
+            "paused": false,
+            "ready": 4
+          }
+        ],
+        "mediaError": null,
+        "name": "desktop-play",
+        "errors": [],
+        "ok": true
+      }
+    ]
+  },
+  "safari_webkit": {
+    "duration": 90,
+    "ended": true,
+    "error": null,
+    "h": 1920,
+    "muted": false,
+    "overflow": false,
+    "stalls": 1,
+    "time": 90,
+    "w": 1080
+  },
+  "preservation": {
+    "original_media_checked": 69,
+    "changed": [],
+    "original_tutorials_js_unchanged": true
+  },
+  "audio_small": {
+    "id": "delete-files-manage-trash",
+    "lufs": -16.123155337513804,
+    "peak": -2.5407955996408504,
+    "quiet": -178.0059519357584,
+    "quiet_max": -148.2911145410999,
+    "lines": [
+      -19.03604296584232,
+      -19.04948921648495,
+      -19.006227887664167,
+      -19.01843854739358,
+      -19.014964019123713,
+      -19.050213868752717,
+      -19.003969213889466,
+      -19.010840585532115,
+      -19.124296099892533,
+      -19.002879417464396,
+      -19.014466786844803,
+      -19.003676086760514,
+      -19.00528720843847,
+      -19.017363670091218,
+      -19.013784410437264
+    ],
+    "heard": [
+      "Welcome to Scanner 11. Let's delete files, restore them, and manage trash.",
+      "In Files, open a document you no longer need.",
+      "Tap Delete at the bottom of the screen.",
+      "The file moves to trash where you can recover it.",
+      "To delete several files, open the View and Sorting menu, then tap Select.",
+      "Choose the files you want to remove.",
+      "Tap the red trash button. Only the selected files move to trash.",
+      "Open Settings, then tap Trash.",
+      "Your deleted files appear here, ready to restore or permanently delete.",
+      "Tap Select and choose the files you want to keep.",
+      "Tap Restore, they return to files.",
+      "The remaining files stay in trash.",
+      "To empty trash, tap Select All, then the red Trash button.",
+      "Review the warning. Confirm only when you are sure. This cannot be undone.",
+      "Thank you for using Scanner 11."
+    ],
+    "words": [
+      [
+        [
+          "Welcome",
+          -0.07,
+          0.67
+        ],
+        [
+          "to",
+          0.67,
+          0.95
+        ],
+        [
+          "Scanner",
+          0.95,
+          1.33
+        ],
+        [
+          "11.",
+          1.33,
+          1.63
+        ],
+        [
+          "Let's",
+          2.35,
+          2.53
+        ],
+        [
+          "delete",
+          2.53,
+          2.75
+        ],
+        [
+          "files,",
+          2.75,
+          3.25
+        ],
+        [
+          "restore",
+          3.57,
+          3.79
+        ],
+        [
+          "them,",
+          3.79,
+          4.03
+        ],
+        [
+          "and",
+          4.13,
+          4.25
+        ],
+        [
+          "manage",
+          4.25,
+          4.59
+        ],
+        [
+          "trash.",
+          4.59,
+          4.93
+        ]
+      ],
+      [
+        [
+          "In",
+          7.78,
+          8.36
+        ],
+        [
+          "Files,",
+          8.36,
+          8.7
+        ],
+        [
+          "open",
+          9.2,
+          9.36
+        ],
+        [
+          "a",
+          9.36,
+          9.6
+        ],
+        [
+          "document",
+          9.6,
+          9.94
+        ],
+        [
+          "you",
+          9.94,
+          10.2
+        ],
+        [
+          "no",
+          10.2,
+          10.34
+        ],
+        [
+          "longer",
+          10.34,
+          10.6
+        ],
+        [
+          "need.",
+          10.6,
+          10.92
+        ]
+      ],
+      [
+        [
+          "Tap",
+          13.58,
+          14.24
+        ],
+        [
+          "Delete",
+          14.24,
+          14.56
+        ],
+        [
+          "at",
+          14.56,
+          14.84
+        ],
+        [
+          "the",
+          14.84,
+          14.94
+        ],
+        [
+          "bottom",
+          14.94,
+          15.16
+        ],
+        [
+          "of",
+          15.16,
+          15.36
+        ],
+        [
+          "the",
+          15.36,
+          15.46
+        ],
+        [
+          "screen.",
+          15.46,
+          15.72
+        ]
+      ],
+      [
+        [
+          "The",
+          19.58,
+          20.12
+        ],
+        [
+          "file",
+          20.12,
+          20.42
+        ],
+        [
+          "moves",
+          20.42,
+          20.7
+        ],
+        [
+          "to",
+          20.7,
+          20.94
+        ],
+        [
+          "trash",
+          20.94,
+          21.26
+        ],
+        [
+          "where",
+          21.26,
+          21.76
+        ],
+        [
+          "you",
+          21.76,
+          21.9
+        ],
+        [
+          "can",
+          21.9,
+          22.04
+        ],
+        [
+          "recover",
+          22.04,
+          22.36
+        ],
+        [
+          "it.",
+          22.36,
+          22.68
+        ]
+      ],
+      [
+        [
+          "To",
+          24.78,
+          25.32
+        ],
+        [
+          "delete",
+          25.32,
+          25.54
+        ],
+        [
+          "several",
+          25.54,
+          25.94
+        ],
+        [
+          "files,",
+          25.94,
+          26.44
+        ],
+        [
+          "open",
+          26.92,
+          27.04
+        ],
+        [
+          "the",
+          27.04,
+          27.26
+        ],
+        [
+          "View",
+          27.26,
+          27.4
+        ],
+        [
+          "and",
+          27.4,
+          27.66
+        ],
+        [
+          "Sorting",
+          27.66,
+          28.0
+        ],
+        [
+          "menu,",
+          28.0,
+          28.36
+        ],
+        [
+          "then",
+          28.74,
+          28.88
+        ],
+        [
+          "tap",
+          28.88,
+          29.14
+        ],
+        [
+          "Select.",
+          29.14,
+          29.44
+        ]
+      ],
+      [
+        [
+          "Choose",
+          33.58,
+          34.24
+        ],
+        [
+          "the",
+          34.24,
+          34.48
+        ],
+        [
+          "files",
+          34.48,
+          34.76
+        ],
+        [
+          "you",
+          34.76,
+          34.94
+        ],
+        [
+          "want",
+          34.94,
+          35.12
+        ],
+        [
+          "to",
+          35.12,
+          35.28
+        ],
+        [
+          "remove.",
+          35.28,
+          35.58
+        ]
+      ],
+      [
+        [
+          "Tap",
+          39.08,
+          39.72
+        ],
+        [
+          "the",
+          39.72,
+          39.9
+        ],
+        [
+          "red",
+          39.9,
+          40.12
+        ],
+        [
+          "trash",
+          40.12,
+          40.42
+        ],
+        [
+          "button.",
+          40.42,
+          40.78
+        ],
+        [
+          "Only",
+          41.46,
+          41.48
+        ],
+        [
+          "the",
+          41.48,
+          41.68
+        ],
+        [
+          "selected",
+          41.68,
+          42.02
+        ],
+        [
+          "files",
+          42.02,
+          42.46
+        ],
+        [
+          "move",
+          42.46,
+          42.74
+        ],
+        [
+          "to",
+          42.74,
+          42.98
+        ],
+        [
+          "trash.",
+          42.98,
+          43.32
+        ]
+      ],
+      [
+        [
+          "Open",
+          44.78,
+          45.48
+        ],
+        [
+          "Settings,",
+          45.48,
+          45.84
+        ],
+        [
+          "then",
+          46.16,
+          46.2
+        ],
+        [
+          "tap",
+          46.2,
+          46.44
+        ],
+        [
+          "Trash.",
+          46.44,
+          46.76
+        ]
+      ],
+      [
+        [
+          "Your",
+          50.58,
+          51.16
+        ],
+        [
+          "deleted",
+          51.16,
+          51.5
+        ],
+        [
+          "files",
+          51.5,
+          51.94
+        ],
+        [
+          "appear",
+          51.94,
+          52.28
+        ],
+        [
+          "here,",
+          52.28,
+          52.64
+        ],
+        [
+          "ready",
+          53.0,
+          53.1
+        ],
+        [
+          "to",
+          53.1,
+          53.32
+        ],
+        [
+          "restore",
+          53.32,
+          53.74
+        ],
+        [
+          "or",
+          53.74,
+          54.04
+        ],
+        [
+          "permanently",
+          54.04,
+          54.52
+        ],
+        [
+          "delete.",
+          54.52,
+          54.96
+        ]
+      ],
+      [
+        [
+          "Tap",
+          57.78,
+          58.44
+        ],
+        [
+          "Select",
+          58.44,
+          58.76
+        ],
+        [
+          "and",
+          58.76,
+          59.16
+        ],
+        [
+          "choose",
+          59.16,
+          59.4
+        ],
+        [
+          "the",
+          59.4,
+          59.58
+        ],
+        [
+          "files",
+          59.58,
+          59.82
+        ],
+        [
+          "you",
+          59.82,
+          60.02
+        ],
+        [
+          "want",
+          60.02,
+          60.18
+        ],
+        [
+          "to",
+          60.18,
+          60.3
+        ],
+        [
+          "keep.",
+          60.3,
+          60.52
+        ]
+      ],
+      [
+        [
+          "Tap",
+          64.08,
+          64.76
+        ],
+        [
+          "Restore,",
+          64.76,
+          65.1
+        ],
+        [
+          "they",
+          65.52,
+          65.6
+        ],
+        [
+          "return",
+          65.6,
+          65.88
+        ],
+        [
+          "to",
+          65.88,
+          66.06
+        ],
+        [
+          "files.",
+          66.06,
+          66.36
+        ]
+      ],
+      [
+        [
+          "The",
+          68.78,
+          69.3
+        ],
+        [
+          "remaining",
+          69.3,
+          69.56
+        ],
+        [
+          "files",
+          69.56,
+          69.96
+        ],
+        [
+          "stay",
+          69.96,
+          70.26
+        ],
+        [
+          "in",
+          70.26,
+          70.42
+        ],
+        [
+          "trash.",
+          70.42,
+          70.76
+        ]
+      ],
+      [
+        [
+          "To",
+          71.73,
+          72.27
+        ],
+        [
+          "empty",
+          72.27,
+          72.59
+        ],
+        [
+          "trash,",
+          72.59,
+          72.95
+        ],
+        [
+          "tap",
+          73.21,
+          73.37
+        ],
+        [
+          "Select",
+          73.37,
+          73.67
+        ],
+        [
+          "All,",
+          73.67,
+          73.99
+        ],
+        [
+          "then",
+          74.27,
+          74.35
+        ],
+        [
+          "the",
+          74.35,
+          74.47
+        ],
+        [
+          "red",
+          74.47,
+          74.65
+        ],
+        [
+          "Trash",
+          74.65,
+          74.97
+        ],
+        [
+          "button.",
+          74.97,
+          75.31
+        ]
+      ],
+      [
+        [
+          "Review",
+          78.28,
+          78.96
+        ],
+        [
+          "the",
+          78.96,
+          79.12
+        ],
+        [
+          "warning.",
+          79.12,
+          79.42
+        ],
+        [
+          "Confirm",
+          80.04,
+          80.4
+        ],
+        [
+          "only",
+          80.4,
+          80.72
+        ],
+        [
+          "when",
+          80.72,
+          80.94
+        ],
+        [
+          "you",
+          80.94,
+          81.08
+        ],
+        [
+          "are",
+          81.08,
+          81.2
+        ],
+        [
+          "sure.",
+          81.2,
+          81.42
+        ],
+        [
+          "This",
+          81.86,
+          81.94
+        ],
+        [
+          "cannot",
+          81.94,
+          82.16
+        ],
+        [
+          "be",
+          82.16,
+          82.42
+        ],
+        [
+          "undone.",
+          82.42,
+          82.72
+        ]
+      ],
+      [
+        [
+          "Thank",
+          85.43,
+          86.05
+        ],
+        [
+          "you",
+          86.05,
+          86.27
+        ],
+        [
+          "for",
+          86.27,
+          86.45
+        ],
+        [
+          "using",
+          86.45,
+          86.75
+        ],
+        [
+          "Scanner",
+          86.75,
+          87.19
+        ],
+        [
+          "11.",
+          87.19,
+          87.51
+        ]
+      ]
+    ],
+    "bad": []
+  },
+  "audio_medium": {
+    "id": "delete-files-manage-trash",
+    "lufs": -16.123155337513804,
+    "peak": -2.5407955996408504,
+    "quiet": -178.0059519357584,
+    "quiet_max": -148.2911145410999,
+    "lines": [
+      -19.03604296584232,
+      -19.04948921648495,
+      -19.006227887664167,
+      -19.01843854739358,
+      -19.014964019123713,
+      -19.050213868752717,
+      -19.003969213889466,
+      -19.010840585532115,
+      -19.124296099892533,
+      -19.002879417464396,
+      -19.014466786844803,
+      -19.003676086760514,
+      -19.00528720843847,
+      -19.017363670091218,
+      -19.013784410437264
+    ],
+    "heard": [
+      "Welcome to scanner 11. Let's delete files, restore them, and manage trash.",
+      "In Files, open a document you no longer need.",
+      "Tap Delete at the bottom of the screen.",
+      "The file moves to trash, where you can recover it.",
+      "To delete several files, open the View and Sorting menu, then tap Select.",
+      "Choose the files you want to remove.",
+      "Tap the red Trash button. Only the selected files move to Trash.",
+      "Open Settings, then tap Trash.",
+      "Your deleted files appear here, ready to restore or permanently delete.",
+      "Tap Select and choose the files you want to keep.",
+      "Tap Restore, they return to files.",
+      "The remaining files stay in trash.",
+      "To empty Trash, tap Select All, then the red Trash button.",
+      "Review the warning. Confirm only when you are sure. This cannot be undone.",
+      "Thank you for using Scanner 11."
+    ],
+    "words": [
+      [
+        [
+          "Welcome",
+          -0.07,
+          0.71
+        ],
+        [
+          "to",
+          0.71,
+          0.95
+        ],
+        [
+          "scanner",
+          0.95,
+          1.29
+        ],
+        [
+          "11.",
+          1.29,
+          1.69
+        ],
+        [
+          "Let's",
+          2.23,
+          2.57
+        ],
+        [
+          "delete",
+          2.57,
+          2.77
+        ],
+        [
+          "files,",
+          2.77,
+          3.31
+        ],
+        [
+          "restore",
+          3.59,
+          3.83
+        ],
+        [
+          "them,",
+          3.83,
+          4.05
+        ],
+        [
+          "and",
+          4.15,
+          4.29
+        ],
+        [
+          "manage",
+          4.29,
+          4.59
+        ],
+        [
+          "trash.",
+          4.59,
+          5.05
+        ]
+      ],
+      [
+        [
+          "In",
+          7.78,
+          8.36
+        ],
+        [
+          "Files,",
+          8.36,
+          8.82
+        ],
+        [
+          "open",
+          9.22,
+          9.44
+        ],
+        [
+          "a",
+          9.44,
+          9.64
+        ],
+        [
+          "document",
+          9.64,
+          10.0
+        ],
+        [
+          "you",
+          10.0,
+          10.22
+        ],
+        [
+          "no",
+          10.22,
+          10.36
+        ],
+        [
+          "longer",
+          10.36,
+          10.62
+        ],
+        [
+          "need.",
+          10.62,
+          10.96
+        ]
+      ],
+      [
+        [
+          "Tap",
+          13.58,
+          14.26
+        ],
+        [
+          "Delete",
+          14.26,
+          14.54
+        ],
+        [
+          "at",
+          14.54,
+          14.86
+        ],
+        [
+          "the",
+          14.86,
+          15.0
+        ],
+        [
+          "bottom",
+          15.0,
+          15.22
+        ],
+        [
+          "of",
+          15.22,
+          15.4
+        ],
+        [
+          "the",
+          15.4,
+          15.5
+        ],
+        [
+          "screen.",
+          15.5,
+          15.86
+        ]
+      ],
+      [
+        [
+          "The",
+          19.58,
+          20.12
+        ],
+        [
+          "file",
+          20.12,
+          20.44
+        ],
+        [
+          "moves",
+          20.44,
+          20.76
+        ],
+        [
+          "to",
+          20.76,
+          20.96
+        ],
+        [
+          "trash,",
+          20.96,
+          21.36
+        ],
+        [
+          "where",
+          21.66,
+          21.8
+        ],
+        [
+          "you",
+          21.8,
+          21.92
+        ],
+        [
+          "can",
+          21.92,
+          22.06
+        ],
+        [
+          "recover",
+          22.06,
+          22.42
+        ],
+        [
+          "it.",
+          22.42,
+          22.66
+        ]
+      ],
+      [
+        [
+          "To",
+          24.78,
+          25.34
+        ],
+        [
+          "delete",
+          25.34,
+          25.58
+        ],
+        [
+          "several",
+          25.58,
+          25.96
+        ],
+        [
+          "files,",
+          25.96,
+          26.48
+        ],
+        [
+          "open",
+          26.8,
+          27.12
+        ],
+        [
+          "the",
+          27.12,
+          27.28
+        ],
+        [
+          "View",
+          27.28,
+          27.48
+        ],
+        [
+          "and",
+          27.48,
+          27.68
+        ],
+        [
+          "Sorting",
+          27.68,
+          28.02
+        ],
+        [
+          "menu,",
+          28.02,
+          28.4
+        ],
+        [
+          "then",
+          28.76,
+          28.9
+        ],
+        [
+          "tap",
+          28.9,
+          29.16
+        ],
+        [
+          "Select.",
+          29.16,
+          29.48
+        ]
+      ],
+      [
+        [
+          "Choose",
+          33.58,
+          34.28
+        ],
+        [
+          "the",
+          34.28,
+          34.5
+        ],
+        [
+          "files",
+          34.5,
+          34.8
+        ],
+        [
+          "you",
+          34.8,
+          34.96
+        ],
+        [
+          "want",
+          34.96,
+          35.14
+        ],
+        [
+          "to",
+          35.14,
+          35.32
+        ],
+        [
+          "remove.",
+          35.32,
+          35.64
+        ]
+      ],
+      [
+        [
+          "Tap",
+          39.08,
+          39.72
+        ],
+        [
+          "the",
+          39.72,
+          39.96
+        ],
+        [
+          "red",
+          39.96,
+          40.12
+        ],
+        [
+          "Trash",
+          40.12,
+          40.44
+        ],
+        [
+          "button.",
+          40.44,
+          40.78
+        ],
+        [
+          "Only",
+          41.26,
+          41.54
+        ],
+        [
+          "the",
+          41.54,
+          41.72
+        ],
+        [
+          "selected",
+          41.72,
+          42.08
+        ],
+        [
+          "files",
+          42.08,
+          42.5
+        ],
+        [
+          "move",
+          42.5,
+          42.8
+        ],
+        [
+          "to",
+          42.8,
+          43.0
+        ],
+        [
+          "Trash.",
+          43.0,
+          43.34
+        ]
+      ],
+      [
+        [
+          "Open",
+          44.78,
+          45.5
+        ],
+        [
+          "Settings,",
+          45.5,
+          45.9
+        ],
+        [
+          "then",
+          46.1,
+          46.2
+        ],
+        [
+          "tap",
+          46.2,
+          46.46
+        ],
+        [
+          "Trash.",
+          46.46,
+          46.8
+        ]
+      ],
+      [
+        [
+          "Your",
+          50.58,
+          51.18
+        ],
+        [
+          "deleted",
+          51.18,
+          51.56
+        ],
+        [
+          "files",
+          51.56,
+          52.0
+        ],
+        [
+          "appear",
+          52.0,
+          52.28
+        ],
+        [
+          "here,",
+          52.28,
+          52.66
+        ],
+        [
+          "ready",
+          52.94,
+          53.16
+        ],
+        [
+          "to",
+          53.16,
+          53.36
+        ],
+        [
+          "restore",
+          53.36,
+          53.78
+        ],
+        [
+          "or",
+          53.78,
+          54.06
+        ],
+        [
+          "permanently",
+          54.06,
+          54.6
+        ],
+        [
+          "delete.",
+          54.6,
+          55.0
+        ]
+      ],
+      [
+        [
+          "Tap",
+          57.78,
+          58.44
+        ],
+        [
+          "Select",
+          58.44,
+          58.76
+        ],
+        [
+          "and",
+          58.76,
+          59.18
+        ],
+        [
+          "choose",
+          59.18,
+          59.44
+        ],
+        [
+          "the",
+          59.44,
+          59.62
+        ],
+        [
+          "files",
+          59.62,
+          59.88
+        ],
+        [
+          "you",
+          59.88,
+          60.04
+        ],
+        [
+          "want",
+          60.04,
+          60.2
+        ],
+        [
+          "to",
+          60.2,
+          60.34
+        ],
+        [
+          "keep.",
+          60.34,
+          60.56
+        ]
+      ],
+      [
+        [
+          "Tap",
+          64.08,
+          64.76
+        ],
+        [
+          "Restore,",
+          64.76,
+          65.14
+        ],
+        [
+          "they",
+          65.52,
+          65.62
+        ],
+        [
+          "return",
+          65.62,
+          65.9
+        ],
+        [
+          "to",
+          65.9,
+          66.08
+        ],
+        [
+          "files.",
+          66.08,
+          66.46
+        ]
+      ],
+      [
+        [
+          "The",
+          68.78,
+          69.32
+        ],
+        [
+          "remaining",
+          69.32,
+          69.6
+        ],
+        [
+          "files",
+          69.6,
+          70.02
+        ],
+        [
+          "stay",
+          70.02,
+          70.28
+        ],
+        [
+          "in",
+          70.28,
+          70.46
+        ],
+        [
+          "trash.",
+          70.46,
+          70.78
+        ]
+      ],
+      [
+        [
+          "To",
+          71.73,
+          72.29
+        ],
+        [
+          "empty",
+          72.29,
+          72.57
+        ],
+        [
+          "Trash,",
+          72.57,
+          72.99
+        ],
+        [
+          "tap",
+          73.23,
+          73.39
+        ],
+        [
+          "Select",
+          73.39,
+          73.73
+        ],
+        [
+          "All,",
+          73.73,
+          74.05
+        ],
+        [
+          "then",
+          74.27,
+          74.37
+        ],
+        [
+          "the",
+          74.37,
+          74.51
+        ],
+        [
+          "red",
+          74.51,
+          74.69
+        ],
+        [
+          "Trash",
+          74.69,
+          75.01
+        ],
+        [
+          "button.",
+          75.01,
+          75.37
+        ]
+      ],
+      [
+        [
+          "Review",
+          78.28,
+          78.98
+        ],
+        [
+          "the",
+          78.98,
+          79.16
+        ],
+        [
+          "warning.",
+          79.16,
+          79.44
+        ],
+        [
+          "Confirm",
+          80.0,
+          80.46
+        ],
+        [
+          "only",
+          80.46,
+          80.78
+        ],
+        [
+          "when",
+          80.78,
+          80.96
+        ],
+        [
+          "you",
+          80.96,
+          81.06
+        ],
+        [
+          "are",
+          81.06,
+          81.22
+        ],
+        [
+          "sure.",
+          81.22,
+          81.5
+        ],
+        [
+          "This",
+          81.82,
+          81.96
+        ],
+        [
+          "cannot",
+          81.96,
+          82.22
+        ],
+        [
+          "be",
+          82.22,
+          82.46
+        ],
+        [
+          "undone.",
+          82.46,
+          82.74
+        ]
+      ],
+      [
+        [
+          "Thank",
+          85.43,
+          86.09
+        ],
+        [
+          "you",
+          86.09,
+          86.33
+        ],
+        [
+          "for",
+          86.33,
+          86.47
+        ],
+        [
+          "using",
+          86.47,
+          86.77
+        ],
+        [
+          "Scanner",
+          86.77,
+          87.23
+        ],
+        [
+          "11.",
+          87.23,
+          87.53
+        ]
+      ]
+    ],
+    "bad": []
+  },
+  "iphone_safari": {
+    "complete": true,
+    "end_time": "1:30 / 1:30",
+    "replay_state": true
+  },
+  "demo_data": [
+    {
+      "file": "Demo Equipment Loan Agreement.pdf",
+      "exists": false,
+      "same_contents": false
+    },
+    {
+      "file": "Demo Weekly Meeting Notes.pdf",
+      "exists": true,
+      "same_contents": true
+    },
+    {
+      "file": "Demo Travel Guide.pdf",
+      "exists": true,
+      "same_contents": true
+    },
+    {
+      "file": "Demo Community Garden Plan.pdf",
+      "exists": false,
+      "same_contents": false
+    }
+  ]
+}
